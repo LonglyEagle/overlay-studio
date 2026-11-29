@@ -59,7 +59,7 @@ export function AiRankPyramidScene({time,options}:{time:number;options:AiShowcas
      {moving&&<rect x={-48-glow*10} y={-48-glow*10} width={96+glow*20} height={96+glow*20} rx="27" fill="none" stroke="#fff" strokeWidth="3" opacity={Math.max(glow,.14+Math.sin(rise*Math.PI)*.7)}/>}
      <rect x="-44" y="-44" width="88" height="88" rx="20" fill="#fff"/>
      <image href={softwareAsset(name)} x="-33" y="-33" width="66" height="66" preserveAspectRatio="xMidYMid meet"/>
-     {o.labels&&<text y="67" textAnchor="middle" fill="#152447" fontSize={name.length>12?16:20} fontWeight="500" filter="none">{name==='Google Gemini'?'Gemini':name==='GitHub Copilot'?'Copilot':name}</text>}
+     {o.labels&&<text y="67" textAnchor="middle" fill="#152447" fontSize={name.length>12?16:20} fontWeight="500" filter="none">{name}</text>}
     </g>
    }).sort((a,b)=>(a?.key===o.selected?1:0)-(b?.key===o.selected?1:0))}
   </g>

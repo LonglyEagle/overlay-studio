@@ -1,0 +1,723 @@
+{
+  "format": "overlay-ppt-reference-template",
+  "version": 1,
+  "kind": "reference",
+  "id": "emerald-tutorial-v1",
+  "name": "分步教程编排示例",
+  "description": "用清单、步骤和结果页演示教程结构的轻量参考模板。",
+  "variants": 10,
+  "coverUrl": "/library/ppt-previews/emerald-tutorial-v1/cover.png",
+  "previewUrl": "/library/ppt-previews/emerald-tutorial-v1/preview.mp4",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 24
+  },
+  "palette": [
+    "#061F1A",
+    "#F7FBF8",
+    "#19C99D",
+    "#DBF3E7",
+    "#EBCF86"
+  ],
+  "scenes": [
+    {
+      "key": "emerald-01",
+      "start": 0,
+      "end": 3.125,
+      "name": "中性示例 01",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-01.mp4",
+      "posterUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-01.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "emerald-02",
+      "start": 3.125,
+      "end": 6.25,
+      "name": "中性示例 02",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-02.mp4",
+      "posterUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-02.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "emerald-03",
+      "start": 6.25,
+      "end": 11,
+      "name": "中性示例 03",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-03.mp4",
+      "posterUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-03.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "emerald-04",
+      "start": 11,
+      "end": 14,
+      "name": "中性示例 04",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-04.mp4",
+      "posterUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-04.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "emerald-05",
+      "start": 14,
+      "end": 19.5,
+      "name": "中性示例 05",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-05.mp4",
+      "posterUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-05.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "emerald-06",
+      "start": 19.5,
+      "end": 25.333333333333332,
+      "name": "中性示例 06",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-06.mp4",
+      "posterUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-06.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "emerald-07",
+      "start": 25.333333333333332,
+      "end": 29,
+      "name": "中性示例 07",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-07.mp4",
+      "posterUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-07.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "emerald-08",
+      "start": 29,
+      "end": 34,
+      "name": "中性示例 08",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-08.mp4",
+      "posterUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-08.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "emerald-09",
+      "start": 34,
+      "end": 44,
+      "name": "中性示例 09",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-09.mp4",
+      "posterUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-09.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "emerald-10",
+      "start": 44,
+      "end": 48.791666666666664,
+      "name": "中性示例 10",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-10.mp4",
+      "posterUrl": "/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-10.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    }
+  ],
+  "rules": [
+    "公开模板仅演示页面结构、节奏和切换方式，不包含真实案例或品牌素材。",
+    "替换文字、图形和预览时保持页面模式与时间轴一致。",
+    "用于新项目前核对文案、授权、字体和输出规格。",
+    "预览均为中性生成内容，不代表实际服务或产品能力。"
+  ],
+  "limitations": "仅提供可编辑的结构参考；实际内容、素材与导出需由新项目完成。",
+  "canApply": true,
+  "application": {
+    "method": "native-reference-ppt",
+    "engine": "native-reference-ppt-v1",
+    "version": 1,
+    "family": "emerald",
+    "scope": "当前视频/SRT→语义分组→原生页面→cue驱动动作→独立草稿"
+  },
+  "pageModes": [
+    "hero",
+    "checklist",
+    "steps",
+    "upload",
+    "prompt",
+    "result",
+    "outro"
+  ],
+  "referenceProject": {
+    "version": 7,
+    "cues": [
+      {
+        "id": "demo-cue-1",
+        "start": 0,
+        "end": 3.125,
+        "text": "分步完成一个清晰教程"
+      },
+      {
+        "id": "demo-cue-2",
+        "start": 3.125,
+        "end": 6.25,
+        "text": "从准备到结果"
+      },
+      {
+        "id": "demo-cue-3",
+        "start": 6.25,
+        "end": 11,
+        "text": "动手之前，先准备"
+      },
+      {
+        "id": "demo-cue-4",
+        "start": 11,
+        "end": 14,
+        "text": "不知道从哪里开始？"
+      },
+      {
+        "id": "demo-cue-5",
+        "start": 14,
+        "end": 19.5,
+        "text": "三步完成基础编排"
+      },
+      {
+        "id": "demo-cue-6",
+        "start": 19.5,
+        "end": 25.333333333333332,
+        "text": "上传素材，说出要求"
+      },
+      {
+        "id": "demo-cue-7",
+        "start": 25.333333333333332,
+        "end": 29,
+        "text": "发送指令之后"
+      },
+      {
+        "id": "demo-cue-8",
+        "start": 29,
+        "end": 34,
+        "text": "不用推倒重来"
+      },
+      {
+        "id": "demo-cue-9",
+        "start": 34,
+        "end": 44,
+        "text": "保存成可复用方法"
+      },
+      {
+        "id": "demo-cue-10",
+        "start": 44,
+        "end": 48.791666666666664,
+        "text": "把方法用于下一次创作"
+      }
+    ],
+    "currentTime": 0,
+    "duration": 48.791666666666664,
+    "videoDuration": 48.791666666666664,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "aspectRatio": "9/16"
+    },
+    "presenter": {
+      "mode": "full",
+      "x": 50,
+      "y": 35,
+      "zoom": 1,
+      "size": 24
+    },
+    "layouts": [
+      {
+        "id": "emerald-tutorial-v1-layout",
+        "start": 0,
+        "end": 48.791666666666664,
+        "settings": {
+          "mode": "full",
+          "x": 50,
+          "y": 35,
+          "zoom": 1,
+          "size": 24
+        },
+        "transition": 0,
+        "offset": 0,
+        "cueIds": [
+          "demo-cue-1",
+          "demo-cue-2",
+          "demo-cue-3",
+          "demo-cue-4",
+          "demo-cue-5",
+          "demo-cue-6",
+          "demo-cue-7",
+          "demo-cue-8",
+          "demo-cue-9",
+          "demo-cue-10"
+        ],
+        "reason": "中性演示使用不透明页面工程。"
+      }
+    ],
+    "canvasLayers": [
+      {
+        "id": "emerald-tutorial-v1-1",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "emerald",
+          "mode": "hero",
+          "title": "分步完成一个清晰教程",
+          "subtitle": "用页面结构降低理解成本",
+          "items": [
+            "结构清楚",
+            "节奏稳定",
+            "便于修改"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "实操教程",
+          "accent": "#19C99D",
+          "sceneIndex": 0,
+          "sceneCount": 10
+        },
+        "text": "分步完成一个清晰教程",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 0,
+        "end": 3.125,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-1"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "emerald-tutorial-v1-2",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "emerald",
+          "mode": "hero",
+          "title": "从准备到结果",
+          "subtitle": "一页只讲一个操作",
+          "items": [
+            "准备素材",
+            "按步执行",
+            "检查结果"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "实操教程",
+          "accent": "#19C99D",
+          "sceneIndex": 1,
+          "sceneCount": 10
+        },
+        "text": "从准备到结果",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 3.125,
+        "end": 6.25,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-2"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "emerald-tutorial-v1-3",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "emerald",
+          "mode": "checklist",
+          "title": "动手之前，先准备",
+          "subtitle": "逐项确认，不漏步骤",
+          "items": [
+            "当前视频",
+            "对应文案",
+            "输出规格"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "实操教程",
+          "accent": "#19C99D",
+          "sceneIndex": 2,
+          "sceneCount": 10
+        },
+        "text": "动手之前，先准备",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 6.25,
+        "end": 11,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-3"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "emerald-tutorial-v1-4",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "emerald",
+          "mode": "hero",
+          "title": "不知道从哪里开始？",
+          "subtitle": "先列出需要完成的动作",
+          "items": [
+            "明确目标",
+            "拆分步骤",
+            "逐项执行"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "实操教程",
+          "accent": "#19C99D",
+          "sceneIndex": 3,
+          "sceneCount": 10
+        },
+        "text": "不知道从哪里开始？",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 11,
+        "end": 14,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-4"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "emerald-tutorial-v1-5",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "emerald",
+          "mode": "steps",
+          "title": "三步完成基础编排",
+          "subtitle": "每一步都可以单独调整",
+          "items": [
+            "导入素材",
+            "设置页面",
+            "检查输出"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "实操教程",
+          "accent": "#19C99D",
+          "sceneIndex": 4,
+          "sceneCount": 10
+        },
+        "text": "三步完成基础编排",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 14,
+        "end": 19.5,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-5"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "emerald-tutorial-v1-6",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "emerald",
+          "mode": "upload",
+          "title": "上传素材，说出要求",
+          "subtitle": "文件和要求放在同一流程",
+          "items": [
+            "当前视频",
+            "目标尺寸",
+            "页面风格"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "实操教程",
+          "accent": "#19C99D",
+          "sceneIndex": 5,
+          "sceneCount": 10
+        },
+        "text": "上传素材，说出要求",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 19.5,
+        "end": 25.333333333333332,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-6"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "emerald-tutorial-v1-7",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "emerald",
+          "mode": "prompt",
+          "title": "发送指令之后",
+          "subtitle": "等待处理，同时保留编辑权",
+          "items": [
+            "生成页面",
+            "调整顺序",
+            "确认结果"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "实操教程",
+          "accent": "#19C99D",
+          "sceneIndex": 6,
+          "sceneCount": 10
+        },
+        "text": "发送指令之后",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 25.333333333333332,
+        "end": 29,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-7"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "emerald-tutorial-v1-8",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "emerald",
+          "mode": "steps",
+          "title": "不用推倒重来",
+          "subtitle": "在现有结构上继续修改",
+          "items": [
+            "保留结构",
+            "替换内容",
+            "检查节奏"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "实操教程",
+          "accent": "#19C99D",
+          "sceneIndex": 7,
+          "sceneCount": 10
+        },
+        "text": "不用推倒重来",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 29,
+        "end": 34,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-8"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "emerald-tutorial-v1-9",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "emerald",
+          "mode": "result",
+          "title": "保存成可复用方法",
+          "subtitle": "结果不只是一条视频",
+          "items": [
+            "页面结构",
+            "动效节奏",
+            "检查清单"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "实操教程",
+          "accent": "#19C99D",
+          "sceneIndex": 8,
+          "sceneCount": 10
+        },
+        "text": "保存成可复用方法",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 34,
+        "end": 44,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-9"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "emerald-tutorial-v1-10",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "emerald",
+          "mode": "outro",
+          "title": "把方法用于下一次创作",
+          "subtitle": "先替换内容，再核对事实",
+          "items": [
+            "新文案",
+            "新素材",
+            "新输出"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "实操教程",
+          "accent": "#19C99D",
+          "sceneIndex": 9,
+          "sceneCount": 10
+        },
+        "text": "把方法用于下一次创作",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 44,
+        "end": 48.791666666666664,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-10"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      }
+    ],
+    "audioClips": [],
+    "materials": [],
+    "captionStyle": {
+      "enabled": false,
+      "fontFamily": "PingFang SC, sans-serif",
+      "fontSize": 54,
+      "color": "#FFFFFF",
+      "bottom": 3.3,
+      "strokeWidth": 4
+    },
+    "selectedVideoTemplate": null,
+    "draftMedia": {
+      "video": null,
+      "source": null,
+      "insert": null
+    },
+    "partTransforms": {},
+    "partTextOverrides": {},
+    "cardLayoutPresets": {},
+    "activeScene": "metric",
+    "showOverlayLayers": true,
+    "showLayoutGuides": false,
+    "editorMode": "timeline",
+    "videoMuted": true,
+    "videoVolume": 1,
+    "templateApplication": {
+      "version": 3,
+      "templateId": "emerald-tutorial-v1",
+      "name": "分步教程编排示例",
+      "segments": 10,
+      "method": "中性页面工程 · 原始场景时序",
+      "requirements": []
+    }
+  }
+}

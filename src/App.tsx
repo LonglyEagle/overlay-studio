@@ -428,7 +428,7 @@ function PersonSafeZone() {
 }
 
 function CardAvatar() {
-  return <span className="card-avatar" aria-label="账号头像占位"><i>MC</i></span>
+  return <span className="card-avatar" aria-label="账号头像占位"><i>OS</i></span>
 }
 
 export function MetricFocus({ settings, playing, duration, runKey, elapsed = 2.2 }: { settings: MetricSettings; playing: boolean; duration: number; runKey: number; elapsed?: number }) {
@@ -540,17 +540,17 @@ export function DynamicInfoCard({ kind, playing, duration, sourceImage, insertIm
       case 'list': return <div className="info-panel panel-left list-card"><small>TOP 03 / THIS CUT</small><b>WHAT STAYS WITH YOU</b>{[['OPEN STRONG', 'FIRST THREE SECONDS'], ['CUT THE NOISE', 'ONE CLEAR IDEA'], ['LAND THE POINT', 'LEAVE A MARK']].map(([title, note], index) => <div className={`list-row list-row--${index + 1}`} key={title}><em>0{index + 1}</em><span><b>{title}</b><small>{note}</small></span><i>↗</i></div>)}</div>
       case 'tags': return <div className="info-panel panel-right tags-card"><small>KEYWORD CLOUD</small><b>FIELD LANGUAGE</b><div className="tag-grid">{['FOCUS', 'PACE', 'EDIT', 'DETAIL', 'RHYTHM', 'IMPACT'].map((tag, index) => <span className={`tag-${index + 1}`} key={tag}>{tag}</span>)}</div></div>
       case 'progress': return <div className="info-panel panel-left progress-card"><small>COMPLETION</small><strong>82<sup>%</sup></strong><b>BUILDING MOMENTUM</b><div className="progress-track"><i /></div><em>03 / 04 MILESTONES</em></div>
-      case 'person': return <div className="info-panel panel-left guest-card"><div className="guest-avatar">AM</div><div><small>GUEST / 01</small><strong>ALEX MORI</strong><b>CREATIVE DIRECTOR</b><p>MAKES COMPLEX STORIES<br />FEEL IMMEDIATELY CLEAR.</p></div><i /></div>
+      case 'person': return <div className="info-panel panel-left guest-card"><div className="guest-avatar">SC</div><div><small>GUEST / 01</small><strong>SAMPLE CREATOR</strong><b>CREATIVE DIRECTOR</b><p>MAKES COMPLEX STORIES<br />FEEL IMMEDIATELY CLEAR.</p></div><i /></div>
       case 'insert': return <div className={`image-insert-layout ${insertImage ? 'has-insert-image' : ''}`}><div className="image-insert-frame">{insertImage ? <img src={insertImage.url} alt="插图预览" /> : <div className="image-insert-placeholder"><i>＋</i><b>IMAGE</b><span>ADD A VISUAL NOTE</span></div>}</div><div className="image-insert-caption"><small>VISUAL NOTE / 11</small><strong>{insertImage ? insertImage.name : '用一张图，补充这一句。'}</strong><em>RIGHT SAFE ZONE</em></div></div>
       case 'question': return <div className="info-panel panel-left question-card"><i>?</i><div className="question-copy"><small>QUESTION / 01</small><strong>WHAT WOULD<br />YOU KEEP?</strong><span>PAUSE. NOTICE. DECIDE.</span><em>ANSWER BELOW ↓</em></div></div>
       case 'vote': return <><div className="info-panel vote-card vote-card--a"><small>YOUR TAKE / A</small><strong>A</strong><b>THE DETAIL</b><span><i /><em>58%</em></span></div><div className="info-panel vote-card vote-card--b"><small>YOUR TAKE / B</small><strong>B</strong><b>THE FEELING</b><span><i /><em>42%</em></span></div><div className="vote-prompt">CHOOSE A SIDE · COMMENT A OR B ↓</div></>
       case 'divider': return <><div className="divider-label"><span>CHAPTER</span><strong>02</strong></div><div className="divider-rule"><i /><span><b>SHIFT THE VIEW</b><em>NEXT / PERSPECTIVE</em></span><i /></div></>
-      case 'outro': return <div className="info-panel panel-right outro-card"><div className="outro-account"><i>MC</i><span><b>MOTION COLUMN</b><em>@MOTION.COLUMN</em></span></div><small>KEEP THIS CLOSE</small><strong>FOLLOW FOR<br />THE NEXT CUT.</strong><div><span>＋ FOLLOW</span><span>♡ SAVE</span></div></div>
-      case 'watermark': return <div className="watermark-card"><i><b>MC</b></i><span>MOTION<br />COLUMN</span><em>EST. 2026</em></div>
+      case 'outro': return <div className="info-panel panel-right outro-card"><div className="outro-account"><i>OS</i><span><b>OVERLAY STUDIO</b><em>@overlay.studio</em></span></div><small>KEEP THIS CLOSE</small><strong>FOLLOW FOR<br />THE NEXT CUT.</strong><div><span>＋ FOLLOW</span><span>♡ SAVE</span></div></div>
+      case 'watermark': return <div className="watermark-card"><i><b>OS</b></i><span>OVERLAY<br />STUDIO</span><em>EST. 2026</em></div>
       case 'arrow': return <div className="info-panel panel-left arrow-card"><i>↗</i><div className="arrow-note"><b>THE SMALL SHIFT.</b><em>LIGHT / ANGLE / PAUSE</em></div><span>01 / DETAIL</span></div>
       case 'calendar': return <div className="info-panel panel-right calendar-card"><small>FIELD SCHEDULE</small><div className="calendar-date"><b>18</b><span>OCT<br />SAT</span></div><div className="calendar-event"><i /><b>18:30</b><span>LIVE SESSION</span></div><div className="calendar-event"><i /><b>20:00</b><span>OPEN NOTES</span></div></div>
-      case 'halo': return <div className="halo-layout"><div className="halo-portrait"><span>MC</span></div><div className="halo-copy"><small>FIELD REPORT / 07</small><strong>THE SIGNAL<br />IS CLOSER.</strong><em>GLOBAL REACH</em><b>70<sup>%</sup></b></div><i className="halo-rule" /></div>
-      case 'orbit': return <div className="orbit-layout"><div className="orbit-portrait"><span>MC</span></div>{[['37°C','TEMPERATURE','orbit-chip--left'],['BREATHE','RHYTHM','orbit-chip--top'],['HEART','PULSE','orbit-chip--right'],['MUSCLE','RECOVERY','orbit-chip--bottom']].map(([value, note, klass]) => <div className={`orbit-chip ${klass}`} key={value}><b>{value}</b><small>{note}</small></div>)}<strong className="orbit-caption">ONE BODY · MANY SIGNALS</strong></div>
+      case 'halo': return <div className="halo-layout"><div className="halo-portrait"><span>OS</span></div><div className="halo-copy"><small>FIELD REPORT / 07</small><strong>THE SIGNAL<br />IS CLOSER.</strong><em>GLOBAL REACH</em><b>70<sup>%</sup></b></div><i className="halo-rule" /></div>
+      case 'orbit': return <div className="orbit-layout"><div className="orbit-portrait"><span>OS</span></div>{[['37°C','TEMPERATURE','orbit-chip--left'],['BREATHE','RHYTHM','orbit-chip--top'],['HEART','PULSE','orbit-chip--right'],['MUSCLE','RECOVERY','orbit-chip--bottom']].map(([value, note, klass]) => <div className={`orbit-chip ${klass}`} key={value}><b>{value}</b><small>{note}</small></div>)}<strong className="orbit-caption">ONE BODY · MANY SIGNALS</strong></div>
       case 'triad': return <div className="triad-layout"><small>THREE POINTS / ONE TAKE</small><strong>THE NEW<br />BASELINE</strong><div className="triad-columns">{[['01','FOCUS','CLARITY'],['02','PACE','MOMENTUM'],['03','IMPACT','MEMORY']].map(([index, title, note], position) => <div className={`triad-column triad-column--${position + 1}`} key={index}><em>{index}</em><b>{title}</b><span>{note}</span><i /></div>)}</div></div>
       case 'board': return <div className="board-layout"><div className="board-input"><small>USER INPUT</small><strong>MAKE THIS<br />LAND.</strong><span>BRIEF / 01</span></div><div className="board-result"><small>AI MOTION SYSTEM</small><strong>RICH PROMPT</strong>{['FRAME','MOTION','TIMING','DETAIL'].map((item, index) => <div className="board-row" key={item}><i>{String(index + 1).padStart(2, '0')}</i><b>{item}</b><span>{['KEEP THE CENTER OPEN','REVEAL EACH LINE','PAUSE ON THE POINT','END WITH A MARK'][index]}</span></div>)}<em>READY FOR THE NEXT CUT</em></div></div>
       case 'loop': return <div className="loop-layout"><div className="loop-copy"><strong>一条视频<br />不再是一次任务</strong><small>它是一条不断回流的工作链</small></div><div className="loop-track" aria-hidden="true"><i /><i /></div><div className="loop-node loop-node--input"><b>输入</b><small>01</small></div><div className="loop-node loop-node--create"><b>创作</b><small>02</small></div><div className="loop-node loop-node--publish"><b>发布</b><small>03</small></div><div className="loop-node loop-node--review"><b>复盘</b><small>04</small></div><div className="loop-node loop-node--settle"><b>沉淀</b><small>05</small></div><div className="loop-note"><i /> 文案确定以后，持续迭代每一次内容</div></div>
@@ -594,11 +594,11 @@ function SceneThumbnail({ id }: { id: SceneId }) {
   if (id === 'charts') return <div className="thumb thumb--mini thumb--charts"><i /><i /><i /><i /></div>
   if (id === 'timeline') return <div className="thumb thumb--mini thumb--timeline"><i /><span /><i /><span /><i /></div>
   if (id === 'progress') return <div className="thumb thumb--mini thumb--progress"><b>82</b><i /></div>
-  if (id === 'person') return <div className="thumb thumb--mini thumb--person"><i>AM</i><span /></div>
+  if (id === 'person') return <div className="thumb thumb--mini thumb--person"><i>SC</i><span /></div>
   if (id === 'insert') return <div className="thumb thumb--mini thumb--insert"><i>＋</i><b>IMG</b></div>
   if (id === 'vote') return <div className="thumb thumb--mini thumb--vote"><i>A</i><i>B</i></div>
   if (id === 'calendar') return <div className="thumb thumb--mini thumb--calendar"><b>18</b><i /><i /></div>
-  if (id === 'halo') return <div className="thumb thumb--mini thumb--halo"><i>MC</i><b>70%</b></div>
+  if (id === 'halo') return <div className="thumb thumb--mini thumb--halo"><i>OS</i><b>70%</b></div>
   if (id === 'orbit') return <div className="thumb thumb--mini thumb--orbit"><i>?</i><span /><span /><span /></div>
   if (id === 'triad') return <div className="thumb thumb--mini thumb--triad"><i /><i /><i /></div>
   if (id === 'board') return <div className="thumb thumb--mini thumb--board"><i /><b /><span /></div>
@@ -608,7 +608,7 @@ function SceneThumbnail({ id }: { id: SceneId }) {
   if (id === 'source') return <div className="thumb thumb--mini thumb--source"><i>▧</i><b>SOURCE</b></div>
   if (id === 'transition') return <div className="thumb thumb--mini thumb--transition"><i>02</i><b>POINT</b></div>
   if (id === 'agenda') return <div className="thumb thumb--mini thumb--agenda"><i>01</i><i>02</i><i>03</i></div>
-  if (id === 'watermark') return <div className="thumb thumb--mini thumb--watermark">MC</div>
+  if (id === 'watermark') return <div className="thumb thumb--mini thumb--watermark">OS</div>
   if (id === 'divider') return <div className="thumb thumb--mini thumb--divider"><b>02</b></div>
   if (id === 'arrow') return <div className="thumb thumb--mini thumb--arrow">↗</div>
   if (id === 'question') return <div className="thumb thumb--mini thumb--question">?</div>

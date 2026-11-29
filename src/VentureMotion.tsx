@@ -43,7 +43,7 @@ export function VentureMotion({effect,time,text}:{effect:VentureEffect;time:numb
 
   {effect==='venture-ledger'&&<>
    <g style={rise()} transform="rotate(-4 301 222)"><rect x="79" y="57" width="440" height="315" rx="15" fill={paper} stroke={C.line} strokeWidth="5"/><rect x="79" y="57" width="440" height="66" rx="15" fill={C.blue}/><text x="107" y="103" fill={C.paper} fontSize="32" {...font}>一次昂贵的试错</text>
-    {[0,1,2].map((i)=><g key={i} opacity={p(.14+i*.18)}><circle cx="129" cy={168+i*64} r="17" fill={i===2?C.orange:C.pale}/><path d={`M173 ${168+i*64}H456`} stroke={C.line} strokeWidth="6" strokeLinecap="round"/><text x="176" y={159+i*64} fill={C.ink} fontSize="27" {...font}>{['做了三年多','投入几百万元','才看清需求'][i]}</text></g>)}
+    {[0,1,2].map((i)=><g key={i} opacity={p(.14+i*.18)}><circle cx="129" cy={168+i*64} r="17" fill={i===2?C.orange:C.pale}/><path d={`M173 ${168+i*64}H456`} stroke={C.line} strokeWidth="6" strokeLinecap="round"/><text x="176" y={159+i*64} fill={C.ink} fontSize="27" {...font}>{['反复尝试','持续投入','才明确需求'][i]}</text></g>)}
    </g><path d="M401 289l27 26 56-63" fill="none" stroke={C.orange} strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" {...stroke(.75)}/>
   </>}
 

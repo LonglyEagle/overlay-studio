@@ -1,0 +1,1416 @@
+{
+  "format": "overlay-ppt-reference-template",
+  "version": 1,
+  "kind": "reference",
+  "id": "paper-workflow-v1",
+  "name": "页面式创作流程示例",
+  "description": "用页面和步骤演示内容整理、排版与输出的中性参考模板。",
+  "variants": 21,
+  "coverUrl": "/library/ppt-previews/paper-workflow-v1/cover.png",
+  "previewUrl": "/library/ppt-previews/paper-workflow-v1/preview.mp4",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 24
+  },
+  "palette": [
+    "#FAF6EA",
+    "#111416",
+    "#08CAA0",
+    "#FFD64A",
+    "#F47132",
+    "#4B79F1",
+    "#8B5CF6"
+  ],
+  "scenes": [
+    {
+      "key": "paper-01",
+      "start": 0,
+      "end": 1.75,
+      "name": "中性示例 01",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-01.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-01.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-02",
+      "start": 1.75,
+      "end": 3.9166666666666665,
+      "name": "中性示例 02",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-02.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-02.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-03",
+      "start": 3.9166666666666665,
+      "end": 5.666666666666667,
+      "name": "中性示例 03",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-03.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-03.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-04",
+      "start": 5.666666666666667,
+      "end": 8.083333333333334,
+      "name": "中性示例 04",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-04.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-04.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-05",
+      "start": 8.083333333333334,
+      "end": 10.333333333333334,
+      "name": "中性示例 05",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-05.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-05.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-06",
+      "start": 10.333333333333334,
+      "end": 13.291666666666666,
+      "name": "中性示例 06",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-06.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-06.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-07",
+      "start": 13.291666666666666,
+      "end": 15.291666666666666,
+      "name": "中性示例 07",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-07.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-07.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-08",
+      "start": 15.291666666666666,
+      "end": 17.333333333333332,
+      "name": "中性示例 08",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-08.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-08.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-09",
+      "start": 17.333333333333332,
+      "end": 19.583333333333332,
+      "name": "中性示例 09",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-09.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-09.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-10",
+      "start": 19.583333333333332,
+      "end": 21.958333333333332,
+      "name": "中性示例 10",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-10.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-10.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-11",
+      "start": 21.958333333333332,
+      "end": 24.083333333333332,
+      "name": "中性示例 11",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-11.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-11.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-12",
+      "start": 24.083333333333332,
+      "end": 26.416666666666668,
+      "name": "中性示例 12",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-12.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-12.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-13",
+      "start": 26.416666666666668,
+      "end": 28.791666666666668,
+      "name": "中性示例 13",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-13.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-13.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-14",
+      "start": 28.791666666666668,
+      "end": 30.291666666666668,
+      "name": "中性示例 14",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-14.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-14.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-15",
+      "start": 30.291666666666668,
+      "end": 32.25,
+      "name": "中性示例 15",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-15.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-15.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-16",
+      "start": 32.25,
+      "end": 34.375,
+      "name": "中性示例 16",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-16.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-16.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-17",
+      "start": 34.375,
+      "end": 40.083333333333336,
+      "name": "中性示例 17",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-17.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-17.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-18",
+      "start": 40.083333333333336,
+      "end": 43.791666666666664,
+      "name": "中性示例 18",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-18.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-18.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-19",
+      "start": 43.791666666666664,
+      "end": 45.916666666666664,
+      "name": "中性示例 19",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-19.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-19.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-20",
+      "start": 45.916666666666664,
+      "end": 47.708333333333336,
+      "name": "中性示例 20",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-20.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-20.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    },
+    {
+      "key": "paper-21",
+      "start": 47.708333333333336,
+      "end": 48.791666666666664,
+      "name": "中性示例 21",
+      "action": "按原有页面模式播放中性动效示例。",
+      "previewUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-21.mp4",
+      "posterUrl": "/library/ppt-previews/paper-workflow-v1/scenes/paper-21.png",
+      "description": "保留版式、页面切换和时序的公开演示内容。"
+    }
+  ],
+  "rules": [
+    "公开模板仅演示页面结构、节奏和切换方式，不包含真实案例或品牌素材。",
+    "替换文字、图形和预览时保持页面模式与时间轴一致。",
+    "用于新项目前核对文案、授权、字体和输出规格。",
+    "预览均为中性生成内容，不代表实际服务或产品能力。"
+  ],
+  "limitations": "仅提供可编辑的结构参考；实际内容、素材与导出需由新项目完成。",
+  "canApply": true,
+  "application": {
+    "method": "native-reference-ppt",
+    "engine": "native-reference-ppt-v1",
+    "version": 1,
+    "family": "paper",
+    "scope": "当前视频/SRT→语义分组→原生页面→cue驱动动作→独立草稿"
+  },
+  "pageModes": [
+    "counter",
+    "compare",
+    "grid",
+    "flow",
+    "chapter",
+    "input",
+    "storyboard",
+    "tracks",
+    "voice",
+    "controls",
+    "slots",
+    "preview",
+    "render",
+    "captions",
+    "hub",
+    "replace",
+    "loop",
+    "outro"
+  ],
+  "referenceProject": {
+    "version": 7,
+    "cues": [
+      {
+        "id": "demo-cue-1",
+        "start": 0,
+        "end": 1.75,
+        "text": "把内容整理成清晰流程"
+      },
+      {
+        "id": "demo-cue-2",
+        "start": 1.75,
+        "end": 3.9166666666666665,
+        "text": "从输入到输出，一套流程"
+      },
+      {
+        "id": "demo-cue-3",
+        "start": 3.9166666666666665,
+        "end": 5.666666666666667,
+        "text": "四项能力，各司其职"
+      },
+      {
+        "id": "demo-cue-4",
+        "start": 5.666666666666667,
+        "end": 8.083333333333334,
+        "text": "从选题到成片"
+      },
+      {
+        "id": "demo-cue-5",
+        "start": 8.083333333333334,
+        "end": 10.333333333333334,
+        "text": "先搭好内容框架"
+      },
+      {
+        "id": "demo-cue-6",
+        "start": 10.333333333333334,
+        "end": 13.291666666666666,
+        "text": "放入素材与要求"
+      },
+      {
+        "id": "demo-cue-7",
+        "start": 13.291666666666666,
+        "end": 15.291666666666666,
+        "text": "拆成六个画面"
+      },
+      {
+        "id": "demo-cue-8",
+        "start": 15.291666666666666,
+        "end": 17.333333333333332,
+        "text": "建立三层内容骨架"
+      },
+      {
+        "id": "demo-cue-9",
+        "start": 17.333333333333332,
+        "end": 19.583333333333332,
+        "text": "准备旁白声音"
+      },
+      {
+        "id": "demo-cue-10",
+        "start": 19.583333333333332,
+        "end": 21.958333333333332,
+        "text": "文案变成清晰旁白"
+      },
+      {
+        "id": "demo-cue-11",
+        "start": 21.958333333333332,
+        "end": 24.083333333333332,
+        "text": "三个参数都能调整"
+      },
+      {
+        "id": "demo-cue-12",
+        "start": 24.083333333333332,
+        "end": 26.416666666666668,
+        "text": "让重点动起来"
+      },
+      {
+        "id": "demo-cue-13",
+        "start": 26.416666666666668,
+        "end": 28.791666666666668,
+        "text": "按分镜放入素材"
+      },
+      {
+        "id": "demo-cue-14",
+        "start": 28.791666666666668,
+        "end": 30.291666666666668,
+        "text": "组合动态效果"
+      },
+      {
+        "id": "demo-cue-15",
+        "start": 30.291666666666668,
+        "end": 32.25,
+        "text": "检查渲染进度"
+      },
+      {
+        "id": "demo-cue-16",
+        "start": 32.25,
+        "end": 34.375,
+        "text": "补齐同步字幕"
+      },
+      {
+        "id": "demo-cue-17",
+        "start": 34.375,
+        "end": 40.083333333333336,
+        "text": "字幕自动对齐"
+      },
+      {
+        "id": "demo-cue-18",
+        "start": 40.083333333333336,
+        "end": 43.791666666666664,
+        "text": "工作流在中间编排"
+      },
+      {
+        "id": "demo-cue-19",
+        "start": 43.791666666666664,
+        "end": 45.916666666666664,
+        "text": "只替换两类内容"
+      },
+      {
+        "id": "demo-cue-20",
+        "start": 45.916666666666664,
+        "end": 47.708333333333336,
+        "text": "整套流程继续运行"
+      },
+      {
+        "id": "demo-cue-21",
+        "start": 47.708333333333336,
+        "end": 48.791666666666664,
+        "text": "把重复交给工作流"
+      }
+    ],
+    "currentTime": 0,
+    "duration": 48.791666666666664,
+    "videoDuration": 48.791666666666664,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "aspectRatio": "9/16"
+    },
+    "presenter": {
+      "mode": "full",
+      "x": 50,
+      "y": 35,
+      "zoom": 1,
+      "size": 24
+    },
+    "layouts": [
+      {
+        "id": "paper-workflow-v1-layout",
+        "start": 0,
+        "end": 48.791666666666664,
+        "settings": {
+          "mode": "full",
+          "x": 50,
+          "y": 35,
+          "zoom": 1,
+          "size": 24
+        },
+        "transition": 0,
+        "offset": 0,
+        "cueIds": [
+          "demo-cue-1",
+          "demo-cue-2",
+          "demo-cue-3",
+          "demo-cue-4",
+          "demo-cue-5",
+          "demo-cue-6",
+          "demo-cue-7",
+          "demo-cue-8",
+          "demo-cue-9",
+          "demo-cue-10",
+          "demo-cue-11",
+          "demo-cue-12",
+          "demo-cue-13",
+          "demo-cue-14",
+          "demo-cue-15",
+          "demo-cue-16",
+          "demo-cue-17",
+          "demo-cue-18",
+          "demo-cue-19",
+          "demo-cue-20",
+          "demo-cue-21"
+        ],
+        "reason": "中性演示使用不透明页面工程。"
+      }
+    ],
+    "canvasLayers": [
+      {
+        "id": "paper-workflow-v1-1",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "counter",
+          "title": "把内容整理成清晰流程",
+          "subtitle": "从输入到输出，逐步完成",
+          "items": [
+            "明确目标",
+            "组织素材",
+            "稳定输出"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 0,
+          "sceneCount": 21,
+          "number": "03",
+          "unit": "步"
+        },
+        "text": "把内容整理成清晰流程",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 0,
+        "end": 1.75,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-1"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-2",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "compare",
+          "title": "从输入到输出，一套流程",
+          "subtitle": "减少重复切换，保持上下文",
+          "items": [
+            "分散处理",
+            "统一流程",
+            "持续复用"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 1,
+          "sceneCount": 21
+        },
+        "text": "从输入到输出，一套流程",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 1.75,
+        "end": 3.9166666666666665,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-2"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-3",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "grid",
+          "title": "四项能力，各司其职",
+          "subtitle": "围绕同一个目标协同",
+          "items": [
+            "整理|收集输入",
+            "编排|组织顺序",
+            "动效|呈现重点",
+            "输出|检查成片"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92,
+            1.34
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 2,
+          "sceneCount": 21
+        },
+        "text": "四项能力，各司其职",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 3.9166666666666665,
+        "end": 5.666666666666667,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-3"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-4",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "flow",
+          "title": "从选题到成片",
+          "subtitle": "每一步都清楚可见",
+          "items": [
+            "选题",
+            "整理",
+            "制作",
+            "检查",
+            "输出"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92,
+            1.34,
+            1.76
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 3,
+          "sceneCount": 21
+        },
+        "text": "从选题到成片",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 5.666666666666667,
+        "end": 8.083333333333334,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-4"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-5",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "chapter",
+          "title": "先搭好内容框架",
+          "subtitle": "让后续制作有据可依",
+          "items": [
+            "核心结论",
+            "支持要点",
+            "输出目标"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 4,
+          "sceneCount": 21
+        },
+        "text": "先搭好内容框架",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 8.083333333333334,
+        "end": 10.333333333333334,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-5"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-6",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "input",
+          "title": "放入素材与要求",
+          "subtitle": "把事实和约束放在一起",
+          "items": [
+            "口播素材",
+            "参考画面",
+            "输出要求"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 5,
+          "sceneCount": 21
+        },
+        "text": "放入素材与要求",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 10.333333333333334,
+        "end": 13.291666666666666,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-6"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-7",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "storyboard",
+          "title": "拆成六个画面",
+          "subtitle": "一屏一个重点",
+          "items": [
+            "开场",
+            "问题",
+            "方法",
+            "步骤",
+            "结果",
+            "收束"
+          ],
+          "itemsAt": [
+            0.08,
+            0.376,
+            0.672,
+            0.968,
+            1.264,
+            1.56
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 6,
+          "sceneCount": 21
+        },
+        "text": "拆成六个画面",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 13.291666666666666,
+        "end": 15.291666666666666,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-7"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-8",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "tracks",
+          "title": "建立三层内容骨架",
+          "subtitle": "标题、主体和提示分层",
+          "items": [
+            "标题层",
+            "内容层",
+            "提示层",
+            "输出层"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92,
+            1.34
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 7,
+          "sceneCount": 21
+        },
+        "text": "建立三层内容骨架",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 15.291666666666666,
+        "end": 17.333333333333332,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-8"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-9",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "chapter",
+          "title": "准备旁白声音",
+          "subtitle": "先确认表达，再调整节奏",
+          "items": [
+            "完整文案",
+            "清晰发音",
+            "统一语速"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 8,
+          "sceneCount": 21
+        },
+        "text": "准备旁白声音",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 17.333333333333332,
+        "end": 19.583333333333332,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-9"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-10",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "voice",
+          "title": "文案变成清晰旁白",
+          "subtitle": "声音服务于内容",
+          "items": [
+            "原始文案",
+            "中性旁白",
+            "节奏检查"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 9,
+          "sceneCount": 21
+        },
+        "text": "文案变成清晰旁白",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 19.583333333333332,
+        "end": 21.958333333333332,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-10"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-11",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "controls",
+          "title": "三个参数都能调整",
+          "subtitle": "保留控制，也保留重点",
+          "items": [
+            "音量|适中",
+            "语速|自然",
+            "停顿|清楚"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 10,
+          "sceneCount": 21
+        },
+        "text": "三个参数都能调整",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 21.958333333333332,
+        "end": 24.083333333333332,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-11"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-12",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "chapter",
+          "title": "让重点动起来",
+          "subtitle": "动作只强调一个信息",
+          "items": [
+            "出现",
+            "移动",
+            "强调",
+            "收束"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92,
+            1.34
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 11,
+          "sceneCount": 21
+        },
+        "text": "让重点动起来",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 24.083333333333332,
+        "end": 26.416666666666668,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-12"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-13",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "slots",
+          "title": "按分镜放入素材",
+          "subtitle": "位置和顺序保持可编辑",
+          "items": [
+            "画面一",
+            "画面二",
+            "画面三"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 12,
+          "sceneCount": 21
+        },
+        "text": "按分镜放入素材",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 26.416666666666668,
+        "end": 28.791666666666668,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-13"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-14",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "preview",
+          "title": "组合动态效果",
+          "subtitle": "先预览，再决定是否保留",
+          "items": [
+            "位置变化",
+            "节奏变化",
+            "重点强调"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 13,
+          "sceneCount": 21
+        },
+        "text": "组合动态效果",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 28.791666666666668,
+        "end": 30.291666666666668,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-14"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-15",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "render",
+          "title": "检查渲染进度",
+          "subtitle": "逐项确认输出状态",
+          "items": [
+            "画面",
+            "声音",
+            "字幕"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 14,
+          "sceneCount": 21
+        },
+        "text": "检查渲染进度",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 30.291666666666668,
+        "end": 32.25,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-15"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-16",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "chapter",
+          "title": "补齐同步字幕",
+          "subtitle": "字幕跟随当前口播",
+          "items": [
+            "识别",
+            "校对",
+            "对齐"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 15,
+          "sceneCount": 21
+        },
+        "text": "补齐同步字幕",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 32.25,
+        "end": 34.375,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-16"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-17",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "captions",
+          "title": "字幕自动对齐",
+          "subtitle": "重点词仍然可以手动调整",
+          "items": [
+            "起始时间",
+            "结束时间",
+            "重点强调"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 16,
+          "sceneCount": 21
+        },
+        "text": "字幕自动对齐",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 34.375,
+        "end": 40.083333333333336,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-17"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-18",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "hub",
+          "title": "工作流在中间编排",
+          "subtitle": "连接素材、动作和输出",
+          "items": [
+            "素材",
+            "动效",
+            "声音",
+            "字幕"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92,
+            1.34
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 17,
+          "sceneCount": 21
+        },
+        "text": "工作流在中间编排",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 40.083333333333336,
+        "end": 43.791666666666664,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-18"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-19",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "replace",
+          "title": "只替换两类内容",
+          "subtitle": "结构保持，事实更新",
+          "items": [
+            "当前文案",
+            "授权素材"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 18,
+          "sceneCount": 21
+        },
+        "text": "只替换两类内容",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 43.791666666666664,
+        "end": 45.916666666666664,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-19"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-20",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "loop",
+          "title": "整套流程继续运行",
+          "subtitle": "每次只调整需要变化的部分",
+          "items": [
+            "输入",
+            "处理",
+            "检查",
+            "输出"
+          ],
+          "itemsAt": [
+            0.08,
+            0.5,
+            0.92,
+            1.34
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 19,
+          "sceneCount": 21
+        },
+        "text": "整套流程继续运行",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 45.916666666666664,
+        "end": 47.708333333333336,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-20"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      },
+      {
+        "id": "paper-workflow-v1-21",
+        "type": "card",
+        "sceneId": "metric",
+        "paperPpt": {
+          "version": 1,
+          "family": "paper",
+          "mode": "outro",
+          "title": "把重复交给工作流",
+          "subtitle": "把时间留给判断与表达",
+          "items": [
+            "模板辅助",
+            "人工检查",
+            "专注创作"
+          ],
+          "itemsAt": [
+            0.08,
+            0.4625,
+            0.845
+          ],
+          "brand": "通用工作流",
+          "chapter": "创作流程",
+          "accent": "#08CAA0",
+          "sceneIndex": 20,
+          "sceneCount": 21
+        },
+        "text": "把重复交给工作流",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "zIndex": 3,
+        "visible": true,
+        "start": 47.708333333333336,
+        "end": 48.791666666666664,
+        "origin": "assistant",
+        "cueIds": [
+          "demo-cue-21"
+        ],
+        "reason": "中性演示工程：保留页面模式、场景顺序与时间轴。"
+      }
+    ],
+    "audioClips": [],
+    "materials": [],
+    "captionStyle": {
+      "enabled": false,
+      "fontFamily": "PingFang SC, sans-serif",
+      "fontSize": 54,
+      "color": "#FFFFFF",
+      "bottom": 3.3,
+      "strokeWidth": 4
+    },
+    "selectedVideoTemplate": null,
+    "draftMedia": {
+      "video": null,
+      "source": null,
+      "insert": null
+    },
+    "partTransforms": {},
+    "partTextOverrides": {},
+    "cardLayoutPresets": {},
+    "activeScene": "metric",
+    "showOverlayLayers": true,
+    "showLayoutGuides": false,
+    "editorMode": "timeline",
+    "videoMuted": true,
+    "videoVolume": 1,
+    "templateApplication": {
+      "version": 3,
+      "templateId": "paper-workflow-v1",
+      "name": "页面式创作流程示例",
+      "segments": 21,
+      "method": "中性页面工程 · 原始场景时序",
+      "requirements": []
+    }
+  }
+}

@@ -1,14 +1,15 @@
 import {useId,type ReactNode} from 'react'
 import type {ScriptContent} from './arrangement'
+import type {EnterpriseOptions} from './enterpriseMotion'
 import {instructorPlaceholder,placeholderImage,softwarePlaceholder} from './placeholderMedia'
 
 const C={ink:'#14355C',blue:'#3478E5',gold:'#FFCA43',muted:'#6982A3',green:'#2C9C88',coral:'#EE775C',paper:'#FFFFFF',line:'#C3D9F6'}
 const clamp=(v:number)=>Math.max(0,Math.min(1,v))
 const E=(t:number,a=0,d=.48)=>1-(1-clamp((t-a)/d))**3
 function T({s,x,y,size=38,col=C.ink,mid=false}:{s:string;x:number;y:number;size?:number;col?:string;mid?:boolean}){return <text x={x} y={y} fontSize={size} fill={col} fontWeight="800" textAnchor={mid?'middle':'start'}>{s}</text>}
-function Teacher({t,x,y,scale=1,flip=false}:{t:number;x:number;y:number;scale?:number;flip?:boolean}){
+function Teacher({t,x,y,scale=1,flip=false,instructorAssets}:{t:number;x:number;y:number;scale?:number;flip?:boolean;instructorAssets?:EnterpriseOptions['instructorAssets']}){
  const gesture=Math.sin(t*3.2)*Math.exp(-(t%2.8)*1.1),blink=t%4.6>4.26&&t%4.6<4.4
- const img=(part:'body'|'arm'|'head')=><image href={instructorPlaceholder(part)} width="261" height="345"/>
+ const img=(part:'body'|'arm'|'head')=><image href={instructorAssets?.[part]??instructorPlaceholder(part)} width="261" height="345"/>
  return <g data-part-id="mini-teacher" data-part-label="小讲师位置与朝向" transform={`translate(${x} ${y}) scale(${scale})`}><g transform={flip?'translate(261 0) scale(-1 1)':undefined}>
  <ellipse cx="130" cy="343" rx="100" ry="9" fill="#79A4DC" opacity=".2"/>
  <g transform={`translate(0 ${Math.sin(t*2)*1.3})`}><ellipse cx="180" cy="259" rx="16" ry="20" fill="#2864B8"/>{img('body')}<g transform={`rotate(${-5-gesture*14} 179 264)`}>{img('arm')}</g><g transform={`rotate(${Math.sin(t*1.7)*1.5+gesture*1.5} 135 240)`}>{img('head')}{blink&&<g><ellipse cx="112" cy="163" rx="15" ry="24" fill="#FFE5C8"/><ellipse cx="176" cy="172" rx="15" ry="25" fill="#FFE5C8"/><path d="M101 163q10 5 20 0m45 10q10 5 20 0" fill="none" stroke="#222" strokeWidth="4.5" strokeLinecap="round"/></g>}</g></g></g></g>
@@ -82,6 +83,6 @@ export function TeamInstructorCard({content:c,elapsed:t}:{content:ScriptContent;
  return <svg data-team-instructor={mode} data-source-time={s.toFixed(3)} viewBox="0 0 1440 1080" width="100%" height="100%" style={{position:'absolute',inset:0,fontFamily:'PingFang SC,Arial,sans-serif'}}>
  <defs><linearGradient id={'ti-'+id} x2="1" y2="1"><stop stopColor="#EDF5FF"/><stop offset="1" stopColor="#DAE9FF"/></linearGradient></defs><rect width="1440" height="1080" fill={'url(#ti-'+id+')'}/><path d="M0 916Q720 870 1440 916V1080H0Z" fill="#C7DDFC" opacity=".4"/>
  <g data-part-id="teaching-title" data-part-label="本页重点"><T s={c.title} x={720} y={121} size={c.title.length>19?52:62} mid/><path d="M618 167H822" stroke={C.gold} strokeWidth="10" strokeLinecap="round"/></g>
- {body}<Teacher t={s} {...teacher}/>
+ {body}<Teacher t={s} {...teacher} instructorAssets={c.enterprise?.instructorAssets}/>
  </svg>
 }

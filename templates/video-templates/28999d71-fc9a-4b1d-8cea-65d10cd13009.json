@@ -1,0 +1,1040 @@
+{
+  "format": "overlay-video-template",
+  "version": 1,
+  "id": "28999d71-fc9a-4b1d-8cea-65d10cd13009",
+  "revision": 1,
+  "name": "团队协作入门示例",
+  "description": "用于演示版式、节奏与运动行为的中性参考工程。",
+  "recipe": {
+    "version": 1,
+    "canvas": {
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4/3"
+    },
+    "palette": [
+      "#EDF5FF",
+      "#DAE9FF",
+      "#14355C",
+      "#3478E5",
+      "#FFCA43",
+      "#2C9C88",
+      "#EE775C",
+      "#FFFFFF"
+    ],
+    "captionStyle": {
+      "enabled": true,
+      "fontFamily": "PingFang SC,sans-serif",
+      "fontSize": 50,
+      "color": "#ffffff",
+      "bottom": 2.2,
+      "strokeWidth": 2.7,
+      "layoutOnly": false
+    },
+    "motions": [
+      {
+        "key": "team-instructor-opening",
+        "kind": "card",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 12.733,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1080
+        },
+        "fontFamily": "PingFang SC,sans-serif",
+        "color": "#14355C",
+        "title": "团队协作，从共同目标开始"
+      },
+      {
+        "key": "team-instructor-repeat",
+        "kind": "card",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 4.199999999999999,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1080
+        },
+        "fontFamily": "PingFang SC,sans-serif",
+        "color": "#14355C",
+        "title": "重复准备，能否一起完成？"
+      },
+      {
+        "key": "team-instructor-handoff",
+        "kind": "card",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 9.233,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1080
+        },
+        "fontFamily": "PingFang SC,sans-serif",
+        "color": "#14355C",
+        "title": "不同岗位，如何顺畅接力？"
+      },
+      {
+        "key": "team-instructor-turn",
+        "kind": "card",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 6.98,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1080
+        },
+        "fontFamily": "PingFang SC,sans-serif",
+        "color": "#14355C",
+        "title": "个人熟练，更要团队协同"
+      },
+      {
+        "key": "team-instructor-switches",
+        "kind": "card",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 5.4339999999999975,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1080
+        },
+        "fontFamily": "PingFang SC,sans-serif",
+        "color": "#14355C",
+        "title": "打开两项协作设置"
+      },
+      {
+        "key": "team-instructor-cooperation",
+        "kind": "card",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 7.900000000000006,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1080
+        },
+        "fontFamily": "PingFang SC,sans-serif",
+        "color": "#14355C",
+        "title": "第一步：共享同一个工作上下文"
+      },
+      {
+        "key": "team-instructor-relay",
+        "kind": "card",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 8.099999999999994,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1080
+        },
+        "fontFamily": "PingFang SC,sans-serif",
+        "color": "#14355C",
+        "title": "策划 → 文案 → 设计，接着推进"
+      },
+      {
+        "key": "team-instructor-agents",
+        "kind": "card",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 5.366,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1080
+        },
+        "fontFamily": "PingFang SC,sans-serif",
+        "color": "#14355C",
+        "title": "第二步：查看团队共享资源"
+      },
+      {
+        "key": "team-instructor-cleanup",
+        "kind": "card",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 7,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1080
+        },
+        "fontFamily": "PingFang SC,sans-serif",
+        "color": "#14355C",
+        "title": "整理草稿，沉淀可用方法"
+      },
+      {
+        "key": "team-instructor-reuse",
+        "kind": "card",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 8.599999999999994,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1080
+        },
+        "fontFamily": "PingFang SC,sans-serif",
+        "color": "#14355C",
+        "title": "一次跑通，全团队复用"
+      },
+      {
+        "key": "team-instructor-end",
+        "kind": "card",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 7.767333000000008,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1080
+        },
+        "fontFamily": "PingFang SC,sans-serif",
+        "color": "#14355C",
+        "title": "你的团队，处于哪个阶段？"
+      }
+    ],
+    "presenters": [
+      {
+        "role": "通用分层讲师图形",
+        "assets": [
+          "/library/teamteacher/instructor-body.svg",
+          "/library/teamteacher/instructor-arm.svg",
+          "/library/teamteacher/instructor-head.svg"
+        ],
+        "placement": "按本段信息量选择左、右、中央、下角，改变大小与朝向；不固定每页双栏",
+        "motion": "轻微点头、抬臂并跟随语速转动，动作保持中性。"
+      }
+    ],
+    "rules": [
+      "只有明确选用本模板时沿用整体视觉语言；新视频按新口播逐段重新设计，不固定复制页面顺序。",
+      "浅灰底、黑色文字、紫色强调、蓝色辅助；每段一个重点，避免装饰压过内容。",
+      "通用讲师图形放在内容旁边，按画面改变位置、比例与朝向；头、手臂与身体保持分层动作。",
+      "用对象和动作演示关系：独立工作、文档传递、岗位接力、草稿整理与方法分发；不以文字卡替代全部内容。",
+      "图解解释关系；界面示意使用通用图形，事实截图须由新项目提供并核对。",
+      "每一镜头只承担一个沟通任务，标题先给结论，图示随后解释原因。",
+      "标题区与示例区保持固定留白；换页时统一节奏，不突然改变字号与对齐。",
+      "保留新视频原声与完整同步字幕，只保留一套字幕；音效对齐动作，保证人声清楚。",
+      "公开模板不包含品牌、后台截图、示例人物、原始字幕或删段授权；新稿逐一替换核对。",
+      "本记录保存可预览工程与页面动作说明；定制渲染器含示例时序，新稿需重新编排或参数化。",
+      "保留满意原片和其他草稿；无明确要求不启动正式导出。"
+    ],
+    "title": "团队协作入门示例",
+    "description": "保留原始结构、时序和运动方式的中性公开示例。"
+  },
+  "referenceProject": {
+    "version": 7,
+    "cues": [
+      {
+        "id": "cue-1",
+        "text": "这是团队协作的示例讲解",
+        "start": 0.066,
+        "end": 1.3
+      },
+      {
+        "id": "cue-2",
+        "text": "先明确共同目标",
+        "start": 1.3,
+        "end": 3.5
+      },
+      {
+        "id": "cue-3",
+        "text": "把任务放进同一流程",
+        "start": 3.566,
+        "end": 5.066
+      },
+      {
+        "id": "cue-4",
+        "text": "逐项确认交接",
+        "start": 5.066,
+        "end": 6.933
+      },
+      {
+        "id": "cue-5",
+        "text": "复用成熟方法",
+        "start": 7.066,
+        "end": 9.7
+      },
+      {
+        "id": "cue-6",
+        "text": "让协作继续推进",
+        "start": 9.7,
+        "end": 12.466
+      },
+      {
+        "id": "cue-7",
+        "text": "这是团队协作的示例讲解",
+        "start": 12.733,
+        "end": 15.7
+      },
+      {
+        "id": "cue-8",
+        "text": "先明确共同目标",
+        "start": 15.733,
+        "end": 16.9
+      },
+      {
+        "id": "cue-9",
+        "text": "把任务放进同一流程",
+        "start": 16.933,
+        "end": 18.7
+      },
+      {
+        "id": "cue-10",
+        "text": "逐项确认交接",
+        "start": 18.7,
+        "end": 21.4
+      },
+      {
+        "id": "cue-11",
+        "text": "复用成熟方法",
+        "start": 21.4,
+        "end": 22.6
+      },
+      {
+        "id": "cue-12",
+        "text": "让协作继续推进",
+        "start": 22.6,
+        "end": 24.133
+      },
+      {
+        "id": "cue-13",
+        "text": "这是团队协作的示例讲解",
+        "start": 24.133,
+        "end": 25.933
+      },
+      {
+        "id": "cue-14",
+        "text": "先明确共同目标",
+        "start": 26.166,
+        "end": 29.1
+      },
+      {
+        "id": "cue-15",
+        "text": "把任务放进同一流程",
+        "start": 29.1,
+        "end": 30.32
+      },
+      {
+        "id": "cue-26",
+        "text": "逐项确认交接",
+        "start": 30.32,
+        "end": 32.78
+      },
+      {
+        "id": "cue-27",
+        "text": "复用成熟方法",
+        "start": 33.146,
+        "end": 35.28
+      },
+      {
+        "id": "cue-28",
+        "text": "让协作继续推进",
+        "start": 35.28,
+        "end": 38.58
+      },
+      {
+        "id": "cue-29",
+        "text": "这是团队协作的示例讲解",
+        "start": 38.58,
+        "end": 39.913
+      },
+      {
+        "id": "cue-30",
+        "text": "先明确共同目标",
+        "start": 39.913,
+        "end": 42.312999999999995
+      },
+      {
+        "id": "cue-31",
+        "text": "把任务放进同一流程",
+        "start": 42.446,
+        "end": 44.312999999999995
+      },
+      {
+        "id": "cue-32",
+        "text": "逐项确认交接",
+        "start": 44.312999999999995,
+        "end": 46.346000000000004
+      },
+      {
+        "id": "cue-33",
+        "text": "复用成熟方法",
+        "start": 46.480000000000004,
+        "end": 49.04599999999999
+      },
+      {
+        "id": "cue-34",
+        "text": "让协作继续推进",
+        "start": 49.08,
+        "end": 50.846000000000004
+      },
+      {
+        "id": "cue-35",
+        "text": "这是团队协作的示例讲解",
+        "start": 51.04599999999999,
+        "end": 52.745999999999995
+      },
+      {
+        "id": "cue-36",
+        "text": "先明确共同目标",
+        "start": 52.745999999999995,
+        "end": 54.58
+      },
+      {
+        "id": "cue-37",
+        "text": "把任务放进同一流程",
+        "start": 54.58,
+        "end": 56.480000000000004
+      },
+      {
+        "id": "cue-38",
+        "text": "逐项确认交接",
+        "start": 56.513000000000005,
+        "end": 58.113
+      },
+      {
+        "id": "cue-39",
+        "text": "复用成熟方法",
+        "start": 58.113,
+        "end": 59.946
+      },
+      {
+        "id": "cue-40",
+        "text": "让协作继续推进",
+        "start": 59.946,
+        "end": 61.346000000000004
+      },
+      {
+        "id": "cue-41",
+        "text": "这是团队协作的示例讲解",
+        "start": 61.346000000000004,
+        "end": 62.946
+      },
+      {
+        "id": "cue-42",
+        "text": "先明确共同目标",
+        "start": 62.946,
+        "end": 64.646
+      },
+      {
+        "id": "cue-43",
+        "text": "把任务放进同一流程",
+        "start": 64.646,
+        "end": 66.913
+      },
+      {
+        "id": "cue-44",
+        "text": "逐项确认交接",
+        "start": 66.946,
+        "end": 70.146
+      },
+      {
+        "id": "cue-45",
+        "text": "复用成熟方法",
+        "start": 70.446,
+        "end": 71.246
+      },
+      {
+        "id": "cue-46",
+        "text": "让协作继续推进",
+        "start": 71.246,
+        "end": 72.88
+      },
+      {
+        "id": "cue-47",
+        "text": "这是团队协作的示例讲解",
+        "start": 72.88,
+        "end": 75.54599999999999
+      },
+      {
+        "id": "cue-48",
+        "text": "先明确共同目标",
+        "start": 75.54599999999999,
+        "end": 77.913
+      },
+      {
+        "id": "cue-49",
+        "text": "把任务放进同一流程",
+        "start": 77.913,
+        "end": 78.713
+      },
+      {
+        "id": "cue-50",
+        "text": "逐项确认交接",
+        "start": 78.713,
+        "end": 81.313
+      },
+      {
+        "id": "cue-51",
+        "text": "复用成熟方法",
+        "start": 81.38,
+        "end": 82.08
+      },
+      {
+        "id": "cue-52",
+        "text": "让协作继续推进",
+        "start": 82.08,
+        "end": 83.146
+      }
+    ],
+    "currentTime": 0,
+    "duration": 83.310667,
+    "videoDuration": 83.310667,
+    "canvas": {
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4/3"
+    },
+    "presenter": {
+      "mode": "full",
+      "x": 50,
+      "y": 35,
+      "zoom": 1,
+      "size": 30,
+      "aboveEffects": false
+    },
+    "layouts": [],
+    "canvasLayers": [
+      {
+        "id": "team-instructor-opening",
+        "type": "card",
+        "sceneId": "fieldnotes",
+        "script": {
+          "placement": "bottom",
+          "palette": "blue",
+          "value": "flow",
+          "treatment": "enterprise",
+          "title": "团队协作，从共同目标开始",
+          "items": [],
+          "note": "",
+          "enterprise": {
+            "chapter": "teamteacher/opening",
+            "layout": "wide",
+            "assets": [],
+            "instructorAssets": {
+              "body": "/library/teamteacher/instructor-body.svg",
+              "arm": "/library/teamteacher/instructor-arm.svg",
+              "head": "/library/teamteacher/instructor-head.svg"
+            }
+          }
+        },
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1080,
+        "zIndex": 10,
+        "fontSize": 50,
+        "start": 0,
+        "end": 12.733,
+        "visible": true,
+        "origin": "assistant",
+        "cueIds": [
+          "cue-1",
+          "cue-2",
+          "cue-3",
+          "cue-4",
+          "cue-5",
+          "cue-6"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "team-instructor-repeat",
+        "type": "card",
+        "sceneId": "fieldnotes",
+        "script": {
+          "placement": "bottom",
+          "palette": "blue",
+          "value": "flow",
+          "treatment": "enterprise",
+          "title": "重复准备，能否一起完成？",
+          "items": [],
+          "note": "",
+          "enterprise": {
+            "chapter": "teamteacher/repeat",
+            "layout": "wide",
+            "assets": [],
+            "instructorAssets": {
+              "body": "/library/teamteacher/instructor-body.svg",
+              "arm": "/library/teamteacher/instructor-arm.svg",
+              "head": "/library/teamteacher/instructor-head.svg"
+            }
+          }
+        },
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1080,
+        "zIndex": 10,
+        "fontSize": 50,
+        "start": 12.733,
+        "end": 16.933,
+        "visible": true,
+        "origin": "assistant",
+        "cueIds": [
+          "cue-7",
+          "cue-8"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "team-instructor-handoff",
+        "type": "card",
+        "sceneId": "fieldnotes",
+        "script": {
+          "placement": "bottom",
+          "palette": "blue",
+          "value": "flow",
+          "treatment": "enterprise",
+          "title": "不同岗位，如何顺畅接力？",
+          "items": [],
+          "note": "",
+          "enterprise": {
+            "chapter": "teamteacher/handoff",
+            "layout": "wide",
+            "assets": [],
+            "instructorAssets": {
+              "body": "/library/teamteacher/instructor-body.svg",
+              "arm": "/library/teamteacher/instructor-arm.svg",
+              "head": "/library/teamteacher/instructor-head.svg"
+            }
+          }
+        },
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1080,
+        "zIndex": 10,
+        "fontSize": 50,
+        "start": 16.933,
+        "end": 26.166,
+        "visible": true,
+        "origin": "assistant",
+        "cueIds": [
+          "cue-9",
+          "cue-10",
+          "cue-11",
+          "cue-12",
+          "cue-13"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "team-instructor-turn",
+        "type": "card",
+        "sceneId": "fieldnotes",
+        "script": {
+          "placement": "bottom",
+          "palette": "blue",
+          "value": "flow",
+          "treatment": "enterprise",
+          "title": "个人熟练，更要团队协同",
+          "items": [],
+          "note": "",
+          "enterprise": {
+            "chapter": "teamteacher/turn",
+            "layout": "wide",
+            "assets": [],
+            "instructorAssets": {
+              "body": "/library/teamteacher/instructor-body.svg",
+              "arm": "/library/teamteacher/instructor-arm.svg",
+              "head": "/library/teamteacher/instructor-head.svg"
+            }
+          }
+        },
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1080,
+        "zIndex": 10,
+        "fontSize": 50,
+        "start": 26.166,
+        "end": 33.146,
+        "visible": true,
+        "origin": "assistant",
+        "cueIds": [
+          "cue-14",
+          "cue-15",
+          "cue-26"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "team-instructor-switches",
+        "type": "card",
+        "sceneId": "fieldnotes",
+        "script": {
+          "placement": "bottom",
+          "palette": "blue",
+          "value": "flow",
+          "treatment": "enterprise",
+          "title": "打开两项协作设置",
+          "items": [],
+          "note": "",
+          "enterprise": {
+            "chapter": "teamteacher/switches",
+            "layout": "wide",
+            "assets": [
+              {
+                "label": "logo",
+                "start": 0,
+                "url": "/library/teamteacher/logo.svg"
+              }
+            ],
+            "instructorAssets": {
+              "body": "/library/teamteacher/instructor-body.svg",
+              "arm": "/library/teamteacher/instructor-arm.svg",
+              "head": "/library/teamteacher/instructor-head.svg"
+            }
+          }
+        },
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1080,
+        "zIndex": 10,
+        "fontSize": 50,
+        "start": 33.146,
+        "end": 38.58,
+        "visible": true,
+        "origin": "assistant",
+        "cueIds": [
+          "cue-27",
+          "cue-28"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "team-instructor-cooperation",
+        "type": "card",
+        "sceneId": "fieldnotes",
+        "script": {
+          "placement": "bottom",
+          "palette": "blue",
+          "value": "flow",
+          "treatment": "enterprise",
+          "title": "第一步：共享同一个工作上下文",
+          "items": [],
+          "note": "",
+          "enterprise": {
+            "chapter": "teamteacher/cooperation",
+            "layout": "wide",
+            "assets": [
+              {
+                "label": "screen6",
+                "start": 0,
+                "url": "/library/teamteacher/screen6.svg"
+              }
+            ],
+            "instructorAssets": {
+              "body": "/library/teamteacher/instructor-body.svg",
+              "arm": "/library/teamteacher/instructor-arm.svg",
+              "head": "/library/teamteacher/instructor-head.svg"
+            }
+          }
+        },
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1080,
+        "zIndex": 10,
+        "fontSize": 50,
+        "start": 38.58,
+        "end": 46.480000000000004,
+        "visible": true,
+        "origin": "assistant",
+        "cueIds": [
+          "cue-29",
+          "cue-30",
+          "cue-31",
+          "cue-32"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "team-instructor-relay",
+        "type": "card",
+        "sceneId": "fieldnotes",
+        "script": {
+          "placement": "bottom",
+          "palette": "blue",
+          "value": "flow",
+          "treatment": "enterprise",
+          "title": "策划 → 文案 → 设计，接着推进",
+          "items": [],
+          "note": "",
+          "enterprise": {
+            "chapter": "teamteacher/relay",
+            "layout": "wide",
+            "assets": [],
+            "instructorAssets": {
+              "body": "/library/teamteacher/instructor-body.svg",
+              "arm": "/library/teamteacher/instructor-arm.svg",
+              "head": "/library/teamteacher/instructor-head.svg"
+            }
+          }
+        },
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1080,
+        "zIndex": 10,
+        "fontSize": 50,
+        "start": 46.480000000000004,
+        "end": 54.58,
+        "visible": true,
+        "origin": "assistant",
+        "cueIds": [
+          "cue-33",
+          "cue-34",
+          "cue-35",
+          "cue-36"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "team-instructor-agents",
+        "type": "card",
+        "sceneId": "fieldnotes",
+        "script": {
+          "placement": "bottom",
+          "palette": "blue",
+          "value": "flow",
+          "treatment": "enterprise",
+          "title": "第二步：查看团队共享资源",
+          "items": [],
+          "note": "",
+          "enterprise": {
+            "chapter": "teamteacher/agents",
+            "layout": "wide",
+            "assets": [
+              {
+                "label": "screen7",
+                "start": 0,
+                "url": "/library/teamteacher/screen7.svg"
+              }
+            ],
+            "instructorAssets": {
+              "body": "/library/teamteacher/instructor-body.svg",
+              "arm": "/library/teamteacher/instructor-arm.svg",
+              "head": "/library/teamteacher/instructor-head.svg"
+            }
+          }
+        },
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1080,
+        "zIndex": 10,
+        "fontSize": 50,
+        "start": 54.58,
+        "end": 59.946,
+        "visible": true,
+        "origin": "assistant",
+        "cueIds": [
+          "cue-37",
+          "cue-38",
+          "cue-39"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "team-instructor-cleanup",
+        "type": "card",
+        "sceneId": "fieldnotes",
+        "script": {
+          "placement": "bottom",
+          "palette": "blue",
+          "value": "flow",
+          "treatment": "enterprise",
+          "title": "整理草稿，沉淀可用方法",
+          "items": [],
+          "note": "",
+          "enterprise": {
+            "chapter": "teamteacher/cleanup",
+            "layout": "wide",
+            "assets": [],
+            "instructorAssets": {
+              "body": "/library/teamteacher/instructor-body.svg",
+              "arm": "/library/teamteacher/instructor-arm.svg",
+              "head": "/library/teamteacher/instructor-head.svg"
+            }
+          }
+        },
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1080,
+        "zIndex": 10,
+        "fontSize": 50,
+        "start": 59.946,
+        "end": 66.946,
+        "visible": true,
+        "origin": "assistant",
+        "cueIds": [
+          "cue-40",
+          "cue-41",
+          "cue-42",
+          "cue-43"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "team-instructor-reuse",
+        "type": "card",
+        "sceneId": "fieldnotes",
+        "script": {
+          "placement": "bottom",
+          "palette": "blue",
+          "value": "flow",
+          "treatment": "enterprise",
+          "title": "一次跑通，全团队复用",
+          "items": [],
+          "note": "",
+          "enterprise": {
+            "chapter": "teamteacher/reuse",
+            "layout": "wide",
+            "assets": [],
+            "instructorAssets": {
+              "body": "/library/teamteacher/instructor-body.svg",
+              "arm": "/library/teamteacher/instructor-arm.svg",
+              "head": "/library/teamteacher/instructor-head.svg"
+            }
+          }
+        },
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1080,
+        "zIndex": 10,
+        "fontSize": 50,
+        "start": 66.946,
+        "end": 75.54599999999999,
+        "visible": true,
+        "origin": "assistant",
+        "cueIds": [
+          "cue-44",
+          "cue-45",
+          "cue-46",
+          "cue-47"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "team-instructor-end",
+        "type": "card",
+        "sceneId": "fieldnotes",
+        "script": {
+          "placement": "bottom",
+          "palette": "blue",
+          "value": "flow",
+          "treatment": "enterprise",
+          "title": "你的团队，处于哪个阶段？",
+          "items": [],
+          "note": "",
+          "enterprise": {
+            "chapter": "teamteacher/end",
+            "layout": "wide",
+            "assets": [],
+            "instructorAssets": {
+              "body": "/library/teamteacher/instructor-body.svg",
+              "arm": "/library/teamteacher/instructor-arm.svg",
+              "head": "/library/teamteacher/instructor-head.svg"
+            }
+          }
+        },
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1080,
+        "zIndex": 10,
+        "fontSize": 50,
+        "start": 75.54599999999999,
+        "end": 83.310667,
+        "visible": true,
+        "origin": "assistant",
+        "cueIds": [
+          "cue-48",
+          "cue-49",
+          "cue-50",
+          "cue-51",
+          "cue-52"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      }
+    ],
+    "audioClips": [],
+    "materials": [
+      {
+        "id": "b1e0be03-3fdd-5d3a-9163-9bd48b600518",
+        "name": "通用会话协作示意图",
+        "url": "/library/teamteacher/screen6.svg",
+        "kind": "screenshot",
+        "tags": [
+          "公开中性示例"
+        ],
+        "width": 2112,
+        "height": 1024
+      },
+      {
+        "id": "aff249ae-16d0-5803-810d-eb899e83218d",
+        "name": "通用资源管理示意图",
+        "url": "/library/teamteacher/screen7.svg",
+        "kind": "screenshot",
+        "tags": [
+          "公开中性示例"
+        ],
+        "width": 2112,
+        "height": 1024
+      },
+      {
+        "id": "141da631-8a89-5872-9e99-6c8d04cee911",
+        "name": "通用工作流标志",
+        "url": "/library/teamteacher/logo.svg",
+        "kind": "logo",
+        "tags": [
+          "公开中性示例"
+        ]
+      }
+    ],
+    "captionStyle": {
+      "enabled": true,
+      "fontFamily": "PingFang SC,sans-serif",
+      "fontSize": 50,
+      "color": "#ffffff",
+      "bottom": 2.2,
+      "strokeWidth": 2.7,
+      "layoutOnly": false
+    },
+    "selectedVideoTemplate": null,
+    "draftMedia": {
+      "video": null,
+      "insert": null
+    },
+    "partTransforms": {},
+    "partTextOverrides": {},
+    "cardLayoutPresets": {},
+    "metric": {},
+    "compare": {},
+    "quote": {},
+    "rail": {},
+    "activeScene": "fieldnotes",
+    "showOverlayLayers": true,
+    "showLayoutGuides": false,
+    "editorMode": false,
+    "videoMuted": false,
+    "videoVolume": 86
+  },
+  "adaptation": {
+    "mode": "style-with-semantic-rearrangement",
+    "guide": "公开模板说明",
+    "renderer": "src/TeamInstructorCard.tsx"
+  },
+  "coverUrl": "/library/video-previews/oral/28999d71-fc9a-4b1d-8cea-65d10cd13009.jpg",
+  "previewUrl": "/library/video-previews/oral/28999d71-fc9a-4b1d-8cea-65d10cd13009.mp4"
+}

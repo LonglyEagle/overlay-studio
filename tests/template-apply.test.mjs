@@ -1,7 +1,25 @@
 import assert from 'node:assert/strict'
+import {readFile,mkdtemp,rm} from 'node:fs/promises'
+import {dirname,resolve} from 'node:path'
+import {fileURLToPath,pathToFileURL} from 'node:url'
+import {build} from 'esbuild'
 import test from 'node:test'
 import * as templateApply from '../src/applyVideoTemplate.ts'
 import {videoTemplateMotionKey} from '../src/videoTemplates.ts'
+import {referencePptIds} from '../src/referencePptModel.ts'
+import {createElement} from 'react'
+import {renderToStaticMarkup} from 'react-dom/server'
+
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'..')
+async function renderTeamCard(content,elapsed){
+ const directory=await mkdtemp(resolve(root,'.test-team-card-'))
+ try{
+  const outfile=resolve(directory,'component.mjs')
+  await build({entryPoints:[resolve(root,'src/TeamInstructorCard.tsx')],outfile,bundle:true,format:'esm',platform:'node',packages:'external',jsx:'automatic',logLevel:'silent'})
+  const {TeamInstructorCard}=await import(pathToFileURL(outfile).href)
+  return renderToStaticMarkup(createElement(TeamInstructorCard,{content,elapsed}))
+ }finally{await rm(directory,{recursive:true,force:true})}
+}
 
 const {applyVideoTemplate}=templateApply
 const syntheticId='00000000-0000-4000-8000-000000000001'
@@ -18,6 +36,7 @@ const current=()=>({
 })
 const settings=(mode,withCrop=false)=>({mode,x:50,y:35,zoom:1,size:24,aboveEffects:true,...(withCrop?{sourceCrop:{x:.1,y:.1,width:.5,height:.5,sourceAspect:16/9}}:{})})
 const enterprise=(chapter,value)=>({
+ title:'中性示例标题',items:['中性示例重点'],note:'',placement:'bottom',palette:['#14355C','#FFFFFF'],motion:1,
  value,treatment:chapter==='motion-v2'?'paperpromo':'enterprise',
  enterprise:{
   chapter,layout:'wide',accent:'green',hold:true,
@@ -103,4 +122,161 @@ test('canton application keeps only canton-v2 candidates',()=>{
  assert.equal(result.project.canvasLayers.length,3)
  assert.ok(result.project.canvasLayers.every(l=>l.keywordEffect.startsWith('canton-v2-')))
  assert.ok(result.project.layouts.every(layout=>!Object.hasOwn(layout.settings,'sourceCrop')))
+})
+
+const loadTemplate=async relative=>JSON.parse(await readFile(new URL(`../templates/${relative}`,import.meta.url),'utf8'))
+const videoTemplates=[
+ ['video-templates/28999d71-fc9a-4b1d-8cea-65d10cd13009.json','teamteacher'],
+ ['video-templates/c90e9d81-5e51-42ca-89b0-40c0e1a37ebe.json','paperpromo'],
+ ['video-templates/ea6dd260-ac10-46b9-a600-764ad2dedca6.json','canton'],
+]
+const pptTemplates=[
+ 'ppt-templates/paper-workflow-v1.json',
+ 'ppt-templates/emerald-tutorial-v1.json',
+ 'ppt-templates/mint-story-v1.json',
+]
+
+test('tracked public templates retain real scene identity, timing and visual structure',async()=>{
+ const team=await loadTemplate(videoTemplates[0][0])
+ const teamLayers=team.referenceProject.canvasLayers
+ const teamChapters=['opening','repeat','handoff','turn','switches','cooperation','relay','agents','cleanup','reuse','end']
+ assert.equal(teamLayers.length,teamChapters.length)
+ assert.deepEqual(teamLayers.map(layer=>layer.id),teamChapters.map(chapter=>`team-instructor-${chapter}`))
+ assert.deepEqual(teamLayers.map(layer=>layer.script.enterprise.chapter),teamChapters.map(chapter=>`teamteacher/${chapter}`))
+ assert.deepEqual(team.referenceProject.canvas,{width:1440,height:1080,aspectRatio:'4/3'})
+ assert.equal(team.recipe.motions.length,teamLayers.length)
+ assert.ok(teamLayers.every((layer,index)=>index===0||layer.start===teamLayers[index-1].end))
+ assert.ok(teamLayers.every(layer=>layer.end>layer.start&&layer.sceneId==='fieldnotes'))
+ assert.ok(teamLayers.every(layer=>Array.isArray(layer.script.enterprise.assets)&&layer.script.enterprise.assets.every(asset=>asset.url.startsWith('/library/teamteacher/'))))
+ assert.ok(team.recipe.palette.length>=5&&team.recipe.captionStyle&&team.recipe.presenters.length>0)
+
+ const paper=await loadTemplate(videoTemplates[1][0])
+ const paperLayers=paper.referenceProject.canvasLayers
+ const paperValues=['hook','growth','pain','v1','foundation','upgrade','three','generate','generation-flow','library','matching','ppt-intro','ppt-pages','everyone','own','thinking','value','handoff','group','comment']
+ assert.equal(paperLayers.length,paperValues.length)
+ assert.deepEqual(paperLayers.map(layer=>layer.id),paperValues.map((value,index)=>`paperpromo-${index}-${value}`))
+ assert.deepEqual(paperLayers.map(layer=>layer.script.value),paperValues)
+ assert.ok(paperLayers.every(layer=>layer.script.treatment==='paperpromo'&&layer.script.enterprise.chapter==='motion-v2'))
+ assert.ok(paperLayers.every((layer,index)=>index===0||layer.start===paperLayers[index-1].end))
+ assert.equal(paper.referenceProject.layouts.length,17)
+ assert.equal(paper.referenceProject.presenter.mode,'window')
+ assert.deepEqual(paper.referenceProject.presenter.frame,{left:77,top:12,width:20,height:44,radius:12})
+ assert.equal(paper.recipe.motions.length,paperLayers.length)
+ assert.ok(paperLayers.every(layer=>layer.fontFamily==='PingFang SC, sans-serif'))
+ assert.ok(paperLayers.every(layer=>layer.script.enterprise.assets.every(asset=>asset.url.startsWith('/library/paperpromo/'))))
+
+ const canton=await loadTemplate(videoTemplates[2][0])
+ const cantonLayers=canton.referenceProject.canvasLayers
+ const cantonEffects=['intro','question','compare','cost','audience','three','standards','assembly','phone','judgement','choice','career','skills','audience','roles','identity','upstream','outro']
+ assert.deepEqual(cantonLayers.slice(0,18).map(layer=>layer.keywordEffect),cantonEffects.map(effect=>`canton-v2-${effect}`))
+ assert.deepEqual(cantonLayers.slice(18).map(layer=>layer.id),['compare-a-18','compare-b-19','compare-a-20','compare-b-21'])
+ assert.deepEqual(canton.referenceProject.canvas,{width:1080,height:1920,aspectRatio:'9/16'})
+ assert.equal(canton.referenceProject.layouts.length,6)
+ assert.equal(canton.recipe.motions.length,17)
+ assert.ok(cantonLayers.slice(0,18).every((layer,index)=>layer.end>layer.start&&(index===0||layer.start>=cantonLayers[index-1].start)))
+ assert.equal(cantonLayers[0].start,.066)
+ assert.equal(cantonLayers[17].end,134.7)
+ for(const [relative] of videoTemplates){
+  const record=await loadTemplate(relative),layers=record.referenceProject.canvasLayers,end=Math.max(...layers.map(layer=>layer.end))
+  assert.equal(record.referenceProject.duration,end)
+  assert.equal(record.referenceProject.videoDuration,end)
+ }
+
+ const expectedPpt={
+  'paper-workflow-v1':21,'emerald-tutorial-v1':10,'mint-story-v1':11,
+ }
+ for(const relative of pptTemplates){
+  const record=await loadTemplate(relative)
+  const id=relative.split('/').at(-1).replace(/\.json$/,'')
+  assert.equal(record.id,id)
+  assert.equal(record.scenes.length,expectedPpt[id])
+  assert.deepEqual(record.scenes.map(scene=>scene.name),Array.from({length:expectedPpt[id]},(_,index)=>`中性示例 ${String(index+1).padStart(2,'0')}`))
+  assert.ok(record.scenes.every((scene,index)=>scene.end>scene.start&&(index===0||scene.start===record.scenes[index-1].end)))
+  assert.ok(record.scenes.every(scene=>scene.previewUrl.startsWith(`/library/ppt-previews/${id}/scenes/`)&&scene.posterUrl.startsWith(`/library/ppt-previews/${id}/scenes/`)))
+  assert.ok(record.pageModes.length>0&&record.palette.length>=5)
+  assert.ok(record.referenceProject&&record.referenceProject.canvasLayers.length===record.scenes.length)
+  assert.equal(record.referenceProject.duration,record.scenes.at(-1).end)
+  assert.deepEqual(record.referenceProject.canvas,{width:1080,height:1920,aspectRatio:'9/16'})
+  assert.deepEqual(record.referenceProject.canvasLayers.map(layer=>[layer.start,layer.end]),record.scenes.map(scene=>[scene.start,scene.end]))
+  assert.ok(record.referenceProject.canvasLayers.every(layer=>layer.paperPpt&&layer.paperPpt.version===1&&layer.paperPpt.family===referencePptIds[record.id]))
+ }
+})
+
+test('public demo pages preserve source mode order and expose only neutral editable data',async()=>{
+ const expectedModes={
+  'paper-workflow-v1':['counter','compare','grid','flow','chapter','input','storyboard','tracks','chapter','voice','controls','chapter','slots','preview','render','chapter','captions','hub','replace','loop','outro'],
+  'emerald-tutorial-v1':['hero','hero','checklist','hero','steps','upload','prompt','steps','result','outro'],
+  'mint-story-v1':['hook','problem','problem','timeline','cost','tool','upload','features','checklist','progress','outro'],
+ }
+ for(const relative of pptTemplates){
+  const record=await loadTemplate(relative),project=record.referenceProject
+  assert.deepEqual(project.canvasLayers.map(layer=>layer.paperPpt.mode),expectedModes[record.id])
+  for(const [index,layer] of project.canvasLayers.entries()){
+   const page=layer.paperPpt,duration=layer.end-layer.start
+   assert.equal(page.sceneIndex,index)
+   assert.equal(page.sceneCount,project.canvasLayers.length)
+   assert.equal(page.itemsAt.length,page.items.length)
+   assert.ok(page.itemsAt.every((at,itemIndex)=>at>=0&&at<=duration+.001&&(itemIndex===0||at>=page.itemsAt[itemIndex-1])))
+   assert.match(page.accent,/^#[0-9a-f]{6}$/i)
+   assert.ok(page.title&&page.brand&&page.chapter)
+  }
+ }
+})
+
+test('teamteacher demo declares and uses one neutral layered presenter asset set',async()=>{
+ const team=await loadTemplate(videoTemplates[0][0])
+ const assets={body:'/library/teamteacher/instructor-body.svg',arm:'/library/teamteacher/instructor-arm.svg',head:'/library/teamteacher/instructor-head.svg'}
+ assert.deepEqual(team.recipe.presenters[0].assets,Object.values(assets))
+ for(const layer of team.referenceProject.canvasLayers)assert.deepEqual(layer.script.enterprise.instructorAssets,assets)
+ const markup=await renderTeamCard(team.referenceProject.canvasLayers[0].script,10)
+ for(const url of Object.values(assets))assert.ok(markup.includes(`href="${url}"`))
+ assert.equal(markup.includes('data:image/svg+xml'),false)
+ const forbidden=value=>{
+  if(Array.isArray(value))return value.some(forbidden)
+  if(value&&typeof value==='object')return Object.entries(value).some(([key,child])=>key==='source'||forbidden(child))
+  return false
+ }
+ assert.equal(forbidden(team),false)
+ assert.equal(forbidden(await loadTemplate(videoTemplates[1][0])),false)
+ assert.equal(forbidden(await loadTemplate(videoTemplates[2][0])),false)
+})
+
+test('paperpromo public assets preserve static and video slot types',async()=>{
+ const paper=await loadTemplate(videoTemplates[1][0])
+ for(const layer of paper.referenceProject.canvasLayers){
+  for(const asset of layer.script.enterprise.assets){
+   const extension=/^(?:rec\d+|work-\d+|generated)$/.test(asset.label)?'mp4':'svg'
+   assert.equal(asset.url,`/library/paperpromo/${asset.label}.${extension}`,`${layer.script.value}/${asset.label}`)
+  }
+ }
+ for(const material of paper.referenceProject.materials){
+  const video=material.url.endsWith('.mp4')
+  assert.equal(material.type,video?'video':'image',material.url)
+  assert.equal(material.mime,video?'video/mp4':'image/svg+xml',material.url)
+  assert.equal(material.kind,video?'video':'image',material.url)
+ }
+})
+
+test('real public video templates apply without importing private references',async()=>{
+ for(const [relative,family] of videoTemplates){
+  const record=await loadTemplate(relative)
+  const snapshot=structuredClone(record)
+  assert.doesNotMatch(JSON.stringify(record),/\/__studio\/media\/|file:\/\/\/|[A-Za-z]:\\|三年多|两年多|几百万元/)
+  let result
+  assert.doesNotThrow(()=>{result=applyVideoTemplate(record,current(),(()=>{let n=0;return()=>`real-${family}-${n++}`})())})
+  assert.equal(result.project.templateApplication.templateId,record.id)
+  assert.equal(result.project.canvasLayers.length,result.segments)
+  assert.ok(result.motions>0)
+  for(const layer of result.project.canvasLayers){
+   if(family==='canton')assert.match(layer.keywordEffect,/^canton-v2-/)
+   else{
+    assert.ok(layer.script&&typeof layer.script==='object')
+    assert.ok(layer.script.enterprise&&typeof layer.script.enterprise==='object')
+    assert.ok(layer.script.enterprise.assets.every(asset=>asset.url.startsWith('/library/')))
+    assert.equal(Object.hasOwn(layer.script.enterprise,'sourceCrop'),false)
+   }
+  }
+  assert.ok(result.project.layouts.every(layout=>!Object.hasOwn(layout.settings,'sourceCrop')))
+  assert.deepEqual(record,snapshot)
+ }
 })

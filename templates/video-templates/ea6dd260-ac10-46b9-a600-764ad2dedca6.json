@@ -1,0 +1,1486 @@
+{
+  "format": "overlay-video-template",
+  "version": 1,
+  "id": "ea6dd260-ac10-46b9-a600-764ad2dedca6",
+  "revision": 1,
+  "name": "同题方案比较示例",
+  "description": "用于演示版式、节奏与运动行为的中性参考工程。",
+  "recipe": {
+    "version": 1,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "aspectRatio": "9/16"
+    },
+    "palette": [
+      "#edf3fa",
+      "#9468f5",
+      "#d6ff69",
+      "#f18fc5",
+      "#514bec",
+      "#171326"
+    ],
+    "captionStyle": {
+      "enabled": true,
+      "fontFamily": "PingFang SC, sans-serif",
+      "fontSize": 42,
+      "color": "#ffffff",
+      "bottom": 5.4,
+      "strokeWidth": 3
+    },
+    "motions": [
+      {
+        "key": "canton-v2-intro",
+        "kind": "keyword",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 2.934,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "fontFamily": "PingFang SC, sans-serif",
+        "textStyle": "kinetic",
+        "title": "AI 工作流示例"
+      },
+      {
+        "key": "canton-v2-question",
+        "kind": "keyword",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 5.799999999999999,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "fontFamily": "PingFang SC, sans-serif",
+        "textStyle": "kinetic",
+        "title": "任务不同，方案也可以不同"
+      },
+      {
+        "key": "canton-v2-compare",
+        "kind": "keyword",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 15.567000000000002,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "fontFamily": "PingFang SC, sans-serif",
+        "textStyle": "kinetic",
+        "title": "两种方案，并排比较"
+      },
+      {
+        "key": "canton-v2-cost",
+        "kind": "keyword",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 4.232999999999997,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "fontFamily": "PingFang SC, sans-serif",
+        "textStyle": "kinetic",
+        "title": "先看流程，再看结果"
+      },
+      {
+        "key": "canton-v2-audience",
+        "kind": "keyword",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 7.016999999999996,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "fontFamily": "PingFang SC, sans-serif",
+        "textStyle": "kinetic",
+        "title": "把关键步骤列清楚"
+      },
+      {
+        "key": "canton-v2-three",
+        "kind": "keyword",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 6.466000000000001,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "fontFamily": "PingFang SC, sans-serif",
+        "textStyle": "kinetic",
+        "title": "三项准备，逐项确认"
+      },
+      {
+        "key": "canton-v2-standards",
+        "kind": "keyword",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 8,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "fontFamily": "PingFang SC, sans-serif",
+        "textStyle": "kinetic",
+        "title": "统一标准，稳定执行"
+      },
+      {
+        "key": "canton-v2-assembly",
+        "kind": "keyword",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 6.0660000000000025,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "fontFamily": "PingFang SC, sans-serif",
+        "textStyle": "kinetic",
+        "title": "模块组合，按需调整"
+      },
+      {
+        "key": "canton-v2-phone",
+        "kind": "keyword",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 12.184000000000005,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "fontFamily": "PingFang SC, sans-serif",
+        "textStyle": "kinetic",
+        "title": "移动端也要清楚易读"
+      },
+      {
+        "key": "canton-v2-judgement",
+        "kind": "keyword",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 11.632999999999996,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "fontFamily": "PingFang SC, sans-serif",
+        "textStyle": "kinetic",
+        "title": "判断标准保持中性"
+      },
+      {
+        "key": "canton-v2-choice",
+        "kind": "keyword",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 7.700000000000003,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "fontFamily": "PingFang SC, sans-serif",
+        "textStyle": "kinetic",
+        "title": "选择适合当前任务的方案"
+      },
+      {
+        "key": "canton-v2-career",
+        "kind": "keyword",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 4.783000000000001,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "fontFamily": "PingFang SC, sans-serif",
+        "textStyle": "kinetic",
+        "title": "经验积累，专注方法"
+      },
+      {
+        "key": "canton-v2-skills",
+        "kind": "keyword",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 11.100000000000009,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "fontFamily": "PingFang SC, sans-serif",
+        "textStyle": "kinetic",
+        "title": "技能训练，持续复盘"
+      },
+      {
+        "key": "canton-v2-roles",
+        "kind": "keyword",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 5.334000000000003,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "fontFamily": "PingFang SC, sans-serif",
+        "textStyle": "kinetic",
+        "title": "面向不同场景调整表达"
+      },
+      {
+        "key": "canton-v2-identity",
+        "kind": "keyword",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 4.450000000000003,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "fontFamily": "PingFang SC, sans-serif",
+        "textStyle": "kinetic",
+        "title": "形成自己的方法"
+      },
+      {
+        "key": "canton-v2-upstream",
+        "kind": "keyword",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 5.334000000000017,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "fontFamily": "PingFang SC, sans-serif",
+        "textStyle": "kinetic",
+        "title": "从输入到输出，完整走一遍"
+      },
+      {
+        "key": "canton-v2-outro",
+        "kind": "keyword",
+        "role": "中性示例：保留原有关键帧、布局和运动方式，仅替换内容与素材。",
+        "seconds": 4.399999999999977,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "fontFamily": "PingFang SC, sans-serif",
+        "textStyle": "kinetic",
+        "title": "你更喜欢哪种表达？"
+      }
+    ],
+    "presenters": [
+      {
+        "settings": {
+          "mode": "circle",
+          "x": 50,
+          "y": 22,
+          "zoom": 1.4,
+          "size": 23,
+          "frame": {
+            "left": 73,
+            "top": 3,
+            "width": 23,
+            "height": 12.9375,
+            "radius": 50
+          },
+          "aboveEffects": true,
+          "backdrop": "paper"
+        },
+        "transition": 0.45
+      }
+    ],
+    "rules": [
+      "复用配色、物件动作、排版与转场语法，不复用示例字幕、人物、数字、名称和素材。",
+      "按新文案选择、改写或新做动效；不是固定顺序套版，也不是自动匹配全文。",
+      "同屏视频标注实际名称；截图逐一核对来源、对象、数字和口播是否一致。",
+      "避开新视频的人脸与字幕；人物圆窗位置和裁切必须重新核对。",
+      "连续全屏动效合并人物布局，避免短间隙里先放大又缩小；一个层级只做一次进退场。",
+      "收尾画面保持到最后一帧；不自动启动导出。"
+    ],
+    "title": "同题方案比较示例",
+    "description": "保留原始结构、时序和运动方式的中性公开示例。"
+  },
+  "referenceProject": {
+    "version": 7,
+    "cues": [
+      {
+        "id": "cue-1",
+        "text": "先看一个简单例子",
+        "start": 0.066,
+        "end": 2.9
+      },
+      {
+        "id": "cue-2",
+        "text": "两种方案并排比较",
+        "start": 3.166,
+        "end": 5.866
+      },
+      {
+        "id": "cue-3",
+        "text": "标准步骤保持一致",
+        "start": 5.866,
+        "end": 8.5
+      },
+      {
+        "id": "cue-4",
+        "text": "重点放在稳定执行",
+        "start": 8.966,
+        "end": 11.7
+      },
+      {
+        "id": "cue-5",
+        "text": "模板辅助完成重复工作",
+        "start": 11.833,
+        "end": 14.1
+      },
+      {
+        "id": "cue-6",
+        "text": "最后检查整体效果",
+        "start": 14.5,
+        "end": 16
+      },
+      {
+        "id": "cue-7",
+        "text": "先看一个简单例子",
+        "start": 16.066,
+        "end": 18.1
+      },
+      {
+        "id": "cue-8",
+        "text": "两种方案并排比较",
+        "start": 18.233,
+        "end": 20.333
+      },
+      {
+        "id": "cue-9",
+        "text": "标准步骤保持一致",
+        "start": 20.733,
+        "end": 24.533
+      },
+      {
+        "id": "cue-10",
+        "text": "重点放在稳定执行",
+        "start": 24.533,
+        "end": 26
+      },
+      {
+        "id": "cue-11",
+        "text": "模板辅助完成重复工作",
+        "start": 26.033,
+        "end": 28.766
+      },
+      {
+        "id": "cue-12",
+        "text": "最后检查整体效果",
+        "start": 29.033,
+        "end": 31.7
+      },
+      {
+        "id": "cue-13",
+        "text": "先看一个简单例子",
+        "start": 32.166,
+        "end": 32.966
+      },
+      {
+        "id": "cue-14",
+        "text": "两种方案并排比较",
+        "start": 32.966,
+        "end": 36.233
+      },
+      {
+        "id": "cue-15",
+        "text": "标准步骤保持一致",
+        "start": 36.3,
+        "end": 37.933
+      },
+      {
+        "id": "cue-16",
+        "text": "重点放在稳定执行",
+        "start": 37.933,
+        "end": 40.133
+      },
+      {
+        "id": "cue-17",
+        "text": "模板辅助完成重复工作",
+        "start": 40.133,
+        "end": 42.766
+      },
+      {
+        "id": "cue-18",
+        "text": "最后检查整体效果",
+        "start": 43,
+        "end": 44.8
+      },
+      {
+        "id": "cue-19",
+        "text": "先看一个简单例子",
+        "start": 45.1,
+        "end": 46.733
+      },
+      {
+        "id": "cue-20",
+        "text": "两种方案并排比较",
+        "start": 46.733,
+        "end": 48.166
+      },
+      {
+        "id": "cue-21",
+        "text": "标准步骤保持一致",
+        "start": 48.433,
+        "end": 50.433
+      },
+      {
+        "id": "cue-22",
+        "text": "重点放在稳定执行",
+        "start": 51,
+        "end": 52.466
+      },
+      {
+        "id": "cue-23",
+        "text": "模板辅助完成重复工作",
+        "start": 52.466,
+        "end": 55
+      },
+      {
+        "id": "cue-24",
+        "text": "最后检查整体效果",
+        "start": 55.1,
+        "end": 57.066
+      },
+      {
+        "id": "cue-25",
+        "text": "先看一个简单例子",
+        "start": 57.3,
+        "end": 60.833
+      },
+      {
+        "id": "cue-26",
+        "text": "两种方案并排比较",
+        "start": 60.866,
+        "end": 62.866
+      },
+      {
+        "id": "cue-27",
+        "text": "标准步骤保持一致",
+        "start": 63.033,
+        "end": 66.366
+      },
+      {
+        "id": "cue-28",
+        "text": "重点放在稳定执行",
+        "start": 66.566,
+        "end": 69.7
+      },
+      {
+        "id": "cue-29",
+        "text": "模板辅助完成重复工作",
+        "start": 69.7,
+        "end": 71.5
+      },
+      {
+        "id": "cue-48",
+        "text": "最后检查整体效果",
+        "start": 71.5,
+        "end": 72.6
+      },
+      {
+        "id": "cue-49",
+        "text": "先看一个简单例子",
+        "start": 72.6,
+        "end": 74.666
+      },
+      {
+        "id": "cue-30",
+        "text": "两种方案并排比较",
+        "start": 74.8,
+        "end": 77.666
+      },
+      {
+        "id": "cue-31",
+        "text": "标准步骤保持一致",
+        "start": 77.766,
+        "end": 80.033
+      },
+      {
+        "id": "cue-50",
+        "text": "重点放在稳定执行",
+        "start": 80.033,
+        "end": 82.833
+      },
+      {
+        "id": "cue-32",
+        "text": "模板辅助完成重复工作",
+        "start": 83.133,
+        "end": 85.333
+      },
+      {
+        "id": "cue-33",
+        "text": "最后检查整体效果",
+        "start": 85.466,
+        "end": 89.066
+      },
+      {
+        "id": "cue-34",
+        "text": "先看一个简单例子",
+        "start": 89.066,
+        "end": 90.833
+      },
+      {
+        "id": "cue-35",
+        "text": "两种方案并排比较",
+        "start": 91.266,
+        "end": 92.366
+      },
+      {
+        "id": "cue-36",
+        "text": "标准步骤保持一致",
+        "start": 92.366,
+        "end": 95.933
+      },
+      {
+        "id": "cue-51",
+        "text": "重点放在稳定执行",
+        "start": 96.3,
+        "end": 98.866
+      },
+      {
+        "id": "cue-52",
+        "text": "模板辅助完成重复工作",
+        "start": 98.866,
+        "end": 102.033
+      },
+      {
+        "id": "cue-37",
+        "text": "最后检查整体效果",
+        "start": 102.133,
+        "end": 103.633
+      },
+      {
+        "id": "cue-38",
+        "text": "先看一个简单例子",
+        "start": 103.833,
+        "end": 105.633
+      },
+      {
+        "id": "cue-53",
+        "text": "两种方案并排比较",
+        "start": 105.633,
+        "end": 107.4
+      },
+      {
+        "id": "cue-39",
+        "text": "标准步骤保持一致",
+        "start": 107.4,
+        "end": 110.633
+      },
+      {
+        "id": "cue-40",
+        "text": "重点放在稳定执行",
+        "start": 110.7,
+        "end": 114.666
+      },
+      {
+        "id": "cue-54",
+        "text": "模板辅助完成重复工作",
+        "start": 114.666,
+        "end": 117.033
+      },
+      {
+        "id": "cue-41",
+        "text": "最后检查整体效果",
+        "start": 117.1,
+        "end": 120
+      },
+      {
+        "id": "cue-42",
+        "text": "先看一个简单例子",
+        "start": 120.066,
+        "end": 123.2
+      },
+      {
+        "id": "cue-43",
+        "text": "两种方案并排比较",
+        "start": 123.233,
+        "end": 124.9
+      },
+      {
+        "id": "cue-44",
+        "text": "标准步骤保持一致",
+        "start": 124.966,
+        "end": 127.833
+      },
+      {
+        "id": "cue-45",
+        "text": "重点放在稳定执行",
+        "start": 127.833,
+        "end": 130.033
+      },
+      {
+        "id": "cue-46",
+        "text": "模板辅助完成重复工作",
+        "start": 130.3,
+        "end": 133.433
+      },
+      {
+        "id": "cue-47",
+        "text": "最后检查整体效果",
+        "start": 133.433,
+        "end": 134.7
+      }
+    ],
+    "currentTime": 0,
+    "presenter": {
+      "mode": "full",
+      "x": 50,
+      "y": 35,
+      "zoom": 1,
+      "size": 23
+    },
+    "layouts": [
+      {
+        "id": "canton-circle-3.166",
+        "start": 3.166,
+        "end": 28.766,
+        "transition": 0.45,
+        "offset": 0,
+        "settings": {
+          "mode": "circle",
+          "x": 50,
+          "y": 22,
+          "zoom": 1.4,
+          "size": 23,
+          "frame": {
+            "left": 73,
+            "top": 3,
+            "width": 23,
+            "height": 12.9375,
+            "radius": 50
+          },
+          "aboveEffects": true,
+          "backdrop": "paper"
+        },
+        "cueIds": [
+          "cue-2",
+          "cue-3",
+          "cue-4",
+          "cue-5",
+          "cue-6",
+          "cue-7",
+          "cue-8",
+          "cue-9",
+          "cue-10",
+          "cue-11"
+        ],
+        "reason": "中性示例布局，保留原始位置与转场。"
+      },
+      {
+        "id": "canton-circle-43",
+        "start": 43,
+        "end": 57.066,
+        "transition": 0.45,
+        "offset": 0,
+        "settings": {
+          "mode": "circle",
+          "x": 50,
+          "y": 22,
+          "zoom": 1.4,
+          "size": 23,
+          "frame": {
+            "left": 73,
+            "top": 3,
+            "width": 23,
+            "height": 12.9375,
+            "radius": 50
+          },
+          "aboveEffects": true,
+          "backdrop": "paper"
+        },
+        "cueIds": [
+          "cue-18",
+          "cue-19",
+          "cue-20",
+          "cue-21",
+          "cue-22",
+          "cue-23",
+          "cue-24"
+        ],
+        "reason": "中性示例布局，保留原始位置与转场。"
+      },
+      {
+        "id": "canton-circle-83.133",
+        "start": 83.133,
+        "end": 90.833,
+        "transition": 0.45,
+        "offset": 0,
+        "settings": {
+          "mode": "circle",
+          "x": 50,
+          "y": 22,
+          "zoom": 1.4,
+          "size": 23,
+          "frame": {
+            "left": 73,
+            "top": 3,
+            "width": 23,
+            "height": 12.9375,
+            "radius": 50
+          },
+          "aboveEffects": true,
+          "backdrop": "paper"
+        },
+        "cueIds": [
+          "cue-32",
+          "cue-33",
+          "cue-34"
+        ],
+        "reason": "中性示例布局，保留原始位置与转场。"
+      },
+      {
+        "id": "canton-circle-96.3",
+        "start": 96.3,
+        "end": 107.4,
+        "transition": 0.45,
+        "offset": 0,
+        "settings": {
+          "mode": "circle",
+          "x": 50,
+          "y": 22,
+          "zoom": 1.4,
+          "size": 23,
+          "frame": {
+            "left": 73,
+            "top": 3,
+            "width": 23,
+            "height": 12.9375,
+            "radius": 50
+          },
+          "aboveEffects": true,
+          "backdrop": "paper"
+        },
+        "cueIds": [
+          "cue-51",
+          "cue-52",
+          "cue-37",
+          "cue-38",
+          "cue-53"
+        ],
+        "reason": "中性示例布局，保留原始位置与转场。"
+      },
+      {
+        "id": "canton-circle-114.666",
+        "start": 114.666,
+        "end": 120,
+        "transition": 0.45,
+        "offset": 0,
+        "settings": {
+          "mode": "circle",
+          "x": 50,
+          "y": 22,
+          "zoom": 1.4,
+          "size": 23,
+          "frame": {
+            "left": 73,
+            "top": 3,
+            "width": 23,
+            "height": 12.9375,
+            "radius": 50
+          },
+          "aboveEffects": true,
+          "backdrop": "paper"
+        },
+        "cueIds": [
+          "cue-54",
+          "cue-41"
+        ],
+        "reason": "中性示例布局，保留原始位置与转场。"
+      },
+      {
+        "id": "canton-circle-124.966",
+        "start": 124.966,
+        "end": 134.7,
+        "transition": 0.45,
+        "offset": 0,
+        "settings": {
+          "mode": "circle",
+          "x": 50,
+          "y": 22,
+          "zoom": 1.4,
+          "size": 23,
+          "frame": {
+            "left": 73,
+            "top": 3,
+            "width": 23,
+            "height": 12.9375,
+            "radius": 50
+          },
+          "aboveEffects": true,
+          "backdrop": "paper"
+        },
+        "cueIds": [
+          "cue-44",
+          "cue-45",
+          "cue-46",
+          "cue-47"
+        ],
+        "reason": "中性示例布局，保留原始位置与转场。"
+      }
+    ],
+    "audioClips": [],
+    "captionStyle": {
+      "enabled": true,
+      "fontFamily": "PingFang SC, sans-serif",
+      "fontSize": 42,
+      "color": "#ffffff",
+      "bottom": 5.4,
+      "strokeWidth": 3
+    },
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "aspectRatio": "9/16"
+    },
+    "duration": 134.7,
+    "canvasLayers": [
+      {
+        "id": "canton-intro-0.066",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-intro",
+        "text": "AI 工作流示例",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 0.066,
+        "end": 3,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-1"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "canton-question-3.166",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-question",
+        "text": "任务不同，方案也可以不同",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 3.166,
+        "end": 8.966,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-2",
+          "cue-3"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "canton-compare-8.966",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-compare",
+        "text": "两种方案，并排比较",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 8.966,
+        "end": 24.533,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-4",
+          "cue-5",
+          "cue-6",
+          "cue-7",
+          "cue-8",
+          "cue-9"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "canton-cost-24.533",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-cost",
+        "text": "先看流程，再看结果",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 24.533,
+        "end": 28.766,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-10",
+          "cue-11"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "canton-audience-29.216",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-audience",
+        "text": "把关键步骤列清楚",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 29.216,
+        "end": 36.233,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-12",
+          "cue-13",
+          "cue-14"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "canton-three-36.3",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-three",
+        "text": "三项准备，逐项确认",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 36.3,
+        "end": 42.766,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-15",
+          "cue-16",
+          "cue-17"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "canton-standards-43",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-standards",
+        "text": "统一标准，稳定执行",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 43,
+        "end": 51,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-18",
+          "cue-19",
+          "cue-20",
+          "cue-21"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "canton-assembly-51",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-assembly",
+        "text": "模块组合，按需调整",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 51,
+        "end": 57.066,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-22",
+          "cue-23",
+          "cue-24"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "canton-phone-57.3",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-phone",
+        "text": "移动端也要清楚易读",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 57.516,
+        "end": 69.7,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-25",
+          "cue-26",
+          "cue-27",
+          "cue-28"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "canton-judgement-71.5",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-judgement",
+        "text": "判断标准保持中性",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 71.5,
+        "end": 83.133,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-48",
+          "cue-49",
+          "cue-30",
+          "cue-31",
+          "cue-50"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "canton-choice-83.133",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-choice",
+        "text": "选择适合当前任务的方案",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 83.133,
+        "end": 90.833,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-32",
+          "cue-33",
+          "cue-34"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "canton-career-91.266",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-career",
+        "text": "经验积累，专注方法",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 91.283,
+        "end": 96.066,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-35",
+          "cue-36"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "canton-skills-96.3",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-skills",
+        "text": "技能训练，持续复盘",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 96.3,
+        "end": 107.4,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-51",
+          "cue-52",
+          "cue-37",
+          "cue-38",
+          "cue-53"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "canton-audience-107.4",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-audience",
+        "text": "面向不同场景调整表达",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 107.85000000000001,
+        "end": 114.666,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-39",
+          "cue-40"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "canton-roles-114.666",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-roles",
+        "text": "角色分工，衔接顺畅",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 114.666,
+        "end": 120,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-54",
+          "cue-41"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "canton-identity-120.45",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-identity",
+        "text": "形成自己的方法",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 120.45,
+        "end": 124.9,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-42",
+          "cue-43"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "canton-upstream-124.966",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-upstream",
+        "text": "从输入到输出，完整走一遍",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 124.966,
+        "end": 130.3,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-44",
+          "cue-45"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "canton-outro-130.3",
+        "type": "text",
+        "textStyle": "kinetic",
+        "keywordEffect": "canton-v2-outro",
+        "text": "你更喜欢哪种表达？",
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "start": 130.3,
+        "end": 134.7,
+        "zIndex": 200,
+        "visible": true,
+        "fontSize": 48,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-46",
+          "cue-47"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "compare-a-18",
+        "type": "image",
+        "mediaType": "video",
+        "assetUrl": "/library/canton/compare-a.mp4",
+        "assetName": "中性对照片段",
+        "sourceOffset": 0,
+        "presentation": {
+          "frame": "plain",
+          "fit": "contain",
+          "motion": "fade",
+          "motionDuration": 0.3
+        },
+        "x": 40,
+        "y": 700,
+        "width": 480,
+        "height": 270,
+        "start": 8.966,
+        "end": 24.533,
+        "zIndex": 30,
+        "visible": true,
+        "fontSize": 42,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-4",
+          "cue-5",
+          "cue-6",
+          "cue-7",
+          "cue-8",
+          "cue-9"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "compare-b-19",
+        "type": "image",
+        "mediaType": "video",
+        "assetUrl": "/library/canton/compare-b.mp4",
+        "assetName": "中性对照片段",
+        "sourceOffset": 0,
+        "presentation": {
+          "frame": "plain",
+          "fit": "contain",
+          "motion": "fade",
+          "motionDuration": 0.3
+        },
+        "x": 560,
+        "y": 700,
+        "width": 480,
+        "height": 270,
+        "start": 8.966,
+        "end": 24.533,
+        "zIndex": 31,
+        "visible": true,
+        "fontSize": 42,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-4",
+          "cue-5",
+          "cue-6",
+          "cue-7",
+          "cue-8",
+          "cue-9"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "compare-a-20",
+        "type": "image",
+        "mediaType": "video",
+        "assetUrl": "/library/canton/compare-a.mp4",
+        "assetName": "中性对照片段",
+        "sourceOffset": 10.2,
+        "presentation": {
+          "frame": "plain",
+          "fit": "contain",
+          "motion": "fade",
+          "motionDuration": 0.3
+        },
+        "x": 40,
+        "y": 700,
+        "width": 480,
+        "height": 270,
+        "start": 130.3,
+        "end": 134.7,
+        "zIndex": 30,
+        "visible": true,
+        "fontSize": 42,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-46",
+          "cue-47"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      },
+      {
+        "id": "compare-b-21",
+        "type": "image",
+        "mediaType": "video",
+        "assetUrl": "/library/canton/compare-b.mp4",
+        "assetName": "中性对照片段",
+        "sourceOffset": 10.2,
+        "presentation": {
+          "frame": "plain",
+          "fit": "contain",
+          "motion": "fade",
+          "motionDuration": 0.3
+        },
+        "x": 560,
+        "y": 700,
+        "width": 480,
+        "height": 270,
+        "start": 130.3,
+        "end": 134.7,
+        "zIndex": 31,
+        "visible": true,
+        "fontSize": 42,
+        "fontFamily": "PingFang SC, sans-serif",
+        "origin": "assistant",
+        "cueIds": [
+          "cue-46",
+          "cue-47"
+        ],
+        "reason": "中性示例：保留原版式、关键帧和运动方式。"
+      }
+    ],
+    "partTransforms": {},
+    "partTextOverrides": {},
+    "materials": [
+      {
+        "id": "794f11d7-7c83-5640-bc92-f2767bc2f0fd",
+        "mime": "video/mp4",
+        "type": "video",
+        "name": "中性对照片段 A",
+        "url": "/library/canton/compare-a.mp4",
+        "kind": "video",
+        "duration": 15.1,
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "31be696c-befe-5995-80d6-47839fd554f7",
+        "mime": "video/mp4",
+        "type": "video",
+        "name": "中性对照片段 B",
+        "url": "/library/canton/compare-b.mp4",
+        "kind": "video",
+        "duration": 15,
+        "width": 640,
+        "height": 360
+      }
+    ],
+    "cardLayoutPresets": {},
+    "metric": {
+      "value": 12.4,
+      "unit": "万",
+      "label": "中性示例数据",
+      "note": "仅用于版式演示"
+    },
+    "compare": {
+      "leftTitle": "方案 A",
+      "rightTitle": "方案 B",
+      "leftValue": 68,
+      "rightValue": 84,
+      "split": 46
+    },
+    "quote": {
+      "quote": "先明确目标\n再选择方法",
+      "index": "01 — 03"
+    },
+    "rail": {
+      "title": "形成自己的\n表达方法",
+      "first": "整理输入",
+      "second": "稳定执行",
+      "third": "检查输出",
+      "note": "三个步骤 / 一个完整流程"
+    },
+    "activeScene": "metric",
+    "videoDuration": 134.7,
+    "showOverlayLayers": true,
+    "showLayoutGuides": false,
+    "editorMode": false,
+    "videoMuted": false,
+    "videoVolume": 100,
+    "draftMedia": {
+      "video": null,
+      "insert": null
+    }
+  },
+  "coverUrl": "/library/video-previews/oral/ea6dd260-ac10-46b9-a600-764ad2dedca6.jpg",
+  "previewUrl": "/library/video-previews/oral/ea6dd260-ac10-46b9-a600-764ad2dedca6.mp4"
+}

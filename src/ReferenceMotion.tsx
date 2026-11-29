@@ -69,7 +69,7 @@ export function ReferenceMotion({effect,text,time:t,duration,content}:{effect:Re
 
    {kind==='timeline'&&<>
     {title('同一件事，两种试法','TIME / 先验证需求')}
-    <g opacity={p(.6)*(1-.6*p(2.8))}>{txt(85,375,'耗两年多',80)}{txt(85,440,'投入几百万元，才看清需求',35,'#77727f')}
+    <g opacity={p(.6)*(1-.6*p(2.8))}>{txt(85,375,'较长探索周期',80)}{txt(85,440,'持续投入后，才明确需求',35,'#77727f')}
      {Array.from({length:24},(_,i)=><rect key={i} x={90+i*51} y="500" width="37" height="86" rx="3" fill={i%3===0?C.purple:'#d8d3df'} opacity={p(.7+i*.035)}/>)}
     </g>
     <g {...en(2.55,0,50)}>{txt(88,737,'先花两周',110,C.blue)}{txt(858,732,'弄清需求',74)}{path('M615 700H795m-25-22 25 22-25 22',2.9,C.blue,6)}</g>

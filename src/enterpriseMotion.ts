@@ -9,6 +9,7 @@ export const isSafeLibraryAssetUrl=(value:unknown):value is string=>typeof value
 export type EnterpriseOptions = {
  layout:'left'|'right'|'wide'|'overlay';chapter:string;accent?:'green'|'orange';hold?:boolean;
  assets?:EnterpriseAsset[];beats?:{text:string;at:number;until?:number}[];
+ instructorAssets?:Partial<Record<'body'|'arm'|'head',string>>;
 }
 export const enterpriseProgress=(time:number,start=0,span=.5)=>Math.max(0,Math.min(1,(time-start)/span))
 export const enterpriseEase=(time:number,start=0,span=.5)=>1-(1-enterpriseProgress(time,start,span))**3
@@ -18,6 +19,10 @@ export function validateEnterpriseOptions(input:unknown,duration?:number){
  if(!c||!['left','right','wide','overlay'].includes(c.layout)||typeof c.chapter!=='string'||c.chapter.length>32)throw Error('企业包装布局或章节无效。')
  if(c.accent!==undefined&&!['green','orange'].includes(c.accent))throw Error('企业包装配色无效。')
  if(c.hold!==undefined&&typeof c.hold!=='boolean')throw Error('企业包装末帧停留设置无效。')
+ if(c.instructorAssets!==undefined){
+  if(!c.instructorAssets||typeof c.instructorAssets!=='object'||Array.isArray(c.instructorAssets)||Object.keys(c.instructorAssets).some(key=>!['body','arm','head'].includes(key)))throw Error('分层讲师素材声明无效。')
+  for(const url of Object.values(c.instructorAssets))if(typeof url!=='string'||(!isSafeLibraryAssetUrl(url)&&!/^\/__studio\/media\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/.test(url)))throw Error('分层讲师素材地址无效。')
+ }
  if(c.assets!==undefined&&(!Array.isArray(c.assets)||c.assets.length>(c.chapter==='motion-v2'?12:6)))throw Error('企业素材数量无效。')
  for(const a of c.assets??[]){
   if(typeof a.url!=='string'||(!isSafeLibraryAssetUrl(a.url)&&!/^\/__studio\/media\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/.test(a.url))||typeof a.label!=='string'||a.label.length>36||!Number.isFinite(a.start)||a.start<0||duration!==undefined&&a.start>=duration)throw Error('企业素材地址、说明或出场时间无效。')

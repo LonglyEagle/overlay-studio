@@ -40,7 +40,7 @@ export function EditorialMotion({effect,time,text}:{effect:EditorialEffect;time:
   {kind==='receipt'&&<>
    <g {...appear()} transform={`translate(0 ${30*(1-p())}) rotate(-4 280 240)`}><path d="M66 24H485V417l-26-12-26 12-26-12-26 12-26-12-26 12-26-12-26 12-26-12-26 12-26-12-26 12-26-12-29 12Z" fill={paper} stroke={C.line} strokeWidth="3"/>
     <rect x="189" y="8" width="167" height="38" rx="7" fill={blue}/>{txt(100,99,label(0,'试错账单'),36)}<path d="M99 120H446" stroke={C.line} strokeWidth="3" strokeDasharray="8 7"/>
-    {[1,2,3].map((i)=><g key={i} opacity={p(.45+(i-1)*.85)}>{txt(102,151+i*57,['','时间','投入','结果'][i],23,C.blue)}{txt(442,151+i*57,label(i,['','三年多','几百万元','才看清需求'][i]),i===2?36:30,C.ink,'end')}</g>)}
+    {[1,2,3].map((i)=><g key={i} opacity={p(.45+(i-1)*.85)}>{txt(102,151+i*57,['','时间','投入','结果'][i],23,C.blue)}{txt(442,151+i*57,label(i,['','较长周期','一定资源','才明确需求'][i]),i===2?36:30,C.ink,'end')}</g>)}
     <g opacity={p(3)} transform={`rotate(-5 310 377)`}><rect x="176" y="350" width="270" height="50" rx="4" stroke={C.orange} fill="none" strokeWidth="5"/>{txt(310,386,label(4,'试错太晚'),32,C.orange,'middle')}</g>
    </g>
   </>}

@@ -7,6 +7,7 @@
 - `index.html`、`src/`：Web 工作台界面与核心逻辑。
 - `scripts/`：本地启动、安装检查、草稿创建、测试与渲染脚本。
 - `public/`、`remotion-flipbook/`：公开静态资源与翻转书相关源码。
+- `templates/`：六份脱敏演示模板，保留场景 ID、时序、版式与运动结构，供结构回归测试和分类模板包使用。
 - `package.json`、`vite.config.ts`：依赖、命令与构建配置。
 - `scripts/studio-launcher.mjs`：启动、安装及环境检查入口。
 - `scripts/studio-cli.mjs`：只读通用调用入口。

@@ -13,11 +13,11 @@ export const isAiSuite=(id:string):id is AiSuiteId=>aiSuiteCatalog.some(s=>s.id=
 export const suiteThumbnailPath=(id:AiSuiteId)=>placeholderImage(aiSuiteCatalog.find(s=>s.id===id)?.name??id,{width:isPortraitMotion(id)?1080:1920,height:isPortraitMotion(id)?1920:1080,background:isPortraitMotion(id)?'#101A33':'#132039',foreground:'#F4F7FF',accent:'#6C8DF5',variant:id.length})
 export const suiteDuration=(id:string)=>isReferencePack(id)?packDuration(id):isReference(id)?referenceDuration(id):id==='phoneuniverse'?PHONE_SECONDS:id==='aicirclefocus'?10:12
 export type AiShowcaseOptions={background:'light'|'dark'|'transparent';selected:string;labels:boolean;actionAt:number;order:string[];visibleCount?:number}
-export const softwareNames=['ChatGPT','Cursor','Claude','Google Gemini','DeepSeek','Perplexity','通义千问','Kimi','GitHub Copilot','豆包','即梦AI','可灵AI','Suno','Windsurf','Hugging Face']
-export const showcaseDefaults:AiShowcaseOptions={background:'light',selected:'ChatGPT',labels:true,actionAt:4,order:[...softwareNames]}
+export const softwareNames=Array.from({length:15},(_,index)=>`通用工具 ${String(index+1).padStart(2,'0')}`)
+export const showcaseDefaults:AiShowcaseOptions={background:'light',selected:'通用工具 01',labels:true,actionAt:4,order:[...softwareNames]}
 export function showcaseSettings(v?:Partial<AiShowcaseOptions>):AiShowcaseOptions{
  const order=Array.isArray(v?.order)?[...new Set(v.order.filter(n=>softwareNames.includes(n)))]:[]
- return {background:['light','dark','transparent'].includes(v?.background??'')?v!.background!:'light',selected:softwareNames.includes(v?.selected??'')?v!.selected!:'ChatGPT',labels:typeof v?.labels==='boolean'?v.labels:true,actionAt:typeof v?.actionAt==='number'&&Number.isFinite(v.actionAt)?Math.max(2,Math.min(6,v.actionAt)):4,order:[...order,...softwareNames.filter(n=>!order.includes(n))],visibleCount:typeof v?.visibleCount==='number'&&Number.isInteger(v.visibleCount)?Math.max(3,Math.min(12,v.visibleCount)):12}
+ return {background:['light','dark','transparent'].includes(v?.background??'')?v!.background!:'light',selected:softwareNames.includes(v?.selected??'')?v!.selected!:'通用工具 01',labels:typeof v?.labels==='boolean'?v.labels:true,actionAt:typeof v?.actionAt==='number'&&Number.isFinite(v.actionAt)?Math.max(2,Math.min(6,v.actionAt)):4,order:[...order,...softwareNames.filter(n=>!order.includes(n))],visibleCount:typeof v?.visibleCount==='number'&&Number.isInteger(v.visibleCount)?Math.max(3,Math.min(12,v.visibleCount)):12}
 }
 export function suiteDefault(id:AiSuiteId):ScriptContent{
  if(isPortraitMotion(id))return portraitDefault(id)
