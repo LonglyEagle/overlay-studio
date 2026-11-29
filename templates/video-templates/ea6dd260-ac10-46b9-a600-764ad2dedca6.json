@@ -1439,7 +1439,7 @@
         "name": "中性对照片段 B",
         "url": "/library/canton/compare-b.mp4",
         "kind": "video",
-        "duration": 15,
+        "duration": 15.0,
         "width": 640,
         "height": 360
       }
@@ -1481,6 +1481,6 @@
       "insert": null
     }
   },
-  "coverUrl": "/library/video-previews/oral/ea6dd260-ac10-46b9-a600-764ad2dedca6.jpg",
-  "previewUrl": "/library/video-previews/oral/ea6dd260-ac10-46b9-a600-764ad2dedca6.mp4"
+  "coverUrl": "/library/video-previews/oral/ea6dd260-ac10-46b9-a600-764ad2dedca6/cover.jpg",
+  "previewUrl": "/library/video-previews/oral/ea6dd260-ac10-46b9-a600-764ad2dedca6/preview.mp4"
 }

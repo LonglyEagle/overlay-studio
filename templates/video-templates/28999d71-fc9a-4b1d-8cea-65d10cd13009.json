@@ -1035,6 +1035,6 @@
     "guide": "公开模板说明",
     "renderer": "src/TeamInstructorCard.tsx"
   },
-  "coverUrl": "/library/video-previews/oral/28999d71-fc9a-4b1d-8cea-65d10cd13009.jpg",
-  "previewUrl": "/library/video-previews/oral/28999d71-fc9a-4b1d-8cea-65d10cd13009.mp4"
+  "coverUrl": "/library/video-previews/oral/28999d71-fc9a-4b1d-8cea-65d10cd13009/cover.jpg",
+  "previewUrl": "/library/video-previews/oral/28999d71-fc9a-4b1d-8cea-65d10cd13009/preview.mp4"
 }

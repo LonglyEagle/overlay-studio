@@ -689,7 +689,7 @@
           "title": "放入素材与要求",
           "subtitle": "把事实和约束放在一起",
           "items": [
-            "口播素材",
+            "示例素材",
             "参考画面",
             "输出要求"
           ],
@@ -1392,7 +1392,6 @@
     "selectedVideoTemplate": null,
     "draftMedia": {
       "video": null,
-      "source": null,
       "insert": null
     },
     "partTransforms": {},

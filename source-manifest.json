@@ -1,11 +1,124 @@
 {
   "format": "overlay-studio-source",
   "version": 1,
-  "tag": "v0.1.0",
+  "tag": "v0.2.0",
   "compatiblePatchSets": [
-    "easel-overlay-2026-11-29-v1"
+    "easel-overlay-2026-11-29-v2"
   ],
-  "publicExceptions": {},
+  "publicExceptions": {
+    "public/library/canton/compare-a.mp4": "0142b548c1a12b12e1f31bfdf6345fb7073e806a72700ada1ca73b06fa8aff95",
+    "public/library/canton/compare-b.mp4": "0af9417b8c7109f3741133b0edc8217330d1a8f8ca5113c70f8425534f372b68",
+    "public/library/paperpromo/generated.mp4": "246676f097cd46a2a9821bde6cbed3ca971a8b5914f53d0ba526183faea06df2",
+    "public/library/paperpromo/rec1.mp4": "2ab44439b433415e930fd008ba61be6a9ff966b36798a6f7eb0e327db5805622",
+    "public/library/paperpromo/rec2.mp4": "b6a35c47e166d4b24a2a2b8d3e5829a580de883dbaf6cabb9e0faf73afb2bcd3",
+    "public/library/paperpromo/rec3.mp4": "15b92f4ae6ee1a55fbdcd4a6051f15e67b2740d9ca27d21277a5984b9fc4e809",
+    "public/library/paperpromo/rec4.mp4": "cbb62c7f80514e1663eed6f76cf28d842e14300b20a85beae3b185dba8ef8d71",
+    "public/library/paperpromo/work-1.mp4": "18f769411fb2cabd5b0a4ed55e3134e2f81e7df067f139381c869a2127bc7a04",
+    "public/library/paperpromo/work-2.mp4": "18f769411fb2cabd5b0a4ed55e3134e2f81e7df067f139381c869a2127bc7a04",
+    "public/library/paperpromo/work-3.mp4": "18f769411fb2cabd5b0a4ed55e3134e2f81e7df067f139381c869a2127bc7a04",
+    "public/library/paperpromo/work-4.mp4": "18f769411fb2cabd5b0a4ed55e3134e2f81e7df067f139381c869a2127bc7a04",
+    "public/library/paperpromo/work-5.mp4": "18f769411fb2cabd5b0a4ed55e3134e2f81e7df067f139381c869a2127bc7a04",
+    "public/library/paperpromo/work-6.mp4": "18f769411fb2cabd5b0a4ed55e3134e2f81e7df067f139381c869a2127bc7a04",
+    "public/library/ppt-previews/emerald-tutorial-v1/cover.png": "6e358a3baaf3cc9450c56d01eac74411ed00b48ac38a36f9dcefc783c46b67ed",
+    "public/library/ppt-previews/emerald-tutorial-v1/preview.mp4": "47dd6a03ceb3eeed84d60335256c27aa5a0c734e4ebe8d567b8a931e244e4586",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-01.mp4": "917cd0bf6a86d14155dbde4a3e74a7ca080021635a6e9e7fbbc7c2bf70f38b58",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-01.png": "3ae2f6a5a02f5dd664f0e8890d595cec6649de72650184dad4198a221f263283",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-02.mp4": "8417420e39934fbc816c9b2178686f6af1ca5c42304147bbba5bf9d57a07ca22",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-02.png": "6f8a5543013460fa2a1079c9e9f8912f186008b9d4747e238ff7d5d5d1ff9958",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-03.mp4": "eaadcabc86a81271b4aedb6625123a926d713707679945d6ca79934c04b17671",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-03.png": "c0791ed03e38d819307c7eb97d8b5498d67ae5763baf637e91a5ad2670a71f6f",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-04.mp4": "36fab9d2bdf799044197ad1d2092774974275508770e3f89304572d7d56d23df",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-04.png": "0b15ddd490663140dc0b383e8d4f1b0516de0f24f28fac4eaabcf506b2bc937c",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-05.mp4": "bcd0df08c030a8fbe9cb1476db96ea628b7be609dcf8d6e7f982c6cb35830353",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-05.png": "339382a3da7d992f8ac29d450d30d4697fb9c8fb67adc7b3dec83254c8641bf2",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-06.mp4": "c1cc0f1e74702ad2f36cf538585b480091722d4c50a1d8ab0f09d9cd6fece562",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-06.png": "b3ae75d1ce68f7fa0378b994d108118c8fd8a84e8a35c8ee75ed932f8faa7f36",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-07.mp4": "fdae320c879ced844b7c3cd1725d3614508bc6b0eb0b2ad6d228c8ba617eeed1",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-07.png": "df6de776ff743dedecfee56411d8eee7d781e9b6b5eb62846e08ad4d21dddc8c",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-08.mp4": "e6505e36b0c717dcf0e3a5adadea123fa00e476cf5922cd42743f24d663f018e",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-08.png": "949cd20b2e99cb20a79310e8c355733ce54bd18c893789a4849b155c88537f38",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-09.mp4": "422a59891c26b73cd47be20b4bbfa92bf625ecfb24c002ad2d773bcdf64c2ce7",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-09.png": "1fd7aa4fc2af20b17aa7560a857448ceb2ffb37c20c140f9cc2b0d6284845df7",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-10.mp4": "3d16357ecd68f642533e2889fa6af20f64ee3c8078f933d7d7b6b95a6b4e2d1d",
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-10.png": "eed921271fd510176cdb5d73c5b6b4e4491e19de67afcee66231076499021c48",
+    "public/library/ppt-previews/mint-story-v1/cover.png": "fe0f95a71fba5d8b158dd60413144bd659be529d75f14f7dcd8e8fce6381e892",
+    "public/library/ppt-previews/mint-story-v1/preview.mp4": "3341c58504377432fae757055a598814c2eaad2c8de8bd2dc256ca9c15fe4dab",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-01.mp4": "6bb29d3f3bb5420122b4c379da45ff5dbba1acf5769eef56d899934c65602ec6",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-01.png": "b6ca76871abd6ddb6ab2c7f58906eecfb4b767a8577902bfc59bb76c38c652eb",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-02.mp4": "63c56e4531e02c46df9ef77ccade3e04738142146f1aee17afb365516aa7e02f",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-02.png": "e2a3065da279562ca8713d82f7cb329f532844173b8ce716b209ed8a0f01a941",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-03.mp4": "a74e5c0f474fa0ae2f70b7b2167e28f87cb3833d3111c926fd6136c58de3f22b",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-03.png": "1551aa04c2588d2e30556ec8ff8e1820131a5f2e5fcf2d9a262c89ae4e820180",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-04.mp4": "b0108fba00d5efb1c4c4d21f1b8a67958747c9390b62ceabd124d86745eb94be",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-04.png": "c35ce92e4e5c47572033116f05a69acba4cd0c3ca14a6043e27400bb10f406f3",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-05.mp4": "25076bf5ef5104ecc0335feb9d214690e81583a0e451f3427fcd88afdc517a1f",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-05.png": "a3d8031e972a84c1f17a9fbfc3d633c89fd81b519c484a0127b9bc51501f7ffa",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-06.mp4": "f61e786a9ab32beeb04066486b57b4ea4fe366f3f86897deda30dead0489c175",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-06.png": "8e1b289a6407f2fe0ddb3ca6fb060a779a0624d6f04c583263afc4a97c8e65f0",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-07.mp4": "f1ebbd5ad378b84e53ae084b478bed7c037490eed1d54532a22456e8fc681f70",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-07.png": "212837d4202029212c8ff3e4decbf3a810364acedfd252291364d1098bad24de",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-08.mp4": "d5907c24de4f27d5c2e04772f9da237fce8e6c0cf59fce0a6de2ad08f88c1877",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-08.png": "3ffd89bb518e1c44a09e3dbf71572561e8d2e70c7ae6df71e87d3faf08b08cdc",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-09.mp4": "fe04e614c3dd266b4d9110b2e3e66277f816c5af432ae4df7337beb6ceee5216",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-09.png": "a3718a1dd566e3d85d4909272f31ecad70adbc96513fd91219579d4a4372fc08",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-10.mp4": "8f56880963a0f739dd8aa11abd2006953d74272b019c326df0815796454e6698",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-10.png": "7f2a7b3b9be141642599f3e6357eeaec28f015e082e56dd470e4c7c0eed780d8",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-11.mp4": "2819ed841888097d0484cdee279ea6ac17825cf05fb115e7efe2b13b1a151350",
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-11.png": "02253480438a3e4ad64eabf6eb962d7f7cbbdd010fdfced0af1ffacb79467eff",
+    "public/library/ppt-previews/paper-workflow-v1/cover.png": "f591bb189141008fd451683319415f5aefae268c50542001cad3f74e96434ac6",
+    "public/library/ppt-previews/paper-workflow-v1/preview.mp4": "ca188ffb1fabfc05a958014f4a69f48f39de457d4f3ad0c9e24edb0b00660f50",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-01.mp4": "d0c61375e9fe6dae0262e5d6c9dda052c17432228b368e9c6a306001da0b5f87",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-01.png": "29fc584566a8c25504225748a8963423c01a1ebc0fd0bb79f6fb8208e2785b1e",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-02.mp4": "a76efb9488fd6e18c3454b660c4acd7e8a174d6f0eeb1e1df24f4c277a1b075a",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-02.png": "23659d352265a207af7b32374466b15ac0a0609e86431e2430945163c65cb08e",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-03.mp4": "8b3c488299b68a33c1e370805eb2ea507214a8e44c91eb7948fa80e8fd7e3221",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-03.png": "0dfbcac457aa73e8df9986f50dc6dee41960366ea783b71288db357ce4ad3f39",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-04.mp4": "3fc918a5a47a11e0fe5eefe118ad16c55b1f545211061e625f72f08abfca0046",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-04.png": "f0c3b8e47719b3574edc23482a6881423063eaf3c6afaab283b8540ce66cc383",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-05.mp4": "18c82c10e6487b03a1d77ac9da4076d231b954760d070c8f56cd7cb2bf2b021f",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-05.png": "a642665c498ad27f1d56f6d764f557f18b3ff15615f75cb48de5f258bf8e0259",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-06.mp4": "9fe9dac739fd3ef085eae2ace7783cc5d66e5bea832e347ef2fcb6bcb673bb20",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-06.png": "c02feb2efe004405b700cc486af566db5592a8c9c3a7579ae01e7721fe441928",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-07.mp4": "fd2bfcf18e2f7ce23ac63cd666f4ed07984d6aae3f1bded161cd2014b1b669a5",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-07.png": "6caec6826194051cef5392b70f05620e3e3245318376c59c5f5f3a31e64b5b64",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-08.mp4": "418aa0b039895d03141f12d2b5cd419b5c51ce11a75e67f492e15260fc613b06",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-08.png": "81dd001d5a4a49900ed982bee4c3efafee3557dcf4e242613bd2823b8d63a1ac",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-09.mp4": "457496c036b2e75aa9e8404e43aba9e3d4d09b0dccca92ad8503e548dd88086b",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-09.png": "7a7a7a24bf04ed8185f7fb6d7324c499538054f8933475375d20dac012469f72",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-10.mp4": "bfa0442b5c658c278c359507196bcb221720a88a91c2ad241f61a2f1c136540b",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-10.png": "03a24cef77c2cf500a271bbd6abff80477b5e6bbf9ce46c79e754112e50d2b1a",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-11.mp4": "83dbd796a3fa2f7e31431e1c8051348cda806d2b70a28529301093e70d8e5446",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-11.png": "3f93f77683ebcab25f32fb229b83b8412e663fa2fd3c119e818eb5412db78999",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-12.mp4": "3733fbae20c2155d32e3d20b6b7bbb7e0664365e7f55679060b80d64605cec83",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-12.png": "3c8e9d0eeb63a895bd20f7eadca0a5e8d7f966b061aaf1861fffbe87abdd95ab",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-13.mp4": "d387e4e0f603a827a8db68c171800128b9af79e2e694558cdfd52545b41be89a",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-13.png": "ca077751cd247e4481d140934bfa09333ade27b3787c5275ce49c707b1602982",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-14.mp4": "872dcd5adade7413c3e1a128db4020095675ccdd9889f2839afd47e292a59e5b",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-14.png": "6d7a43750c08a1e55bda259c125953879ded533e21ef83757d203db3a78fa629",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-15.mp4": "116d515d53a57778bc62192d02e4ff24856b34a72ab501342cddff43a57a759d",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-15.png": "91e5df1a824de886f91beb6eed4dd4354bc11f025b7e90ac14050cfa4a3bf3fc",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-16.mp4": "1ac46c103b8e9523a1dc8467c30e1634cf95b320ffa7675729aea59839a3bfce",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-16.png": "01533f73e789d0b51af545b3eb89be5078a18417e52fbaa755236fc53f50a9fd",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-17.mp4": "06e4b7473235e42948048d8951a6ae9dbe51e08a2d14b0cd995b58d0bbbff110",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-17.png": "d0e9b6a898aaceaf2b07e2de9bc24a2290f0b866404b463d9d5d7f5b73b50c2a",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-18.mp4": "ef892fabdb6f2a3e02c7bd081da2b3a813a623ad32feb59ab758b51de78d0671",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-18.png": "8f93664973b6fcb4a4d383eeb450575c5e34b8c9e4c40a25db3107caada3d937",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-19.mp4": "e8a19d0b998e71a10339cffb7318975ae56df02114f9a86621aad1eff4d8b121",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-19.png": "c1c788438cda27d3f2f21b411e4dc664aa40105dbded81058132061abfb7312b",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-20.mp4": "19a37841b8ae5156a93520f5418a7cb1b6df692186a2602f5f747bf1a3650098",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-20.png": "6e6da9abb3bf3bdcbe0789aad60586bc311de191d170ee5a4d8f79f60911b681",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-21.mp4": "e31b0c249d0045c5528cfc3b6754d1ca6f1acc2d8cb5e6407479c307222079ab",
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-21.png": "e295044c028629d7717d53a9a113b27281f7a1e6525a73ea25819b4d205dd0c5",
+    "public/library/video-previews/oral/28999d71-fc9a-4b1d-8cea-65d10cd13009/cover.jpg": "f620a330c3e495812f0cb5b73ac8a51d0cb5af9d08f4df615c1b60b335c72935",
+    "public/library/video-previews/oral/28999d71-fc9a-4b1d-8cea-65d10cd13009/preview.mp4": "647df7dc094cf4f07e6dcab92e0e937b0575410661cd7aba0047d01511a9c440",
+    "public/library/video-previews/oral/c90e9d81-5e51-42ca-89b0-40c0e1a37ebe/cover.jpg": "d69813d463b18ece9f90ac08b2b0bb5051bd4e1b73f2b474bac03b3a373a7116",
+    "public/library/video-previews/oral/c90e9d81-5e51-42ca-89b0-40c0e1a37ebe/preview.mp4": "b52a893e2533e200b59591266395a7e2f58d626e0d6a322b7bd804c8b351b3d1",
+    "public/library/video-previews/oral/ea6dd260-ac10-46b9-a600-764ad2dedca6/cover.jpg": "91a1aba42ead209aa44f06d8ebc78b2d785cc8ef518e1509a47d62a4c16e4e8a",
+    "public/library/video-previews/oral/ea6dd260-ac10-46b9-a600-764ad2dedca6/preview.mp4": "50c0039741146c8310223237a64874b6d573f8f3279526e541163d891c8758ce",
+    "public/template-previews/oral/28999d71-fc9a-4b1d-8cea-65d10cd13009.jpg": "f620a330c3e495812f0cb5b73ac8a51d0cb5af9d08f4df615c1b60b335c72935",
+    "public/template-previews/oral/c90e9d81-5e51-42ca-89b0-40c0e1a37ebe.jpg": "d69813d463b18ece9f90ac08b2b0bb5051bd4e1b73f2b474bac03b3a373a7116",
+    "public/template-previews/oral/ea6dd260-ac10-46b9-a600-764ad2dedca6.jpg": "91a1aba42ead209aa44f06d8ebc78b2d785cc8ef518e1509a47d62a4c16e4e8a"
+  },
   "files": {
     ".env.example": {
       "sha256": "ee9de6a425c4248e66b6cc9e1ffba5091f544bd0f27a57744eae066240578870",
@@ -20,28 +133,564 @@
       "bytes": 11357
     },
     "README.md": {
-      "sha256": "23babc1a4ebd3ef4bbb28f7c173226b8b5b0c0ff0e8b8486217326b5f89f3559",
-      "bytes": 1927
+      "sha256": "288748645c6fd81a0dc6a91e6f04df89b8fda8845fd7c8b740f184e512f79c95",
+      "bytes": 2239
     },
     "THIRD-PARTY-NOTICES.md": {
       "sha256": "01467c976c341e6fc7910577b3d4bab7e78b64d03afb5f7ace3be91f70e0e752",
       "bytes": 1147
+    },
+    "docs/production-rules.json": {
+      "sha256": "f976d798c5483f5cd3b97c22d07eb131efc8aaabb0e3244eb16e59fcef3f1c6b",
+      "bytes": 894
     },
     "index.html": {
       "sha256": "d32c8936c9f822d7a62f4ab5dfc882262f25841f84232afa83ab272ffbabb7ee",
       "bytes": 449
     },
     "package-lock.json": {
-      "sha256": "6acdaddda158815f81f501226ec969e4c55273956e017398ce83b111c692f7bc",
+      "sha256": "bad6f44c002201caf04c6819a569783cb6b60965cab121d492ec7a25fe533d37",
       "bytes": 155966
     },
     "package.json": {
-      "sha256": "c6c10eb9b3e321e3647d8f02d323a250d4f4ba4773f8e633e0782cad48738c59",
+      "sha256": "682cd57ac12d39339f95fb75a752ad59be8e05368b4f470b21bb95035bf4b3c9",
       "bytes": 1027
     },
     "public/library/adaptive-motion.js": {
       "sha256": "f4f673fb6faca12be5562a55c2e601acb57763568147de00c1e89c5ac5a816af",
       "bytes": 12144
+    },
+    "public/library/canton/compare-a.mp4": {
+      "sha256": "0142b548c1a12b12e1f31bfdf6345fb7073e806a72700ada1ca73b06fa8aff95",
+      "bytes": 160390
+    },
+    "public/library/canton/compare-b.mp4": {
+      "sha256": "0af9417b8c7109f3741133b0edc8217330d1a8f8ca5113c70f8425534f372b68",
+      "bytes": 159439
+    },
+    "public/library/paperpromo/bridge.svg": {
+      "sha256": "830c7f43389c77353f6c4024b10879293bb2a47e003447c4694177bbd74b1a6e",
+      "bytes": 582
+    },
+    "public/library/paperpromo/generated.mp4": {
+      "sha256": "246676f097cd46a2a9821bde6cbed3ca971a8b5914f53d0ba526183faea06df2",
+      "bytes": 66925
+    },
+    "public/library/paperpromo/poster-1.svg": {
+      "sha256": "1058bea2cc011b1aced717d651da226cddfdbab157a385572d26de6ad8ebcd05",
+      "bytes": 787
+    },
+    "public/library/paperpromo/poster-2.svg": {
+      "sha256": "86bbdbda73756f8468f4272070f34685ff825cb90384ac4bb2f8e56dffc9f2e2",
+      "bytes": 787
+    },
+    "public/library/paperpromo/poster-3.svg": {
+      "sha256": "35469447145287bcbd99a55e407137692ecb771dd9467dd6295fc124c6259d03",
+      "bytes": 787
+    },
+    "public/library/paperpromo/poster-4.svg": {
+      "sha256": "e4acf0e12b7e3962581a34d90c488a6a632c5a1db0fd0c9ea48b039571b3d9d7",
+      "bytes": 787
+    },
+    "public/library/paperpromo/poster-5.svg": {
+      "sha256": "48b1020b6f9269d51680e834e27ae839ca0bc4a1b69ba3aa4c4f28e04109b4ef",
+      "bytes": 787
+    },
+    "public/library/paperpromo/poster-6.svg": {
+      "sha256": "cf4e8dd1e1819e2de06d1d6520ca7141d9a43d99d31da889994f4a8077561467",
+      "bytes": 787
+    },
+    "public/library/paperpromo/ppt-console.svg": {
+      "sha256": "51873fe9e1e0f5669daffe5f041c2273af1239ac048134540695bde7b5758c40",
+      "bytes": 843
+    },
+    "public/library/paperpromo/ppt-green.svg": {
+      "sha256": "65d8fe5d8bc7248ec237f491e1d1cfc75778b59b1077f76a3c18a234f3532587",
+      "bytes": 843
+    },
+    "public/library/paperpromo/ppt-paper.svg": {
+      "sha256": "c13996a29f0b666d7b0c50ab942ad94e4aaa9bfc468ce6141c315d8255765cba",
+      "bytes": 843
+    },
+    "public/library/paperpromo/ppt-poster.svg": {
+      "sha256": "6519c94735864a171100fb9ae666838b2c71f215ea617684e729f63c16425ccd",
+      "bytes": 843
+    },
+    "public/library/paperpromo/ppt-showcase.svg": {
+      "sha256": "bc87e023a53d58d100ce526d139e6987084857ffeeeb47b327a3548745204d62",
+      "bytes": 843
+    },
+    "public/library/paperpromo/ppt-velocity.svg": {
+      "sha256": "ab14460cbdb8605667943fee5de9edf191fd93f9039507ce423aacbbfd5f654a",
+      "bytes": 843
+    },
+    "public/library/paperpromo/rec1.mp4": {
+      "sha256": "2ab44439b433415e930fd008ba61be6a9ff966b36798a6f7eb0e327db5805622",
+      "bytes": 159833
+    },
+    "public/library/paperpromo/rec2.mp4": {
+      "sha256": "b6a35c47e166d4b24a2a2b8d3e5829a580de883dbaf6cabb9e0faf73afb2bcd3",
+      "bytes": 120699
+    },
+    "public/library/paperpromo/rec3.mp4": {
+      "sha256": "15b92f4ae6ee1a55fbdcd4a6051f15e67b2740d9ca27d21277a5984b9fc4e809",
+      "bytes": 167953
+    },
+    "public/library/paperpromo/rec4.mp4": {
+      "sha256": "cbb62c7f80514e1663eed6f76cf28d842e14300b20a85beae3b185dba8ef8d71",
+      "bytes": 319246
+    },
+    "public/library/paperpromo/screen1.svg": {
+      "sha256": "703cf0b1c630023f94f0e211a47a851c21bc4544fdb3c83ff679a31323019738",
+      "bytes": 1091
+    },
+    "public/library/paperpromo/screen2.svg": {
+      "sha256": "703cf0b1c630023f94f0e211a47a851c21bc4544fdb3c83ff679a31323019738",
+      "bytes": 1091
+    },
+    "public/library/paperpromo/work-1.mp4": {
+      "sha256": "18f769411fb2cabd5b0a4ed55e3134e2f81e7df067f139381c869a2127bc7a04",
+      "bytes": 35929
+    },
+    "public/library/paperpromo/work-2.mp4": {
+      "sha256": "18f769411fb2cabd5b0a4ed55e3134e2f81e7df067f139381c869a2127bc7a04",
+      "bytes": 35929
+    },
+    "public/library/paperpromo/work-3.mp4": {
+      "sha256": "18f769411fb2cabd5b0a4ed55e3134e2f81e7df067f139381c869a2127bc7a04",
+      "bytes": 35929
+    },
+    "public/library/paperpromo/work-4.mp4": {
+      "sha256": "18f769411fb2cabd5b0a4ed55e3134e2f81e7df067f139381c869a2127bc7a04",
+      "bytes": 35929
+    },
+    "public/library/paperpromo/work-5.mp4": {
+      "sha256": "18f769411fb2cabd5b0a4ed55e3134e2f81e7df067f139381c869a2127bc7a04",
+      "bytes": 35929
+    },
+    "public/library/paperpromo/work-6.mp4": {
+      "sha256": "18f769411fb2cabd5b0a4ed55e3134e2f81e7df067f139381c869a2127bc7a04",
+      "bytes": 35929
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/cover.png": {
+      "sha256": "6e358a3baaf3cc9450c56d01eac74411ed00b48ac38a36f9dcefc783c46b67ed",
+      "bytes": 95306
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/preview.mp4": {
+      "sha256": "47dd6a03ceb3eeed84d60335256c27aa5a0c734e4ebe8d567b8a931e244e4586",
+      "bytes": 714258
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-01.mp4": {
+      "sha256": "917cd0bf6a86d14155dbde4a3e74a7ca080021635a6e9e7fbbc7c2bf70f38b58",
+      "bytes": 47027
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-01.png": {
+      "sha256": "3ae2f6a5a02f5dd664f0e8890d595cec6649de72650184dad4198a221f263283",
+      "bytes": 94922
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-02.mp4": {
+      "sha256": "8417420e39934fbc816c9b2178686f6af1ca5c42304147bbba5bf9d57a07ca22",
+      "bytes": 54535
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-02.png": {
+      "sha256": "6f8a5543013460fa2a1079c9e9f8912f186008b9d4747e238ff7d5d5d1ff9958",
+      "bytes": 93262
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-03.mp4": {
+      "sha256": "eaadcabc86a81271b4aedb6625123a926d713707679945d6ca79934c04b17671",
+      "bytes": 106140
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-03.png": {
+      "sha256": "c0791ed03e38d819307c7eb97d8b5498d67ae5763baf637e91a5ad2670a71f6f",
+      "bytes": 119919
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-04.mp4": {
+      "sha256": "36fab9d2bdf799044197ad1d2092774974275508770e3f89304572d7d56d23df",
+      "bytes": 62634
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-04.png": {
+      "sha256": "0b15ddd490663140dc0b383e8d4f1b0516de0f24f28fac4eaabcf506b2bc937c",
+      "bytes": 111434
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-05.mp4": {
+      "sha256": "bcd0df08c030a8fbe9cb1476db96ea628b7be609dcf8d6e7f982c6cb35830353",
+      "bytes": 98284
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-05.png": {
+      "sha256": "339382a3da7d992f8ac29d450d30d4697fb9c8fb67adc7b3dec83254c8641bf2",
+      "bytes": 132271
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-06.mp4": {
+      "sha256": "c1cc0f1e74702ad2f36cf538585b480091722d4c50a1d8ab0f09d9cd6fece562",
+      "bytes": 102585
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-06.png": {
+      "sha256": "b3ae75d1ce68f7fa0378b994d108118c8fd8a84e8a35c8ee75ed932f8faa7f36",
+      "bytes": 127303
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-07.mp4": {
+      "sha256": "fdae320c879ced844b7c3cd1725d3614508bc6b0eb0b2ad6d228c8ba617eeed1",
+      "bytes": 82801
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-07.png": {
+      "sha256": "df6de776ff743dedecfee56411d8eee7d781e9b6b5eb62846e08ad4d21dddc8c",
+      "bytes": 124273
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-08.mp4": {
+      "sha256": "e6505e36b0c717dcf0e3a5adadea123fa00e476cf5922cd42743f24d663f018e",
+      "bytes": 70883
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-08.png": {
+      "sha256": "949cd20b2e99cb20a79310e8c355733ce54bd18c893789a4849b155c88537f38",
+      "bytes": 116413
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-09.mp4": {
+      "sha256": "422a59891c26b73cd47be20b4bbfa92bf625ecfb24c002ad2d773bcdf64c2ce7",
+      "bytes": 115675
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-09.png": {
+      "sha256": "1fd7aa4fc2af20b17aa7560a857448ceb2ffb37c20c140f9cc2b0d6284845df7",
+      "bytes": 109123
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-10.mp4": {
+      "sha256": "3d16357ecd68f642533e2889fa6af20f64ee3c8078f933d7d7b6b95a6b4e2d1d",
+      "bytes": 64459
+    },
+    "public/library/ppt-previews/emerald-tutorial-v1/scenes/emerald-10.png": {
+      "sha256": "eed921271fd510176cdb5d73c5b6b4e4491e19de67afcee66231076499021c48",
+      "bytes": 105167
+    },
+    "public/library/ppt-previews/mint-story-v1/cover.png": {
+      "sha256": "fe0f95a71fba5d8b158dd60413144bd659be529d75f14f7dcd8e8fce6381e892",
+      "bytes": 107916
+    },
+    "public/library/ppt-previews/mint-story-v1/preview.mp4": {
+      "sha256": "3341c58504377432fae757055a598814c2eaad2c8de8bd2dc256ca9c15fe4dab",
+      "bytes": 512611
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-01.mp4": {
+      "sha256": "6bb29d3f3bb5420122b4c379da45ff5dbba1acf5769eef56d899934c65602ec6",
+      "bytes": 37214
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-01.png": {
+      "sha256": "b6ca76871abd6ddb6ab2c7f58906eecfb4b767a8577902bfc59bb76c38c652eb",
+      "bytes": 105727
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-02.mp4": {
+      "sha256": "63c56e4531e02c46df9ef77ccade3e04738142146f1aee17afb365516aa7e02f",
+      "bytes": 47147
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-02.png": {
+      "sha256": "e2a3065da279562ca8713d82f7cb329f532844173b8ce716b209ed8a0f01a941",
+      "bytes": 131065
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-03.mp4": {
+      "sha256": "a74e5c0f474fa0ae2f70b7b2167e28f87cb3833d3111c926fd6136c58de3f22b",
+      "bytes": 45096
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-03.png": {
+      "sha256": "1551aa04c2588d2e30556ec8ff8e1820131a5f2e5fcf2d9a262c89ae4e820180",
+      "bytes": 132188
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-04.mp4": {
+      "sha256": "b0108fba00d5efb1c4c4d21f1b8a67958747c9390b62ceabd124d86745eb94be",
+      "bytes": 42502
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-04.png": {
+      "sha256": "c35ce92e4e5c47572033116f05a69acba4cd0c3ca14a6043e27400bb10f406f3",
+      "bytes": 131056
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-05.mp4": {
+      "sha256": "25076bf5ef5104ecc0335feb9d214690e81583a0e451f3427fcd88afdc517a1f",
+      "bytes": 43858
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-05.png": {
+      "sha256": "a3d8031e972a84c1f17a9fbfc3d633c89fd81b519c484a0127b9bc51501f7ffa",
+      "bytes": 134610
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-06.mp4": {
+      "sha256": "f61e786a9ab32beeb04066486b57b4ea4fe366f3f86897deda30dead0489c175",
+      "bytes": 51210
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-06.png": {
+      "sha256": "8e1b289a6407f2fe0ddb3ca6fb060a779a0624d6f04c583263afc4a97c8e65f0",
+      "bytes": 139195
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-07.mp4": {
+      "sha256": "f1ebbd5ad378b84e53ae084b478bed7c037490eed1d54532a22456e8fc681f70",
+      "bytes": 58868
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-07.png": {
+      "sha256": "212837d4202029212c8ff3e4decbf3a810364acedfd252291364d1098bad24de",
+      "bytes": 146067
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-08.mp4": {
+      "sha256": "d5907c24de4f27d5c2e04772f9da237fce8e6c0cf59fce0a6de2ad08f88c1877",
+      "bytes": 66830
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-08.png": {
+      "sha256": "3ffd89bb518e1c44a09e3dbf71572561e8d2e70c7ae6df71e87d3faf08b08cdc",
+      "bytes": 164235
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-09.mp4": {
+      "sha256": "fe04e614c3dd266b4d9110b2e3e66277f816c5af432ae4df7337beb6ceee5216",
+      "bytes": 71052
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-09.png": {
+      "sha256": "a3718a1dd566e3d85d4909272f31ecad70adbc96513fd91219579d4a4372fc08",
+      "bytes": 135725
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-10.mp4": {
+      "sha256": "8f56880963a0f739dd8aa11abd2006953d74272b019c326df0815796454e6698",
+      "bytes": 47655
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-10.png": {
+      "sha256": "7f2a7b3b9be141642599f3e6357eeaec28f015e082e56dd470e4c7c0eed780d8",
+      "bytes": 132603
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-11.mp4": {
+      "sha256": "2819ed841888097d0484cdee279ea6ac17825cf05fb115e7efe2b13b1a151350",
+      "bytes": 51823
+    },
+    "public/library/ppt-previews/mint-story-v1/scenes/mint-11.png": {
+      "sha256": "02253480438a3e4ad64eabf6eb962d7f7cbbdd010fdfced0af1ffacb79467eff",
+      "bytes": 123440
+    },
+    "public/library/ppt-previews/paper-workflow-v1/cover.png": {
+      "sha256": "f591bb189141008fd451683319415f5aefae268c50542001cad3f74e96434ac6",
+      "bytes": 136852
+    },
+    "public/library/ppt-previews/paper-workflow-v1/preview.mp4": {
+      "sha256": "ca188ffb1fabfc05a958014f4a69f48f39de457d4f3ad0c9e24edb0b00660f50",
+      "bytes": 1040656
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-01.mp4": {
+      "sha256": "d0c61375e9fe6dae0262e5d6c9dda052c17432228b368e9c6a306001da0b5f87",
+      "bytes": 51387
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-01.png": {
+      "sha256": "29fc584566a8c25504225748a8963423c01a1ebc0fd0bb79f6fb8208e2785b1e",
+      "bytes": 135281
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-02.mp4": {
+      "sha256": "a76efb9488fd6e18c3454b660c4acd7e8a174d6f0eeb1e1df24f4c277a1b075a",
+      "bytes": 59479
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-02.png": {
+      "sha256": "23659d352265a207af7b32374466b15ac0a0609e86431e2430945163c65cb08e",
+      "bytes": 126130
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-03.mp4": {
+      "sha256": "8b3c488299b68a33c1e370805eb2ea507214a8e44c91eb7948fa80e8fd7e3221",
+      "bytes": 63322
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-03.png": {
+      "sha256": "0dfbcac457aa73e8df9986f50dc6dee41960366ea783b71288db357ce4ad3f39",
+      "bytes": 99004
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-04.mp4": {
+      "sha256": "3fc918a5a47a11e0fe5eefe118ad16c55b1f545211061e625f72f08abfca0046",
+      "bytes": 48340
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-04.png": {
+      "sha256": "f0c3b8e47719b3574edc23482a6881423063eaf3c6afaab283b8540ce66cc383",
+      "bytes": 96388
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-05.mp4": {
+      "sha256": "18c82c10e6487b03a1d77ac9da4076d231b954760d070c8f56cd7cb2bf2b021f",
+      "bytes": 73844
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-05.png": {
+      "sha256": "a642665c498ad27f1d56f6d764f557f18b3ff15615f75cb48de5f258bf8e0259",
+      "bytes": 163765
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-06.mp4": {
+      "sha256": "9fe9dac739fd3ef085eae2ace7783cc5d66e5bea832e347ef2fcb6bcb673bb20",
+      "bytes": 72981
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-06.png": {
+      "sha256": "c02feb2efe004405b700cc486af566db5592a8c9c3a7579ae01e7721fe441928",
+      "bytes": 119620
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-07.mp4": {
+      "sha256": "fd2bfcf18e2f7ce23ac63cd666f4ed07984d6aae3f1bded161cd2014b1b669a5",
+      "bytes": 43740
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-07.png": {
+      "sha256": "6caec6826194051cef5392b70f05620e3e3245318376c59c5f5f3a31e64b5b64",
+      "bytes": 83728
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-08.mp4": {
+      "sha256": "418aa0b039895d03141f12d2b5cd419b5c51ce11a75e67f492e15260fc613b06",
+      "bytes": 41971
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-08.png": {
+      "sha256": "81dd001d5a4a49900ed982bee4c3efafee3557dcf4e242613bd2823b8d63a1ac",
+      "bytes": 88346
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-09.mp4": {
+      "sha256": "457496c036b2e75aa9e8404e43aba9e3d4d09b0dccca92ad8503e548dd88086b",
+      "bytes": 92304
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-09.png": {
+      "sha256": "7a7a7a24bf04ed8185f7fb6d7324c499538054f8933475375d20dac012469f72",
+      "bytes": 160094
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-10.mp4": {
+      "sha256": "bfa0442b5c658c278c359507196bcb221720a88a91c2ad241f61a2f1c136540b",
+      "bytes": 55714
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-10.png": {
+      "sha256": "03a24cef77c2cf500a271bbd6abff80477b5e6bbf9ce46c79e754112e50d2b1a",
+      "bytes": 109446
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-11.mp4": {
+      "sha256": "83dbd796a3fa2f7e31431e1c8051348cda806d2b70a28529301093e70d8e5446",
+      "bytes": 57939
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-11.png": {
+      "sha256": "3f93f77683ebcab25f32fb229b83b8412e663fa2fd3c119e818eb5412db78999",
+      "bytes": 120440
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-12.mp4": {
+      "sha256": "3733fbae20c2155d32e3d20b6b7bbb7e0664365e7f55679060b80d64605cec83",
+      "bytes": 67809
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-12.png": {
+      "sha256": "3c8e9d0eeb63a895bd20f7eadca0a5e8d7f966b061aaf1861fffbe87abdd95ab",
+      "bytes": 147409
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-13.mp4": {
+      "sha256": "d387e4e0f603a827a8db68c171800128b9af79e2e694558cdfd52545b41be89a",
+      "bytes": 66684
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-13.png": {
+      "sha256": "ca077751cd247e4481d140934bfa09333ade27b3787c5275ce49c707b1602982",
+      "bytes": 111364
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-14.mp4": {
+      "sha256": "872dcd5adade7413c3e1a128db4020095675ccdd9889f2839afd47e292a59e5b",
+      "bytes": 45421
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-14.png": {
+      "sha256": "6d7a43750c08a1e55bda259c125953879ded533e21ef83757d203db3a78fa629",
+      "bytes": 110535
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-15.mp4": {
+      "sha256": "116d515d53a57778bc62192d02e4ff24856b34a72ab501342cddff43a57a759d",
+      "bytes": 43541
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-15.png": {
+      "sha256": "91e5df1a824de886f91beb6eed4dd4354bc11f025b7e90ac14050cfa4a3bf3fc",
+      "bytes": 96982
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-16.mp4": {
+      "sha256": "1ac46c103b8e9523a1dc8467c30e1634cf95b320ffa7675729aea59839a3bfce",
+      "bytes": 54934
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-16.png": {
+      "sha256": "01533f73e789d0b51af545b3eb89be5078a18417e52fbaa755236fc53f50a9fd",
+      "bytes": 132550
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-17.mp4": {
+      "sha256": "06e4b7473235e42948048d8951a6ae9dbe51e08a2d14b0cd995b58d0bbbff110",
+      "bytes": 50915
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-17.png": {
+      "sha256": "d0e9b6a898aaceaf2b07e2de9bc24a2290f0b866404b463d9d5d7f5b73b50c2a",
+      "bytes": 121175
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-18.mp4": {
+      "sha256": "ef892fabdb6f2a3e02c7bd081da2b3a813a623ad32feb59ab758b51de78d0671",
+      "bytes": 50669
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-18.png": {
+      "sha256": "8f93664973b6fcb4a4d383eeb450575c5e34b8c9e4c40a25db3107caada3d937",
+      "bytes": 102013
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-19.mp4": {
+      "sha256": "e8a19d0b998e71a10339cffb7318975ae56df02114f9a86621aad1eff4d8b121",
+      "bytes": 45373
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-19.png": {
+      "sha256": "c1c788438cda27d3f2f21b411e4dc664aa40105dbded81058132061abfb7312b",
+      "bytes": 101510
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-20.mp4": {
+      "sha256": "19a37841b8ae5156a93520f5418a7cb1b6df692186a2602f5f747bf1a3650098",
+      "bytes": 56384
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-20.png": {
+      "sha256": "6e6da9abb3bf3bdcbe0789aad60586bc311de191d170ee5a4d8f79f60911b681",
+      "bytes": 123640
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-21.mp4": {
+      "sha256": "e31b0c249d0045c5528cfc3b6754d1ca6f1acc2d8cb5e6407479c307222079ab",
+      "bytes": 72353
+    },
+    "public/library/ppt-previews/paper-workflow-v1/scenes/paper-21.png": {
+      "sha256": "e295044c028629d7717d53a9a113b27281f7a1e6525a73ea25819b4d205dd0c5",
+      "bytes": 167184
+    },
+    "public/library/teamteacher/instructor-arm.svg": {
+      "sha256": "2acedbaf27b70d866c4ea263b0b295b7fe84abb49e4a808b5e9442bd8dfeb0af",
+      "bytes": 491
+    },
+    "public/library/teamteacher/instructor-body.svg": {
+      "sha256": "036161fe8b488458b056833ea097c3fbfba0548c0c6a4174221694f67418e3ad",
+      "bytes": 534
+    },
+    "public/library/teamteacher/instructor-head.svg": {
+      "sha256": "1735e7ed4df8cfe2fce8c63e39a1e036255815315718380de14699c1f2e7e40b",
+      "bytes": 966
+    },
+    "public/library/teamteacher/logo.svg": {
+      "sha256": "1b64b54abfe0477a341b290423feabe24fe74f940f7147ec3d9da804c8436948",
+      "bytes": 557
+    },
+    "public/library/teamteacher/screen6.svg": {
+      "sha256": "db7a43154426941cc98b42460a73ee9bdc91c8c7dac5f112b3dcbd44081d8bbc",
+      "bytes": 1561
+    },
+    "public/library/teamteacher/screen7.svg": {
+      "sha256": "741038de4ea0221165ffb0ea7fd56a161e814180fc3331a7643a023335edb243",
+      "bytes": 1561
+    },
+    "public/library/video-previews/oral/28999d71-fc9a-4b1d-8cea-65d10cd13009/cover.jpg": {
+      "sha256": "f620a330c3e495812f0cb5b73ac8a51d0cb5af9d08f4df615c1b60b335c72935",
+      "bytes": 62784
+    },
+    "public/library/video-previews/oral/28999d71-fc9a-4b1d-8cea-65d10cd13009/preview.mp4": {
+      "sha256": "647df7dc094cf4f07e6dcab92e0e937b0575410661cd7aba0047d01511a9c440",
+      "bytes": 1624829
+    },
+    "public/library/video-previews/oral/c90e9d81-5e51-42ca-89b0-40c0e1a37ebe/cover.jpg": {
+      "sha256": "d69813d463b18ece9f90ac08b2b0bb5051bd4e1b73f2b474bac03b3a373a7116",
+      "bytes": 59642
+    },
+    "public/library/video-previews/oral/c90e9d81-5e51-42ca-89b0-40c0e1a37ebe/preview.mp4": {
+      "sha256": "b52a893e2533e200b59591266395a7e2f58d626e0d6a322b7bd804c8b351b3d1",
+      "bytes": 3365203
+    },
+    "public/library/video-previews/oral/ea6dd260-ac10-46b9-a600-764ad2dedca6/cover.jpg": {
+      "sha256": "91a1aba42ead209aa44f06d8ebc78b2d785cc8ef518e1509a47d62a4c16e4e8a",
+      "bytes": 59017
+    },
+    "public/library/video-previews/oral/ea6dd260-ac10-46b9-a600-764ad2dedca6/preview.mp4": {
+      "sha256": "50c0039741146c8310223237a64874b6d573f8f3279526e541163d891c8758ce",
+      "bytes": 3501148
+    },
+    "public/template-previews/oral/28999d71-fc9a-4b1d-8cea-65d10cd13009.jpg": {
+      "sha256": "f620a330c3e495812f0cb5b73ac8a51d0cb5af9d08f4df615c1b60b335c72935",
+      "bytes": 62784
+    },
+    "public/template-previews/oral/c90e9d81-5e51-42ca-89b0-40c0e1a37ebe.jpg": {
+      "sha256": "d69813d463b18ece9f90ac08b2b0bb5051bd4e1b73f2b474bac03b3a373a7116",
+      "bytes": 59642
+    },
+    "public/template-previews/oral/ea6dd260-ac10-46b9-a600-764ad2dedca6.jpg": {
+      "sha256": "91a1aba42ead209aa44f06d8ebc78b2d785cc8ef518e1509a47d62a4c16e4e8a",
+      "bytes": 59017
     },
     "remotion-flipbook/src/FlipbookScene.tsx": {
       "sha256": "a58b7f7d561aef087456799f2156dddca7c05f0d08d7e341446be8d7c459dee5",
@@ -104,8 +753,8 @@
       "bytes": 54
     },
     "scripts/export-server.mjs": {
-      "sha256": "628f9781dddaf3ab503a615395b717a38b2f84050567021428a5bc1ad794126b",
-      "bytes": 25371
+      "sha256": "6dd0b05d0d512e896ba5f8564679a020422af76202cc48d50a83e117659cabfc",
+      "bytes": 25061
     },
     "scripts/export-worker.mjs": {
       "sha256": "9b7caa11899fc9bb29343ccfe3aeca59e2d23f4ec45a56a2f687b3100a90fbe4",
@@ -127,6 +776,10 @@
       "sha256": "b445e67dccda1c671ae52f7b2e62ec0cccc945cef3f3f7546d516571d56ec358",
       "bytes": 1092
     },
+    "scripts/ppt-demo-project.mjs": {
+      "sha256": "0ebef989dca4cb5c64cf8d2010456a4e195bcad27448bbb0e9ece16e1fad9e47",
+      "bytes": 9225
+    },
     "scripts/ppt-workspace.mjs": {
       "sha256": "d2bde371264c322c943682a4df1632dba6a9ac7003745cd15cf13c21b1b70301",
       "bytes": 859
@@ -146,6 +799,10 @@
     "scripts/render-full.mjs": {
       "sha256": "290d829ba0af57848d9350dd4dc38a424df12eea052e18531a457af46109ad31",
       "bytes": 11347
+    },
+    "scripts/render-public-previews.mjs": {
+      "sha256": "f31def5ecd4412a19626adedb9913e02c2a363bc67dd00238dca3e1f7dfd7a59",
+      "bytes": 12871
     },
     "scripts/render-studio-project.mjs": {
       "sha256": "a097bf2fe173e781e69f1e656bd209bd1024e1236e4c8fac75601797d118aa92",
@@ -216,8 +873,8 @@
       "bytes": 948
     },
     "src/AiShowcaseScenes.tsx": {
-      "sha256": "720b881a87df8a9f307adfb3faf245bfe4b2b76972c404ded7882e2be837f7dc",
-      "bytes": 8013
+      "sha256": "b157bbdd2f26c8aa4b093a939a0be52e5a64fafe28282ad129d12d6d0199e405",
+      "bytes": 7947
     },
     "src/AiSphereCard.tsx": {
       "sha256": "84d6e8463cd39154ff98ca22a8cd08912ca2ae2c0160f63a9ebe3413fd901d69",
@@ -232,24 +889,24 @@
       "bytes": 10091
     },
     "src/App.tsx": {
-      "sha256": "2f40e95684ce09313fa42d3b7bfb0c68a7de48084ff47c5d5adf83691e3a797c",
-      "bytes": 221734
+      "sha256": "b5973d4d6fc9cd69ef647604ae299522bd139c9e5830369b7b8f4a60eb9bd612",
+      "bytes": 221742
     },
     "src/AudioLibrary.tsx": {
       "sha256": "e6f6fba36b4260ce98b3832afc2445964b3ccdf920c726f5e2e12bad98a3506d",
       "bytes": 6121
     },
     "src/CantoneseMotion.tsx": {
-      "sha256": "d2deec3277728642c82019e999b521eb888270d492cc73355bd1e87d34899d18",
-      "bytes": 14302
+      "sha256": "422f339c62ecc96aa0c64fe251265e8fb0331223ac9645467bc83e44eb361c10",
+      "bytes": 14289
     },
     "src/CantoneseMotionV2.tsx": {
-      "sha256": "d05a31ebfb6344ca34c90244bde46ce15de8df8db88f91b4dee7c2d11584476a",
-      "bytes": 17569
+      "sha256": "9526a03bd21b2122b7dfde3de15fb7f2fec95f6bf4859178638fafe43a4e4be9",
+      "bytes": 17556
     },
     "src/CinematicJourney.tsx": {
-      "sha256": "ba3ee5b2efb87666fa2c30fe0b06d740bce42cc0905bf36fa424823074b294d9",
-      "bytes": 4478
+      "sha256": "a9250af934784e8d2c2517b59f69f44fe0af86352837f2d71e53d9d1a4587c09",
+      "bytes": 4497
     },
     "src/ColorIcon.tsx": {
       "sha256": "e03e13a2a6b4ab3c649cb38f9ec14e90db295086ee9b0dd045282de7383dbe1f",
@@ -268,8 +925,8 @@
       "bytes": 13665
     },
     "src/EditorialMotion.tsx": {
-      "sha256": "35eb904981a29a60f02c3bf57c36ef489ceb4cd4b21cc32beb42d722ae3bd5f3",
-      "bytes": 12952
+      "sha256": "b99174245bc881eea9449e7ed95a8fbf31e9f614e0155a7c0b643e157741fee0",
+      "bytes": 12955
     },
     "src/EmeraldTutorialScenes.tsx": {
       "sha256": "e879db0b34ff77b50c06345b53a617bcaddfa07c9030c632b55b0db71042ed75",
@@ -300,20 +957,20 @@
       "bytes": 4128
     },
     "src/IconJourney.tsx": {
-      "sha256": "f6bb25fd3de524a1fa37e99493e8d1d9208df2cf752a063c08016ffc1624b0b9",
-      "bytes": 8800
+      "sha256": "ea55535848edffe451169fa2b96ef95f4769c41c37278e3c0aeb05f3722088c9",
+      "bytes": 8849
     },
     "src/JourneyAction.tsx": {
-      "sha256": "aacae56526bfc7ae323e1a8b283b02017d9e6ed6860b4edcf8210319b8fdc878",
-      "bytes": 3332
+      "sha256": "b03ba348706e78d1df40da72fd48d1cd3e063b4b81735848106bac908bcef8b1",
+      "bytes": 3366
     },
     "src/JourneyDialogue.tsx": {
       "sha256": "39fc9c516ba15e40dde99ae07b4f526722c011c81e88cc83c0379aa1525e8a30",
       "bytes": 1531
     },
     "src/JourneyMotionCard.tsx": {
-      "sha256": "1a8250b40e3797c54dd708711d31f031d6590fae35351cb140ada3e9acb71378",
-      "bytes": 6435
+      "sha256": "32a02e9d944bcf472fea154c08d58f77884bc4bde3c102219c09c2b5689bb737",
+      "bytes": 6470
     },
     "src/KeywordMotion.tsx": {
       "sha256": "418c931e7860f634e3a11927934e7997697fdf9451d251ab348a6a57ccd80db8",
@@ -336,8 +993,8 @@
       "bytes": 4781
     },
     "src/MatchedJourneyEvidence.tsx": {
-      "sha256": "3d00252ede9da1acaac2a148efc0738d29cf8d20adcde1a5690a6d6bd76e0944",
-      "bytes": 3038
+      "sha256": "448e42a9926e734da29c846711df77e16e1a49edfdd0bdff146ca123b39d71df",
+      "bytes": 3073
     },
     "src/MaterialVideo.tsx": {
       "sha256": "f361e69a826bafcfc3ca5d150e0e6cbdcd5f2d5988618151a897d16e3a9384a1",
@@ -436,16 +1093,16 @@
       "bytes": 10110
     },
     "src/ReferenceMotion.tsx": {
-      "sha256": "ebf776befdf7220fbb321de9d7e9f0ab27c716e4afd6cd499743fa571f325c21",
-      "bytes": 13686
+      "sha256": "29a60e0388ff3593a2329ae425b6692414b34ecc44c27d963aecad63e4e15935",
+      "bytes": 13689
     },
     "src/ReferenceMotionCard.tsx": {
       "sha256": "b6576208b1a3c1843599e897210a44aa50e6654e9039278e5f5008009b4d9f0a",
       "bytes": 15233
     },
     "src/ReferencePackCard.tsx": {
-      "sha256": "6075d2ead9ff5dc3ba62ee5b6b2f190b9aa85f0792ac5d721921f1a387ec4550",
-      "bytes": 15620
+      "sha256": "b2e5fcfe002f6af8aedb2249bf0af015f75ff9504bf1ef1c1d8bc223022b3080",
+      "bytes": 15639
     },
     "src/ReferencePackControls.tsx": {
       "sha256": "0f7cb2ff6f273efe314671343b57eca7766848bfaf87531ba8ae1dd7b5e3440d",
@@ -468,8 +1125,8 @@
       "bytes": 2870
     },
     "src/ReferenceShowcaseScenes.tsx": {
-      "sha256": "07bcd03687b2945e1c3328a5685f757679be6b9e0f28318eab759cce45c087e1",
-      "bytes": 15605
+      "sha256": "4d945a8eaaeb5c145025683f0d3374a3226497cc209473da25808876196824c0",
+      "bytes": 15530
     },
     "src/ReferenceSoundLibrary.tsx": {
       "sha256": "f5dd57ffe7ecd3851e3f34295cbf86d34b787ec61f8b2ce5203880f9546661f4",
@@ -504,8 +1161,8 @@
       "bytes": 6429
     },
     "src/StandardMotionCard.tsx": {
-      "sha256": "d6ce9c70948d2546a7d58b4802720afa51e65964636540937f79d9a4acefb709",
-      "bytes": 10404
+      "sha256": "510dd7c50ea5e8a4c6f3dca19ec28d38e5822c3ca72cb718057eca1145b84c94",
+      "bytes": 10418
     },
     "src/StoryMotion.tsx": {
       "sha256": "c7170ea6cc96956a291c848fc2b2d74571c63ef65adc07fc5be1cb7ab7143fe6",
@@ -524,8 +1181,8 @@
       "bytes": 15504
     },
     "src/TeamInstructorCard.tsx": {
-      "sha256": "82a36825a6d790fca4fc01218f9b8657b1e0f990dd0f1934bdae588ebd1e2912",
-      "bytes": 16468
+      "sha256": "b76bad47f27a125d8ed89568f29639bf3d4717ec06cef42640dc04f39f63e09c",
+      "bytes": 16675
     },
     "src/TemplateLab.tsx": {
       "sha256": "32139267808acea439ae1e16662fcae1386d9f9280236be81099cde6c5052c1f",
@@ -556,8 +1213,8 @@
       "bytes": 13464
     },
     "src/VentureMotion.tsx": {
-      "sha256": "7d1b9aeb9b3e4a0f7f409c3b86a4000d2d93c6942c3f44999772ef4c5e103441",
-      "bytes": 17641
+      "sha256": "181a150672278bd0347f1b4a55cb76f27da0bb52161b0b52900d9ba0f0fbb0f9",
+      "bytes": 17632
     },
     "src/VideoTemplateLibrary.tsx": {
       "sha256": "6e23ea29d9e5355781bc736976a3136aac8fc188a543e0b8545bae7f0ac20457",
@@ -588,8 +1245,8 @@
       "bytes": 1523
     },
     "src/aiSuiteMotion.ts": {
-      "sha256": "09520252c0258108dfbd6c58adf8932857806bf16b0bea65ba3ed1e0f744f7e3",
-      "bytes": 4754
+      "sha256": "ae2993bf243efa80db000fefbd13e7b40f5bbbc7fbbcbe03b56626564f02d11f",
+      "bytes": 4682
     },
     "src/applyAdaptiveTemplate.ts": {
       "sha256": "108afb492816c52a829cbcf4fe4d88c8f74685246398da3774d95ed6af362344",
@@ -600,8 +1257,8 @@
       "bytes": 8872
     },
     "src/applyVideoTemplate.ts": {
-      "sha256": "da349692bee730365f787d93323a8554f892f5fd84483bbf9e7aaf5d5a1c3f41",
-      "bytes": 10123
+      "sha256": "be8ac38fc7a9ef2ae56aff69c87bab1890672610faf9bb3da0bfce5ef4518386",
+      "bytes": 11028
     },
     "src/arrangement.ts": {
       "sha256": "c4aa4c5590be12ecf3781d9026610e3467dc9d26953f32505d7125c5ed99e37a",
@@ -640,8 +1297,8 @@
       "bytes": 19342
     },
     "src/enterpriseMotion.ts": {
-      "sha256": "373df723d6787920fdeb6cceceddca7c6778dcb10090d4624c417901ec9f93b2",
-      "bytes": 2528
+      "sha256": "68876245a9ccdfafdef41a6e29e2623b99c9db25720e4cfeaeb67f7e395eed71",
+      "bytes": 3478
     },
     "src/fieldNotesPalette.ts": {
       "sha256": "24c6bb7c4c33ab1f21b212f0f3aa7c7622c3a356336a9737a70e3a2bbdb446ae",
@@ -668,8 +1325,8 @@
       "bytes": 7681
     },
     "src/main.tsx": {
-      "sha256": "2bc974d564efb7f1dd28a830b854a09e513b529772a2dcd21820e0611f23b333",
-      "bytes": 1154
+      "sha256": "510ecb0f4168ee832c6ec8ffe3f2e344a161466c45ebb07ac8347863a77d4202",
+      "bytes": 1045
     },
     "src/mediaPresentation.ts": {
       "sha256": "83ab8672b2ff18f37615f8d5acf91f6d26e56f018a614e5de0acf7ef68d5a201",
@@ -728,8 +1385,8 @@
       "bytes": 4708
     },
     "src/referencePackMotion.ts": {
-      "sha256": "602849b8b75adc79fb692514b3a0ae355d07259ae53da415a1b56766d6dbf45c",
-      "bytes": 8443
+      "sha256": "4762d4ebade435f047b5f29be99dab20c1fe372a2eef8fe4b38b16f9b1e4a92f",
+      "bytes": 8471
     },
     "src/referencePptModel.ts": {
       "sha256": "5d192464b21768ecddf04266ce4cd5926c71216205e82bdb780e9662347fac12",
@@ -908,8 +1565,8 @@
       "bytes": 10673
     },
     "src/videoTemplates.ts": {
-      "sha256": "bc94924bdabd875252d0ee1f17a495ce4ea571774fef76fe0ad30290dec20596",
-      "bytes": 12046
+      "sha256": "3eb84499575dcf16b0bfcec558c70fd262ff5cafe6e0eaadd34ecc83c6d309e7",
+      "bytes": 13419
     },
     "src/vite-env.d.ts": {
       "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
@@ -930,6 +1587,54 @@
     "src/workspaceOrganization.css": {
       "sha256": "102ffc97181fa2259319336aba96a747d028f40ea5cfad88d267ea16cdd5d340",
       "bytes": 15297
+    },
+    "templates/ppt-templates/emerald-tutorial-v1.json": {
+      "sha256": "3af1316900f2337b0bcf34ebbaad7f54b57fe096fbca86096fb615ab9748a942",
+      "bytes": 20631
+    },
+    "templates/ppt-templates/mint-story-v1.json": {
+      "sha256": "827a6014dce1a7e8773889390dc862f649a4b4b282f3ac52989ed92abca3dc8c",
+      "bytes": 22739
+    },
+    "templates/ppt-templates/paper-workflow-v1.json": {
+      "sha256": "a72949cce70f5db2fcd5becb316815ae2d9b608f29842ebc1b2175061650c483",
+      "bytes": 41381
+    },
+    "templates/video-templates/28999d71-fc9a-4b1d-8cea-65d10cd13009.json": {
+      "sha256": "bcf21a0aadde76e4a75f10f122570ebae0638b36ca16ad6732ed245223630f67",
+      "bytes": 29286
+    },
+    "templates/video-templates/c90e9d81-5e51-42ca-89b0-40c0e1a37ebe.json": {
+      "sha256": "94dc4edafbb8b63540982ae0856a0f967e2a058f7bd0af31b5171e7817ab100f",
+      "bytes": 75587
+    },
+    "templates/video-templates/ea6dd260-ac10-46b9-a600-764ad2dedca6.json": {
+      "sha256": "b2cae5fa166c5cd2aa27bbaa09bb9eaec9374a63bade59af56194841a4b9c0bb",
+      "bytes": 38815
+    },
+    "tests/canton-privacy.test.mjs": {
+      "sha256": "d2282dd4ac252b3f8783104ea7d2208a2a61db75a46ba9b3e571e55e797ed330",
+      "bytes": 1393
+    },
+    "tests/enterprise-motion.test.mjs": {
+      "sha256": "177404ff8bb38819b47dc13e5e2414e1c8351a3c436c8dca327fc7a9b59dda3b",
+      "bytes": 2424
+    },
+    "tests/public-demo-render.test.mjs": {
+      "sha256": "f1abae8a587520d8b5220c9ec548abbe4a700ce09bb75c0af096f5d3aa55f4f0",
+      "bytes": 1696
+    },
+    "tests/public-source-build-inputs.test.mjs": {
+      "sha256": "40a378367cc7537b085c665a3d5d5e0c5a7122b738ee8c4c27beff84c26a4809",
+      "bytes": 3476
+    },
+    "tests/template-apply.test.mjs": {
+      "sha256": "ca1922922520dbfd6bc184191bc36f792c2e7efb71db6fdea3b943ca843a3821",
+      "bytes": 17213
+    },
+    "tests/video-template-families.test.mjs": {
+      "sha256": "25ac3fe0b3c6a4c11627d822e883387afc43a66b4e21ed2aecb9e9e09439ad24",
+      "bytes": 2414
     },
     "tsconfig.app.json": {
       "sha256": "3066b00c7ea8ebce53155e7925dbb3369d1292912b1770abf8171335ffd5d52d",

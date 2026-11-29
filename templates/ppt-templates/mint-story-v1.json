@@ -546,7 +546,7 @@
           "title": "把素材放进工作区",
           "subtitle": "位置和顺序都可以调整",
           "items": [
-            "口播视频",
+            "示例素材",
             "参考画面",
             "输出要求"
           ],
@@ -769,7 +769,6 @@
     "selectedVideoTemplate": null,
     "draftMedia": {
       "video": null,
-      "source": null,
       "insert": null
     },
     "partTransforms": {},
