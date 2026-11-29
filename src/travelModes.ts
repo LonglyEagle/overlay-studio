@@ -1,0 +1,1 @@
+export const travelModes=[['ticket','票券与选择'],['send','截图送入对话'],['route','路线连线'],['busy','软件事项'],['brief','旅行偏好'],['verify','核对信息'],['understand','操作到理解'],['choices','套餐聚焦'],['media','真实对话留白'],['outro','收束对话']] as const

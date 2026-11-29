@@ -1,0 +1,7 @@
+.tool-practice-motion{display:block;overflow:visible;font-family:"PingFang SC","Hiragino Sans GB",sans-serif;font-kerning:normal;text-rendering:geometricPrecision}
+.tool-practice-motion text{paint-order:stroke fill}
+.tool-practice-overlay text{stroke:#1b2525;stroke-width:3px;stroke-linejoin:round}
+.canvas-screen[data-art-treatment="tool"] .layout-fill-backdrop--paper,
+.canvas-screen:has([data-layer-id^="tool-"]) .layout-fill-backdrop--paper{background:#f5f2eb}
+.canvas-screen[data-art-treatment="tool"] .layout-fill-backdrop--paper::before,
+.canvas-screen:has([data-layer-id^="tool-"]) .layout-fill-backdrop--paper::before{display:none}

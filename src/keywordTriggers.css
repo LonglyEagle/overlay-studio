@@ -1,0 +1,24 @@
+.keyword-trigger-host{display:contents}
+.kw-reacting{scale:calc(var(--kw-base-scale,1)*var(--kw-scale,1))!important;filter:opacity(calc(var(--kw-base-opacity,1)*var(--kw-opacity,1))) brightness(var(--kw-bright,1)) drop-shadow(0 0 var(--kw-glow,0px) var(--kw-color,#a8cfff))!important}
+.kw-colored,.kw-colored :is(strong,b,span,p,em,small,text){color:var(--kw-color)!important;--part-color:var(--kw-color)!important}
+.kw-colored text{fill:var(--kw-color)!important}
+.kw-colored[data-kw-fill],.kw-colored [data-kw-fill]{fill:var(--kw-color)!important}
+.kw-colored[data-kw-stroke],.kw-colored [data-kw-stroke]{stroke:var(--kw-color)!important}
+.kw-reacting:is(svg,g){transform-box:fill-box;transform-origin:center}
+.keyword-trigger-editor{margin-top:12px;padding:12px;border:1px solid #555475;border-radius:10px;background:#222235;font-size:11px;display:grid;gap:9px}
+.keyword-trigger-editor summary{font-weight:750;cursor:pointer;font-size:13px}
+.keyword-trigger-editor>p{color:#bbc2d6;line-height:1.5;margin:4px 0}
+.keyword-trigger-editor label{display:grid;gap:4px;color:#cdd4e7}
+.keyword-trigger-editor input,.keyword-trigger-editor select{width:100%;box-sizing:border-box;border:1px solid #555775;border-radius:5px;background:#171827;color:white;padding:7px;min-width:0}
+.keyword-trigger-editor input[type=checkbox]{width:auto;justify-self:start}
+.keyword-trigger-editor input[type=color]{height:32px;padding:2px}
+.keyword-trigger-editor button,.keyword-word-import{padding:7px;border:1px solid #62618d;border-radius:6px;background:#383654;color:white;cursor:pointer;font:inherit;text-align:center}
+.keyword-trigger-editor button:disabled{opacity:.4;cursor:default}
+.keyword-trigger-editor .kw-actions,.keyword-trigger-editor .kw-times{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:7px}
+.keyword-trigger-editor .kw-candidates,.keyword-trigger-editor .kw-records{display:grid;gap:8px;margin-top:9px}
+.keyword-trigger-editor article{padding:8px;border:1px solid #4b4b69;border-radius:7px;display:grid;gap:7px}
+.keyword-trigger-editor article small{line-height:1.4;color:#b7bfd5}
+.keyword-trigger-editor .kw-error{color:#ffbc9c;line-height:1.5}
+.keyword-trigger-editor .kw-status{color:#9fe3c7;line-height:1.5}
+.keyword-trigger-editor .kw-check{display:flex;align-items:center;gap:6px;line-height:1.5}
+.keyword-trigger-editor .keyword-word-import{display:block;margin-top:8px}

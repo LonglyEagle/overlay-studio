@@ -1,0 +1,13 @@
+import type {ScriptContent} from './arrangement'
+import {referenceSettings,type ReferenceId,type ReferenceOptions} from './referenceShowcaseMotion'
+export function ReferenceShowcaseControls({scene,content,update}:{scene:ReferenceId;content:ScriptContent;update:(patch:Partial<ScriptContent>)=>void}){
+ const o=referenceSettings(content.referenceShowcase),change=(patch:Partial<ReferenceOptions>)=>update({referenceShowcase:referenceSettings({...o,...patch})})
+ const upload=(file:File|undefined,index:number)=>{if(!file)return;if(file.size>10*1024*1024){window.alert('请选择小于 10MB 的图片');return}const reader=new FileReader();reader.onload=()=>{const url=String(reader.result);if(index<0)change({portrait:url});else{const images=[...o.images];images[index]=url;change({images})}};reader.readAsDataURL(file)}
+ return <div data-reference-controls={scene}>
+ <label className="control-field"><span>动效背景</span><select value={o.background} onChange={e=>change({background:e.target.value as ReferenceOptions['background']})}><option value="reference">参考图配色</option><option value="dark">深色</option><option value="transparent">透明</option></select></label>
+ {['appscreenrail','filecascade'].includes(scene)&&<label className="control-field"><span>界面强调色</span><input type="color" value={o.accent} onChange={e=>change({accent:e.target.value})}/></label>}
+ {['appscreenrail','filecascade','panelfan'].includes(scene)&&<details><summary>替换界面图片（保存在本草稿）</summary><small>默认是原创示意界面，上传你的截图后会完整展示。</small>{Array.from({length:scene==='panelfan'?7:5},(_,i)=><div key={i}><label className="control-field"><span>{scene==='appscreenrail'&&i===2?'手机主屏':`界面 ${i+1}`}</span><input aria-label={`上传界面 ${i+1}`} type="file" accept="image/*" onChange={e=>upload(e.target.files?.[0],i)}/></label>{o.images[i]&&<button type="button" onClick={()=>{const images=[...o.images];images[i]='';change({images})}}>恢复界面 {i+1} 示意图</button>}</div>)}</details>}
+ {scene==='filecascade'&&<label className="control-field"><span>最后突出显示</span><select value={o.focus} onChange={e=>change({focus:Number(e.target.value)})}>{[0,1,2,3,4].map(i=><option key={i} value={i}>文件 {i+1}</option>)}</select></label>}
+ {scene==='ideaportrait'&&<><label className="control-field"><span>替换中心人物</span><input type="file" accept="image/*" aria-label="上传中心人物" onChange={e=>upload(e.target.files?.[0],-1)}/></label>{o.portrait&&<button type="button" onClick={()=>change({portrait:''})}>恢复原创插画人物</button>}{o.ideas.map((s,i)=><label key={i} className="control-field"><span>想法 {i+1}</span><input value={s} maxLength={100} onChange={e=>{const ideas=[...o.ideas];ideas[i]=e.target.value;change({ideas})}}/></label>)}</>}
+ </div>
+}

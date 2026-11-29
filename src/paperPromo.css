@@ -1,0 +1,8 @@
+.paper-promo{width:100%;height:100%;position:relative;overflow:hidden;background:#f2f2ed}.paper-promo>svg{width:100%;height:100%;display:block;font-family:'PingFang SC','Microsoft YaHei',sans-serif;isolation:isolate}.paper-native-clip{width:100%;height:100%;overflow:hidden;background:white;position:relative}.paper-native-clip .script-layout{position:absolute;inset:0}.paper-native-clip svg{width:100%;height:100%}.paper-native-clip .script-layout--bottom{padding-bottom:8%}.paper-native-clip .script-panel{box-shadow:none}
+
+.paper-native-clip>div{container-type:inline-size}.paper-native-clip .wb-stage{top:15%;bottom:15%;left:7%;right:7%}.paper-native-clip .wb-heading{font-size:1.9em}.paper-native-clip .wb-body{top:4em}.paper-native-clip .wb-wave{height:65%}.paper-native-clip .wb-rhythm-tags{font-size:1.3em}.paper-native-clip .console-stage,.paper-native-clip .poster-stage{left:3%;width:94%;top:10%;bottom:auto}.paper-native-clip .script-layout{left:8%;top:15%;right:auto;bottom:auto;width:84%;inset:auto}
+.paper-native-clip .wb-rhythm-tags{bottom:5.2em}
+/* Keep the new mask shapes' source aspect exact; draw the rim outside the crop. */
+.canvas-screen:has(.paper-promo-v2) .presenter-window{border:0!important;outline:4px solid #fff;outline-offset:0}
+.paper-promo .paper-native-clip .console-stage,.paper-promo .paper-native-clip .poster-stage{left:3%;right:auto;width:94%;top:10%;bottom:auto}
+.paper-promo .paper-native-clip .wb-stage{top:15%;bottom:15%;left:7%;right:7%}

@@ -1,0 +1,1 @@
+export const launchModes=[['hook','文案到成片'],['engine','动效工作台执行'],['pipeline','五环节自动流水线'],['skill','工作流封装与资料包'],['plugins','两个插件与使用经历'],['iterate','提示词与工作流迭代'],['avatar','数字人成片展示'],['feedback','反馈与审美调整']] as const

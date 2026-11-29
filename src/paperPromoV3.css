@@ -1,0 +1,22 @@
+.paper-promo-v3{width:100%;height:100%;position:relative;overflow:hidden;background:#fff8e8}
+.paper-promo-v3>svg{width:100%;height:100%;display:block;font-family:'PingFang SC','Microsoft YaHei',sans-serif;isolation:isolate}
+.paper-v3-native{width:100%;height:100%;overflow:hidden;background:#fff;position:relative}
+.paper-v3-native>div{container-type:inline-size}
+.paper-v3-native .script-layout{position:absolute;inset:0}
+.paper-v3-native svg{width:100%;height:100%}
+.paper-v3-native .console-stage,.paper-v3-native .poster-stage{left:3%;right:auto;width:94%;top:10%;bottom:auto}
+.paper-v3-native .script-panel{box-shadow:none}
+.paper-v3-native .wb-stage{top:15%;bottom:15%;left:7%;right:7%}
+.canvas-screen:has(.paper-promo-v3) .presenter-window{border:0!important;outline:4px solid #fff8e8;outline-offset:0}
+
+/* Native scenes normally reserve space for the presenter. This viewport is an isolated
+   complete preview, so use its whole 900x560 surface; keep original scenes unchanged. */
+.paper-promo-v3 .paper-v3-native .console-motion .console-stage,
+.paper-promo-v3 .paper-v3-native .poster-motion .poster-stage{left:0;right:auto;top:0;bottom:auto;width:100%;height:100%;aspect-ratio:auto}
+.paper-promo-v3 .paper-v3-native .console-heading strong,
+.paper-promo-v3 .paper-v3-native .poster-heading{font-size:5.5cqw}
+.paper-promo-v3 .paper-v3-native .console-heading small{font-size:1.9cqw;margin-bottom:.6cqw}
+.paper-promo-v3 .paper-v3-native .console-rail article{font-size:4.5cqw}
+.paper-promo-v3 .paper-v3-native .console-versus strong{font-size:4.3cqw}
+.paper-promo-v3 .paper-v3-native .console-count{font-size:12cqw;top:43%}
+.paper-promo-v3 .paper-v3-native .poster-flip-face strong{font-size:5.2cqw}

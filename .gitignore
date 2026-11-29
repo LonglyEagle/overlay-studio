@@ -1,0 +1,11 @@
+node_modules/
+dist/
+media/
+drafts/
+exports/
+.venv/
+.env*
+!.env.example
+*.log
+.DS_Store
+release/

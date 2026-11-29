@@ -1,0 +1,37 @@
+{
+  "name": "overlay-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/run-tests.mjs",
+    "dev": "vite",
+    "start:local": "vite --host 127.0.0.1 --port 5173 --strictPort",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "start": "node scripts/studio-launcher.mjs",
+    "setup": "node scripts/studio-launcher.mjs --install",
+    "doctor": "node scripts/studio-launcher.mjs --doctor"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.546",
+    "@remotion/renderer": "^4.0.546",
+    "@vitejs/plugin-react": "6.1.1",
+    "ffmpeg-static": "5.3.0",
+    "playwright": "1.63.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "remotion": "^4.0.534",
+    "typescript": "7.0.2",
+    "vite": "8.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0"
+  },
+  "description": "Overlay Studio 本地视频剪辑工作台源码",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
