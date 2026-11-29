@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="通用资源管理示意图"><title>通用资源管理示意图</title>
+          <rect width="1600" height="900" rx="42" fill="#f4f5f8"/>
+          <rect x="54" y="54" width="1492" height="792" rx="28" fill="#ffffff" stroke="#dfe2ec" stroke-width="4"/>
+          <rect x="54" y="54" width="310" height="792" rx="28" fill="#202334"/>
+          <circle cx="102" cy="108" r="16" fill="#6d5dfc"/><rect x="134" y="92" width="166" height="20" rx="10" fill="#62667a"/>
+          <rect x="94" y="168" width="224" height="64" rx="16" fill="#31354a"/><rect x="94" y="254" width="180" height="44" rx="12" fill="#41465c"/>
+          <rect x="410" y="106" width="330" height="26" rx="13" fill="#252638"/><rect x="410" y="160" width="220" height="16" rx="8" fill="#b8bdcd"/>
+          <rect x="410" y="222" width="1080" height="228" rx="24" fill="#f7f8fb" stroke="#e1e4ee" stroke-width="3"/>
+          <rect x="450" y="264" width="300" height="20" rx="10" fill="#6d5dfc"/><rect x="450" y="310" width="910" height="16" rx="8" fill="#c8ccda"/><rect x="450" y="350" width="720" height="16" rx="8" fill="#d9dce6"/>
+          <rect x="410" y="486" width="1080" height="270" rx="24" fill="#f7f8fb" stroke="#e1e4ee" stroke-width="3"/>
+          <rect x="450" y="530" width="260" height="20" rx="10" fill="#27c2a3"/><rect x="450" y="580" width="910" height="16" rx="8" fill="#c8ccda"/><rect x="450" y="620" width="770" height="16" rx="8" fill="#d9dce6"/>
+        </svg>

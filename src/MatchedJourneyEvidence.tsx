@@ -1,6 +1,7 @@
 import {useId} from 'react'
 import type {ScriptContent} from './arrangement'
 import {evidencePose,type EvidenceKind} from './travelEvidence'
+import {softwarePlaceholder} from './placeholderMedia'
 
 /** Wide, contextual source pages with sentence-bound reading beats, not decorative pans. */
 export function MatchedJourneyEvidence({content,t,duration}:{content:ScriptContent;t:number;duration:number}){
@@ -18,7 +19,7 @@ export function MatchedJourneyEvidence({content,t,duration}:{content:ScriptConte
  {kind==='tickets'&&['options','send'].includes(pose.phase)&&<g>
  <path d="M270 1110Q540 1190 805 1310" fill="none" stroke="#bad0dc" strokeWidth="4"/>
  <g transform={`translate(${270+535*Math.min(1,Math.max(0,(t-2.234)/.7))} ${1110+200*Math.min(1,Math.max(0,(t-2.234)/.7))})`}><circle r="14" fill="#e49a4e"/></g>
- <rect x="735" y="1240" width="140" height="140" rx="24" fill="white" stroke="#b9cfd8" strokeWidth="2"/><image href="/__studio/media/85720d8c-41a1-4ebc-b19c-6c8acedaa782" x="755" y="1260" width="100" height="100"/>
+ <rect x="735" y="1240" width="140" height="140" rx="24" fill="white" stroke="#b9cfd8" strokeWidth="2"/><image href={softwarePlaceholder('AI 助手')} x="755" y="1260" width="100" height="100"/>
  <text x="540" y="1490" textAnchor="middle" fill="#347ca5" fontSize="34">{pose.phase==='send'?'原截图 → GPT':'同一页面里，先看清三个套餐'}</text>
  </g>}
  <text x="48" y="1702" fill="#566a75" fontSize="23">{footer}</text>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="520" viewBox="0 0 260 520" role="img" aria-label="通用分层讲师身体图形"><title>通用分层讲师身体图形</title>
+      <path d="M88 510 L96 282 Q104 230 130 220 L130 190 L230 190 L230 220 Q256 230 264 282 L272 510 Z" fill="#5b62d9"/>
+      <path d="M130 190 L130 154 Q130 128 180 128 Q230 128 230 154 L230 190 Z" fill="#f3c8a4"/>
+      <path d="M130 156 Q130 108 180 108 Q230 108 230 156 Q194 136 130 156 Z" fill="#252638"/>
+      <circle cx="162" cy="170" r="5" fill="#252638"/><circle cx="198" cy="170" r="5" fill="#252638"/>
+      <path d="M167 194 Q180 204 193 194" fill="none" stroke="#a56655" stroke-width="5" stroke-linecap="round"/>
+      <path d="M100 294 L62 394 Q56 416 76 426 Q94 432 104 410 L136 326" fill="#5b62d9"/>
+    </svg>

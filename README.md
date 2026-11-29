@@ -1,6 +1,6 @@
 # Overlay Studio 视频剪辑工作台
 
-这是 Overlay Studio 视频剪辑工作台的公开源码，提供本地剪辑、动效预览与视频导出能力，可配合 Easel 的 `overlay-studio` skill 安装与调用。公开源码不包含私人草稿、原始媒体、导出成片或凭据。
+这是 Overlay Studio 视频剪辑工作台的公开源码，提供本地剪辑、动效预览与视频导出能力，可配合 Easel 的 `overlay-studio` skill 安装与调用。公开源码不包含私人草稿、私人原始媒体、私人导出成片或凭据。
 
 ## 目录与入口
 
@@ -34,6 +34,6 @@ npm run dev
 
 ## 发布与许可
 
-`v0.1.0` 为纯源码发布，不包含私人草稿、原始媒体、模板或导出成片。Easel 安装器应使用固定 tag 或 commit，并核对随 Release 提供的 `source-manifest.json` 与 `SHA256SUMS`。
+`v0.2.0` 包含脱敏演示工程、通用动效与媒体资产；私人草稿、私人原始媒体和导出成片仍不进入公开树。模板与媒体分类包随 Release 提供，Easel 安装器应使用固定 tag 或 commit，并核对随 Release 提供的 `source-manifest.json` 与 `SHA256SUMS`。
 
 本项目源码采用 Apache License 2.0，详见 `LICENSE`；第三方组件的许可与使用限制见 `THIRD-PARTY-NOTICES.md`。

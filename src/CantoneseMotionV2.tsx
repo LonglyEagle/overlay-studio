@@ -41,9 +41,9 @@ export function CantoneseMotionV2({effect,text,time,duration,binding}:{effect:st
    </>}
    {pair&&<>
     {heading(kind==='outro'?'YOUR PICK / 睇完再揀':'A / B TEST · 同一个剪辑任务',kind==='outro'?val(0,'你觉得边条剪得好？'):'两条片，同屏比较',kind==='outro'?'两种模型，各自完成同一个任务':t>=9.267?'答案揭晓 · 再睇标准操作':'先睇效果，答案随后揭晓')}
-    {[40,560].map((x,i)=><g key={x} opacity={p(.1,.3)}><rect x={x-5} y="695" width="490" height="280" rx="8" fill="none" stroke={i?P.purple:P.blue} strokeWidth="4"/><rect x={x} y="1010" width="480" height="112" rx="56" fill={i?P.purple:P.lime}/>{tx(x+240,1081,kind==='outro'||t>=(i?9.267:7.1)?(i?val(2,'千问小模型'):val(1,'Claude · Opus')):(i?'B / 右边':'A / 左边'),i?40:39,P.ink,'middle')}</g>)}
+    {[40,560].map((x,i)=><g key={x} opacity={p(.1,.3)}><rect x={x-5} y="695" width="490" height="280" rx="8" fill="none" stroke={i?P.purple:P.blue} strokeWidth="4"/><rect x={x} y="1010" width="480" height="112" rx="56" fill={i?P.purple:P.lime}/>{tx(x+240,1081,kind==='outro'||t>=(i?9.267:7.1)?(i?val(2,'方案 B'):val(1,'方案 A')):(i?'B / 右边':'A / 左边'),i?40:39,P.ink,'middle')}</g>)}
     {kind==='compare'?<><g opacity={1-p(11.75,.3)}>{tx(540,1300,t>=7.1?'答案揭晓':'你分唔分得出？',62,P.blue,'middle')}{line('M300 1340q230 115 480-10',.7,P.purple,6)}</g><g opacity={p(11.75)}>{['转场','卡点','调色'].map((s,i)=><g key={s} {...show(11.75+i*.4,0,20)}><circle cx={210+i*330} cy="1335" r="128" fill={[P.purple,P.lime,P.pink][i]}/>{tx(210+i*330,1355,s,49,P.ink,'middle')}{line(`M${145+i*330} 1395h130`,12+i*.4,P.ink,4)}</g>)}</g></>:<g {...show(.35)}><path d="M225 1225Q200 1225 200 1250V1410Q200 1440 230 1440H395L370 1520L505 1440H850Q880 1440 880 1410V1255Q880 1225 850 1225Z" fill={P.lime}/>{tx(540,1320,'评论区',66,P.ink,'middle')}{tx(540,1400,'话我知',63,P.blue,'middle')}</g>}
-    {footer(kind==='outro'||t>=9.267?'左：Claude（Opus） · 右：千问小模型':'同一任务 · 等面积 · 同步播放')}
+    {footer(kind==='outro'||t>=9.267?'左：方案 A · 右：方案 B':'同一任务 · 等面积 · 同步播放')}
    </>}
    {kind==='cost'&&<>
     {heading('RESULT / 呢次测试',val(0,'常规操作接近'),'转场、卡点、调色，两版差唔多')}{film(280,840,160,P.lime,.1)}{film(800,840,160,P.purple,.25)}{tx(540,875,'≈',95,P.blue,'middle')}
@@ -92,7 +92,7 @@ export function CantoneseMotionV2({effect,text,time,duration,binding}:{effect:st
     <g {...show(2.434,0,35)}>{star(780,1270,205,P.lime,12*p(2.434,.7))}<circle cx="780" cy="1270" r="162" fill="none" stroke={P.ink} strokeWidth="5"/>{tx(780,1240,'验收',65,P.ink,'middle')}{tx(780,1320,'成片',65,P.ink,'middle')}{line('M720 1395l35 30 70-75',2.7,P.blue,8)}</g>{footer('为剪辑师增加判断与验收的职责')}
    </>}
    {kind==='identity'&&<g transform="translate(0 1200)">
-    <g {...show(.1,-40,0)}><path d="M95 100H470V340H95V145L145 100" fill={P.purple}/><path d="M210 100V50H355V100" stroke={P.paper} strokeWidth="16" fill="none"/>{tx(282,195,'IT 交付',42,P.ink,'middle')}{tx(282,280,'十几年',66,P.ink,'middle')}</g>{line('M495 220H590m-25-20 25 20-25 20',2.6,P.paper,8)}<g {...show(2.783,40,0)}>{star(805,230,175,P.lime,12)}{tx(805,200,'专注 AI',43,P.ink,'middle')}{tx(805,290,'三年',67,P.ink,'middle')}</g>
+    <g {...show(.1,-40,0)}><path d="M95 100H470V340H95V145L145 100" fill={P.purple}/><path d="M210 100V50H355V100" stroke={P.paper} strokeWidth="16" fill="none"/>{tx(282,195,'连续实践',42,P.ink,'middle')}{tx(282,280,'长期经验',66,P.ink,'middle')}</g>{line('M495 220H590m-25-20 25 20-25 20',2.6,P.paper,8)}<g {...show(2.783,40,0)}>{star(805,230,175,P.lime,12)}{tx(805,200,'专项实践',43,P.ink,'middle')}{tx(805,290,'阶段经验',67,P.ink,'middle')}</g>
    </g>}
    {kind==='upstream'&&<>
     {heading('TAKEAWAY / 我的判断',val(0,'标准化越高'),'人，越要往上游走')}<ellipse cx="540" cy="1080" rx="355" ry="375" fill="none" stroke={P.line} strokeWidth="3"/>

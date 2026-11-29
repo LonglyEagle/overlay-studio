@@ -7,11 +7,15 @@ export type TemplateSummary=Omit<VideoTemplate,'referenceProject'|'recipe'>&{pal
 const roles:Record<string,string>={intro:'开场引题',question:'问题与大小关系',compare:'同屏对比 / 延后揭晓',cost:'结果与成本强调',audience:'两类对象 / 对话气泡',three:'三点提纲',standards:'转场、卡点与调色演示',assembly:'模块装配 / 齿轮咬合',phone:'能力内建 / 扫描演示',judgement:'位置、分寸与节奏判断',choice:'权衡取舍 / 天平',career:'职业变化 / 实物隐喻',skills:'能力链 / 节点推进',roles:'标准与验收 / 印章',identity:'经验与身份',upstream:'环绕展开 / 上游关系',outro:'互动收尾 / 保持末帧'}
 const paperV2Roles:Record<string,string>={hook:'字片聚拢成魔方 / 层间拧转 / 中心放大后缩小归位',growth:'版本卡递进 / 连接线推进 / 经核实的数据强调',pain:'内容纸张与时钟 / 时间成本具象化',v1:'节奏扫描 / 原生动效演示',foundation:'三个具象符号 / 底座承托 / 关系连线',upgrade:'工具退到背景 / 人物与能力成为前景',three:'三张卡片扇形展开 / 逐项落位',generate:'真实操作录屏 / 窗口包装', 'generation-flow':'脚本页进入动效组件 / 视频结果放大后归位',library:'数字、对比、清单与翻页组件 / 同屏展览',matching:'素材落入时间线 / 播放头扫描', 'ppt-intro':'讲解页与实际界面 / 分区展示', 'ppt-pages':'操作录屏 / 页面扇形展览',everyone:'人物群像 / 门槛下降',own:'实际成片展示 / 角落流程条',thinking:'前镜末帧短保持 / 支撑物件与三个能力符号',value:'六条真实成片 / 三列两排同步播放 / 固定尺寸',handoff:'稿件交给工具 / 手递物件路径',group:'对话入口 / 简洁行动提示',comment:'评论气泡 / 输入反馈 / 保持末帧'}
 const vividRoles:Record<string,string>={opening:'真人开场 / 来源标识 / 简短标题与立体贴纸',clarify:'提问符号与实物贴纸 / 引导重新审视',hiring:'真实资料页 / 关键词色带 / 来源说明',roles:'三类人物贴纸扇形排布 / 依次出现',repeat:'视频示例为主体 / 边缘任务标签', 'ai-person':'人物与机器人协作 / 文件沿连线递送',replacement:'人物腾出协作空间 / 机器人与电脑加入',leverage:'视频示例为主体 / 文件归档与完成反馈',value:'时间与工具投入 / 文件沿路径变成交付结果',structure:'真实场景图片 / 角色、协作与能力重新组合',upgrade:'重复文件收进文件夹 / 人与工具输出新价值',output:'协作者与交付物 / 按节奏递进出现',anxiety:'真人陈述 / 思考贴纸变为灯泡',peers:'两组工作区域 / 工具加入一侧形成对比',questions:'三个实际工作问题 / 对应物件贴纸',close:'真人收尾 / 工作物件与完成标记'}
-const paperV2=(layer:Record<string,unknown>)=>{const script=layer.script as Record<string,unknown>|undefined;return script?.treatment==='paperpromo'&&(script.enterprise as Record<string,unknown>|undefined)?.chapter==='motion-v2'}
+const teamInstructorRoles:Record<string,string>={opening:'角色各自为战 / 经验进入个人对话',repeat:'相同任务重复踩坑 / 提示词再次输入',handoff:'个人会话复制粘贴 / 流程与群聊脱节',turn:'单兵经验转向全员战斗力',switches:'任务接上 / 方法传开 / 两个协同开关',cooperation:'共同查看与参与 / 保留完整后台上下文',relay:'关键会话在角色间接力 / 任务持续向前',agents:'智能体资产状态 / 保留完整后台页面',cleanup:'清理半成品 / 留下可复用方法',reuse:'一人跑通 / 全员复用 / 同频协作',end:'各聊各的与共享协作对照 / 评论收尾'}
+export const isPaperPromoV2Layer=(layer:Record<string,unknown>)=>{const script=layer.script as Record<string,unknown>|undefined;return script?.treatment==='paperpromo'&&(script.enterprise as Record<string,unknown>|undefined)?.chapter==='motion-v2'}
+export const teamteacherChapter=(layer:Record<string,unknown>)=>{const enterprise=(layer.script as Record<string,unknown>|undefined)?.enterprise as Record<string,unknown>|undefined;const value=enterprise?.chapter;return typeof value==='string'&&value.startsWith('teamteacher/')?value.slice('teamteacher/'.length):''}
 const vividStory=(layer:Record<string,unknown>)=>{const story=layer.story as Record<string,unknown>|undefined;return (story?.provenance as Record<string,unknown>|undefined)?.sceneNarrationVariant==='workforce-vivid'?story:undefined}
 export function videoTemplateMotionKey(layer:Record<string,unknown>):string{
  const script=layer.script as Record<string,unknown>|undefined
- if(paperV2(layer)&&typeof script?.value==='string'&&Object.hasOwn(paperV2Roles,script.value))return `paper-v2-${script.value}`
+ if(isPaperPromoV2Layer(layer)&&typeof script?.value==='string'&&Object.hasOwn(paperV2Roles,script.value))return `paper-v2-${script.value}`
+ const chapter=teamteacherChapter(layer)
+ if(chapter)return `team-instructor-${chapter}`.slice(0,100)
  return String(layer.keywordEffect||layer.sceneId||layer.textStyle||'plain').slice(0,100)
 }
 const finite=(v:unknown,fallback:number)=>typeof v==='number'&&Number.isFinite(v)?v:fallback
@@ -20,7 +24,7 @@ export function makeVideoRecipe(project:Record<string,unknown>):VideoRecipe{
  if(project.version!==7||!Array.isArray(layers)||layers.length>1000||!canvas||!Number.isFinite(canvas.width)||!Number.isFinite(canvas.height)||canvas.width<2||canvas.height<2||canvas.width>3840||canvas.height>3840||typeof canvas.aspectRatio!=='string')throw Error('模板需要有效的工作台工程和画布')
  const motions:MotionRecipe[]=[],keys=new Set<string>(),palette=new Set<string>()
  const color=(v:unknown)=>{if(typeof v==='string'&&/^#[0-9a-f]{6}$/i.test(v))palette.add(v)}
- const paper=layers.some(l=>l&&l.visible!==false&&paperV2(l)),vivid=layers.some(l=>l&&l.visible!==false&&vividStory(l))
+ const paper=layers.some(l=>l&&l.visible!==false&&isPaperPromoV2Layer(l)),vivid=layers.some(l=>l&&l.visible!==false&&vividStory(l))
  if(paper)['#F2F2ED','#285CFF','#20242F','#FFD84D','#F2564F','#FFFFFF'].forEach(color)
  if(vivid)['#F8F7F3','#17233F','#315EFF','#FF784D','#E8E4FF','#E7EEFF','#FFE7D7','#FFDF75','#FFFFFF'].forEach(color)
  if(layers.some(l=>String(l.keywordEffect).startsWith('canton-v2-')))['#edf3fa','#9468f5','#d6ff69','#f18fc5','#514bec','#171326'].forEach(color)
@@ -39,7 +43,7 @@ export function makeVideoRecipe(project:Record<string,unknown>):VideoRecipe{
   const kind=l.keywordEffect?'keyword':l.type==='card'?'card':'text',key=videoTemplateMotionKey(l)
   color(l.textColor)
   if(keys.has(key))continue;keys.add(key)
-  motions.push({key,kind,role:(key.startsWith('paper-v2-')?paperV2Roles[key.slice(9)]:roles[key.replace(/^canton-(v2-)?/,'')])??'按新文案改写的视觉组件',seconds:Math.max(.5,Math.min(30,finite(l.end,7)-finite(l.start,0))),rect:{x:finite(l.x,0),y:finite(l.y,0),width:finite(l.width,canvas.width),height:finite(l.height,canvas.height)},...(typeof l.fontFamily==='string'?{fontFamily:l.fontFamily.slice(0,200)}:{}),...(typeof l.textStyle==='string'?{textStyle:l.textStyle.slice(0,50)}:{}),...(typeof l.textColor==='string'&&/^#[0-9a-f]{6}$/i.test(l.textColor)?{color:l.textColor}:{})})
+  motions.push({key,kind,role:(key.startsWith('paper-v2-')?paperV2Roles[key.slice(9)]:key.startsWith('team-instructor-')?teamInstructorRoles[key.slice('team-instructor-'.length)]:roles[key.replace(/^canton-(v2-)?/,'')])??'按新文案改写的视觉组件',seconds:Math.max(.5,Math.min(30,finite(l.end,7)-finite(l.start,0))),rect:{x:finite(l.x,0),y:finite(l.y,0),width:finite(l.width,canvas.width),height:finite(l.height,canvas.height)},...(typeof l.fontFamily==='string'?{fontFamily:l.fontFamily.slice(0,200)}:{}),...(typeof l.textStyle==='string'?{textStyle:l.textStyle.slice(0,50)}:{}),...(typeof l.textColor==='string'&&/^#[0-9a-f]{6}$/i.test(l.textColor)?{color:l.textColor}:{})})
  }
  if(!motions.length){
   if(layers.some(l=>l.visible!==false&&(l.type==='image'||l.adaptive)))motions.push({key:'adaptive-semantic',kind:'card',role:'按新文案重编情境物件动作',seconds:6,rect:{x:0,y:0,width:canvas.width,height:canvas.height}})
@@ -64,5 +68,8 @@ export function readTemplateSelection(value:unknown):TemplateSelection|null{
 
 export function videoTemplateFamily(project:Record<string,any>):string{
  const layers=Array.isArray(project?.canvasLayers)?project.canvasLayers:[];
- return layers.some((l:any)=>String(l.keywordEffect).startsWith('canton-v2-'))?'canton':'';
+ if(layers.some((l:any)=>String(l.keywordEffect).startsWith('canton-v2-')))return 'canton'
+ if(layers.some((l:any)=>l&&isPaperPromoV2Layer(l)))return 'paperpromo'
+ if(layers.some((l:any)=>l&&teamteacherChapter(l)))return 'teamteacher'
+ return ''
 }

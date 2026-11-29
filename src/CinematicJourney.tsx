@@ -1,5 +1,6 @@
 import {useId} from 'react'
 import type {ScriptContent} from './arrangement'
+import {softwarePlaceholder} from './placeholderMedia'
 const clamp=(v:number)=>Math.max(0,Math.min(1,v))
 const smooth=(v:number)=>{const q=clamp(v);return q*q*(3-2*q)}
 /** Photographic inserts with deterministic pan, reveal and caption cues. */
@@ -24,14 +25,14 @@ export function CinematicJourney({content,elapsed:t,duration}:{content:ScriptCon
  {finalLine&&<text y="91" fill="#d9d5cf" fontSize="30">{finalLine}</text>}
  <path d={`M0 112H${160*smooth((t-.2)/.7)}`} stroke="#c39b72" strokeWidth="4"/>
  </g><text x="1020" y={top?845:full?1652:1660} textAnchor="end" fill="#eee" fontSize="21" opacity=".8">情境示意</text>
- {kind==='brand'&&<g opacity={smooth((t-.3)/.45)}><rect x="840" y="1000" width="145" height="145" rx="20" fill="white"/><image href="/__studio/media/85720d8c-41a1-4ebc-b19c-6c8acedaa782" x="860" y="1020" width="105" height="105"/></g>}
+ {kind==='brand'&&<g opacity={smooth((t-.3)/.45)}><rect x="840" y="1000" width="145" height="145" rx="20" fill="white"/><image href={softwarePlaceholder('AI 助手')} x="860" y="1020" width="105" height="105"/></g>}
  </>}
  {clear&&<g opacity={enter*exit}>
  {[a,b,c].filter(Boolean).map((url,i)=>{const q=smooth((t-1.8-i*.25)/.75);return <g key={i} opacity={1-q} transform={`translate(${100+i*300+(540-100-i*300)*q} ${1270-140*q}) scale(${1-.75*q})`}>{photo(url,0,0,280,190)}<rect width="280" height="190" fill="none" stroke="white" strokeWidth="3"/></g>})}
- <g opacity={smooth((t-2.2)/.7)}><rect x="465" y="1260" width="150" height="150" rx="20" fill="white"/><image href="/__studio/media/85720d8c-41a1-4ebc-b19c-6c8acedaa782" x="485" y="1280" width="110" height="110"/></g>
+ <g opacity={smooth((t-2.2)/.7)}><rect x="465" y="1260" width="150" height="150" rx="20" fill="white"/><image href={softwarePlaceholder('AI 助手')} x="485" y="1280" width="110" height="110"/></g>
  <text x="540" y="1510" textAnchor="middle" fill="white" stroke="#102432" paintOrder="stroke" strokeWidth="4" fontSize="57" fontWeight="650">{t<1.634?'AI 真正的价值':t<3.434?lead:word}</text>
  </g>}
- {kind==='name'&&<><rect x="0" y="1530" width="1080" height="150" fill="#0c1720"/><text x="540" y="1626" textAnchor="middle" fill="white" fontSize="58" fontWeight="650">我是阿昕</text></>}
+ {kind==='name'&&<><rect x="0" y="1530" width="1080" height="150" fill="#0c1720"/><text x="540" y="1626" textAnchor="middle" fill="white" fontSize="58" fontWeight="650">我的 AI 实践</text></>}
  {kind==='identity'&&<g opacity={enter*exit} transform={`translate(100 ${1370+30*(1-enter)})`}>
  <path d={`M0-35H${180*smooth(t/.8)}`} stroke="#d4a574" strokeWidth="5"/>
  <text y="27" fill="white" stroke="#17232d" paintOrder="stroke" strokeWidth="3" fontSize="62" fontWeight="650">{lead}</text>

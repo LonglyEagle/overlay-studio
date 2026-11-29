@@ -6,9 +6,6 @@ import {workbenchHealthRoute} from './workbench-health.mjs'
 import {smartAnalysisRoute} from './smart-analysis.mjs'
 import {templatePreviewRoute} from './template-preview-route.mjs'
 import {pptWorkspaceRoute} from './ppt-workspace.mjs'
-import {jingVideoRoute} from './jing-video-server.mjs'
-import {baiduVideoRoute} from './baidu-video-server.mjs'
-import {generationRoute} from './generation-server.mjs'
 import {validateStory} from '../src/templates/story/storyModel.mjs'
 import {validateReviewBinding,reviewSignature} from '../src/templates/reviewTimeline.mjs'
 import {reviewRoute} from './review-export.mjs'
@@ -20,7 +17,7 @@ import { resolve, basename } from 'node:path'
 import { once } from 'node:events'
 import { chromium } from 'playwright'
 import { validatePlan, validateCues } from '../src/arrangement.ts'
-import {validateEnterpriseOptions} from '../src/enterpriseMotion.ts'
+import {isSafeLibraryAssetUrl,validateEnterpriseOptions} from '../src/enterpriseMotion.ts'
 import {validatePolicyOptions} from '../src/policyMotion.ts'
 import {validateSkillNetwork} from '../src/skillNetwork.ts'
 import {validatePortrait} from '../src/portraitMotion.ts'
@@ -100,8 +97,8 @@ export function validateExport(body) {
     if(!layer || !['card','text','image'].includes(layer.type) || !['x','y','width','height','fontSize','zIndex'].every(k=>Number.isFinite(layer[k]))) throw Error('图层位置或尺寸无效。')
     if(layer.width<=0 || layer.height<=0 || (layer.start!==undefined && (!Number.isFinite(layer.start)||!Number.isFinite(layer.end)||layer.start<0||layer.end<=layer.start))) throw Error('图层时间或大小无效。')
     if(layer.type==='image' && layer.mediaType==='video') {
-      if(!/^\/__studio\/media\/[a-f0-9-]{36}$/.test(layer.assetUrl || '') || !Number.isFinite(layer.sourceOffset??0) || (layer.sourceOffset??0)<0) throw Error('视频素材地址或起始时间无效。')
-    } else if(layer.type==='image' && !localMediaUrl.test(layer.assetUrl || '') && (!imageDataUrl.test(layer.assetUrl || '') || layer.assetUrl.length>45e6)) throw Error(`图片「${layer.assetName || layer.id}」地址无效或过大，请重新导入本地图片。`)
+      if(!isSafeLibraryAssetUrl(layer.assetUrl || '') && !/^\/__studio\/media\/[a-f0-9-]{36}$/.test(layer.assetUrl || '') || !Number.isFinite(layer.sourceOffset??0) || (layer.sourceOffset??0)<0) throw Error('视频素材地址或起始时间无效。')
+    } else if(layer.type==='image' && !isSafeLibraryAssetUrl(layer.assetUrl || '') && !localMediaUrl.test(layer.assetUrl || '') && (!imageDataUrl.test(layer.assetUrl || '') || layer.assetUrl.length>45e6)) throw Error(`图片「${layer.assetName || layer.id}」地址无效或过大，请重新导入本地图片。`)
   }
   const reviewLayers=p.canvasLayers.filter(l=>l.visible!==false&&l.review).sort((a,b)=>a.start-b.start)
   if(reviewLayers.some((l,i)=>i&&l.start<reviewLayers[i-1].end))throw Error('完整模板场景暂不支持重叠')
@@ -121,13 +118,13 @@ export async function validateExportImages(body, lookup=getMedia, fileStat=stat)
     ...(layer.script?.referencePack?.media??[]).filter(m=>m.type==='image'&&m.url).map((m,i)=>({assetUrl:m.url,assetName:`参考动效图片 ${i+1}`,id:layer.id})),
     ...(layer.script?.referencePack?.personMedia?.type==='image'&&layer.script.referencePack.personMedia.url?[{assetUrl:layer.script.referencePack.personMedia.url,assetName:'融合人物图片',id:layer.id}]:[]),
     ...(layer.script?.referencePack?.portrait?[{assetUrl:layer.script.referencePack.portrait,assetName:'参考动效人物',id:layer.id}]:[]),
+    ...(layer.script?.enterprise?.assets??[]).filter(a=>!a.label?.startsWith('video:')).map(a=>({assetUrl:a.url,assetName:a.label,id:layer.id})),
     ...(layer.type==='image'&&layer.mediaType!=='video'?[layer]:[]),
-    ...(layer.script?.enterprise?(layer.script.enterprise.assets??[]).filter(a=>!a.label?.startsWith('video:')&&(!layer.script.enterprise?.chapter?.startsWith('avatar-promo/')||['voice','avatar','workbench'].includes(a.label))).map(a=>({assetUrl:a.url,assetName:a.label,id:layer.id})):[]),
     ...(layer.script?.treatment==='policy'?(layer.script.policy?.assets??[]).map(a=>({assetUrl:a.url,assetName:a.label,id:layer.id})):[]),
     ...(layer.sceneId==='consoleskillnet'?(layer.script?.network?.icons??[]).map((url,i)=>({assetUrl:url,assetName:`技能网络图标 ${i+1}`,id:layer.id})):[]),
   ])
   for(const layer of images){
-    if(!localMediaUrl.test(layer.assetUrl || '')||checked.has(layer.assetUrl))continue
+    if(!localMediaUrl.test(layer.assetUrl || '')||isSafeLibraryAssetUrl(layer.assetUrl)||checked.has(layer.assetUrl))continue
     const label=layer.assetName || layer.id
     let media,info
     try{media=await lookup(layer.assetUrl.split('/').at(-1));info=await fileStat(media.file)}
@@ -219,9 +216,6 @@ export function exportServer() {
       if(await smartAnalysisRoute(req,res,path))return
       if(await templatePreviewRoute(req,res,path))return
       if(await pptWorkspaceRoute(req,res,path))return
-      if(await jingVideoRoute(req,res,path))return
-      if(await baiduVideoRoute(req,res,path))return
-      if(await generationRoute(req,res,path))return
       if(await reviewRoute(req,res,path,origin))return
       if(await draftRoute(req,res,path))return
       if(await videoTemplateRoute(req,res,path))return

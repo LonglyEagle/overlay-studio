@@ -2,15 +2,16 @@ import {useId} from 'react'
 import type {ScriptContent} from './arrangement'
 import {TravelMotionCard,TravelGlyph} from './TravelMotionCard'
 import {richProgress as p,richSpring as spring} from './travelRichMotion'
+import {softwarePlaceholder} from './placeholderMedia'
 
 const C={ink:'#172d3b',blue:'#347ca5',orange:'#e49a4e',green:'#438d78',paper:'#edf4f5'}
-const GPT='/__studio/media/85720d8c-41a1-4ebc-b19c-6c8acedaa782'
+const AI_ICON=softwarePlaceholder('AI 助手')
 /** Library icon choreography. Photographs are deliberately excluded from this component. */
 export function IconJourney({content,elapsed:t,duration}:{content:ScriptContent;elapsed:number;duration:number}){
  const kind=content.note.slice(6),id=useId().replace(/:/g,''),alpha=p(t,0,.18)*(1-p(t,duration-.18,.18))
  const text=(s:string,x:number,y:number,size=33,color=C.ink)=><text x={x} y={y} textAnchor="middle" fontSize={size} fontWeight="650" fill={color}>{s}</text>
  const icon=(name:string,x:number,y:number,scale=1,color=C.blue)=><g transform={`translate(${x} ${y}) scale(${scale})`} color={color}><TravelGlyph name={name} t={t}/></g>
- const logo=(x:number,y:number,size=130)=><g data-part-id="gpt-logo" data-part-label="GPT 品牌标志"><rect x={x-size/2} y={y-size/2} width={size} height={size} rx={size*.22} fill="white" stroke="#bfd1db" strokeWidth="2"/><image href={GPT} x={x-size*.36} y={y-size*.36} width={size*.72} height={size*.72}/></g>
+ const logo=(x:number,y:number,size=130)=><g data-part-id="gpt-logo" data-part-label="GPT 品牌标志"><rect x={x-size/2} y={y-size/2} width={size} height={size} rx={size*.22} fill="white" stroke="#bfd1db" strokeWidth="2"/><image href={AI_ICON} x={x-size*.36} y={y-size*.36} width={size*.72} height={size*.72}/></g>
  const draw=(d:string,delay=0,span=.7,color=C.blue,width=5)=><path d={d} fill="none" stroke={color} strokeWidth={width} strokeLinecap="round" strokeLinejoin="round" pathLength="1" strokeDasharray={`${p(t,delay,span)} 1`}/>
  const node=(name:string,label:string,x:number,y:number,delay=0)=>{const q=p(t,delay,.32),s=.86+.14*spring(t,delay);return <g opacity={q} transform={`translate(${x} ${y+25*(1-q)}) scale(${s})`} data-part-id={`icon-${name}`} data-part-label={label}><circle r="83" fill="white" stroke="#cedde3" strokeWidth="2"/>{icon(name,0,-7,1.1)}{text(label,0,128,32)}</g>}
  const band=<><rect x="0" y="1200" width="1080" height="720" fill={`url(#${id})`}/><path d="M0 1200H1080" stroke="#c2d2db" strokeWidth="2"/><path d="M66 1238H124" stroke={C.orange} strokeWidth="4"/></>
@@ -51,7 +52,7 @@ export function IconJourney({content,elapsed:t,duration}:{content:ScriptContent;
   {text('现有截图未记录从饭店出发的具体时刻',540,1510,25,'#566a75')}
  </>}
  {kind==='name'&&<>
-  {text('阿昕',540,1420,74)}{text('真实 AI 实践',540,1520,32,C.blue)}
+  {text('AI 实践者',540,1420,74)}{text('真实 AI 实践',540,1520,32,C.blue)}
  </>}
  {kind==='drain'&&<>
   {text('琐事越堆越多',540,1302,40)}
@@ -93,7 +94,7 @@ export function IconJourney({content,elapsed:t,duration}:{content:ScriptContent;
   <g opacity={1-p(t,.6,.25)} transform={`translate(${300+460*p(t,.1,.75)} 1430)`}>{icon('clock',0,0,.85)}</g>{node('heart','把时间，还给生活',860,1430,.35)}
  </>}
  {kind==='signoff'&&<>
-  {text('阿昕 · 真实 AI 实践',540,1300,42)}
+  {text('AI 实践者 · 真实记录',540,1300,42)}
   {logo(200,1430,115)}{draw('M290 1430H790',.15,1.1)}
   <g opacity={1-p(t,2,.35)}>{icon('clock',540,1430,1.4)}</g><g opacity={p(t,2,.35)}>{icon('heart',540,1430,1.4,C.orange)}</g>
   {node('rest','把时间还给生活',860,1430,.55)}

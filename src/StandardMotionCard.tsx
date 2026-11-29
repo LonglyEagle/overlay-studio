@@ -18,7 +18,7 @@ export function StandardMotionCard({content,elapsed,duration}:{content:ScriptCon
  <g opacity={out}>
  {compact?<g transform={`translate(0 ${-30*(1-p)})`} opacity={p}>
   <path d="M55 105H975L1025 155V390H55Z" fill={C.ink}/><rect x="55" y="105" width={8+80*unit(t/.5)} height="8" fill={C.orange}/>
-  {text(86,155,mode==='identity'?'AXIN / AI IN PRACTICE':'AI IN PRACTICE / 标准先行',23,C.muted)}
+  {text(86,155,mode==='identity'?'AI IN PRACTICE / 实践记录':'AI IN PRACTICE / 标准先行',23,C.muted)}
  </g>:<g opacity={p} transform={`translate(${40*(1-p)} 0)`}>
   {text(64,106,'AI IN PRACTICE',26,light?C.line:C.muted)}{text(64,217,content.title,Math.min(64,920/Math.max(1,content.title.length)),fg)}
   {line(64,265,1016,265,enter(t,.12),light?'#ced3ca':C.line,2)}<rect x="64" y="263" width="90" height="6" fill={C.orange}/>
@@ -85,7 +85,7 @@ export function StandardMotionCard({content,elapsed,duration}:{content:ScriptCon
  </g>}
  {mode==='conclusion'&&<g opacity={p}>{key(0,300,270,62)}{text(545,270,'→',65,C.muted,'middle')}{key(1,785,270,62)}{text(90,355,'先定义，再求解',35,C.muted)}</g>}
  {mode==='question'&&<g opacity={p}>{text(95,245,'这件事，怎样才算',54,C.paper)}{key(0,805,260,77)}{line(95,325,965,325,enter(t,.2),C.orange,5)}</g>}
- {mode==='identity'&&<g opacity={p}>{text(95,270,content.title||'阿昕',80,C.orange)}{text(320,270,'AI 真正落地的门道',44,C.paper)}{text(95,350,'从真实问题出发',31,C.muted)}</g>}
+ {mode==='identity'&&<g opacity={p}>{text(95,270,content.title||'AI 实践者',80,C.orange)}{text(320,270,'AI 真正落地的门道',44,C.paper)}{text(95,350,'从真实问题出发',31,C.muted)}</g>}
  {!compact&&content.note&&<g {...part('note','说明')}>{text(64,1535,content.note,26,light?C.line:C.muted)}</g>}
  </g>
  </svg>

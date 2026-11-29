@@ -5,6 +5,7 @@ import {JourneyDialogue} from './JourneyDialogue'
 import {CinematicJourney} from './CinematicJourney'
 import {IconJourney} from './IconJourney'
 import {MatchedJourneyEvidence} from './MatchedJourneyEvidence'
+import {softwarePlaceholder} from './placeholderMedia'
 const clamp=(v:number)=>Math.min(1,Math.max(0,v))
 const ease=(t:number,d=0,s=.45)=>1-(1-clamp((t-d)/s))**3
 const C={ink:'#172d3b',blue:'#347ca5',orange:'#e49a4e',green:'#438d78',paper:'#edf4f5'}
@@ -17,7 +18,7 @@ export function JourneyMotionCard({content,elapsed:t,duration}:{content:ScriptCo
  if(content.note.startsWith('action:'))return <JourneyAction kind={content.note.slice(7)} t={t} duration={duration}/>;
  const mode=content.value.replace('journey-',''),full=['clock','choice','source','success'].includes(mode),alpha=ease(t)*ease(duration-t,0,.22);
  const text=(x:number,y:number,s:string,size=40,color=C.ink)=><text x={x} y={y} fontSize={size} fill={color} fontWeight="700" textAnchor="middle">{s}</text>;
- const icon=(name:string,x:number,y:number,scale=1,color=C.ink)=><g transform={`translate(${x} ${y}) scale(${scale})`} color={color}>{name==='chat'?<image href="/__studio/media/85720d8c-41a1-4ebc-b19c-6c8acedaa782" x="-45" y="-45" width="90" height="90"/>:<TravelGlyph name={name} t={t}/>}</g>;
+ const icon=(name:string,x:number,y:number,scale=1,color=C.ink)=><g transform={`translate(${x} ${y}) scale(${scale})`} color={color}>{name==='chat'?<image href={softwarePlaceholder('AI 助手')} x="-45" y="-45" width="90" height="90"/>:<TravelGlyph name={name} t={t}/>}</g>;
  const pill=(s:string,i:number,delay:number,y=1450)=>{const q=ease(t,delay),active=t>=delay&&t<delay+1.1;return <g key={i} opacity={q} transform={`translate(${190+i*350} ${y+35*(1-q)}) scale(${active?1+.06*Math.sin(clamp((t-delay)/1.1)*Math.PI):1})`}><rect x="-153" y="-70" width="306" height="140" rx="70" fill={active?C.orange:'#ffffff'} stroke={C.blue} strokeWidth="2"/>{text(0,14,s,40)}</g>};
  return <svg data-journey-mode={mode} viewBox="0 0 1080 1920" width="100%" height="100%" style={{display:'block',fontFamily:'PingFang SC,sans-serif'}}>
   {full&&<>{mode!=='source'&&<><rect width="1080" height="1920" fill={C.paper}/><circle cx="1060" cy="600" r="350" fill="#dcebf0"/></>}<path d="M0 1710H1080" stroke="#cfdee3" strokeWidth="2"/><text x="65" y="100" fontSize="23" fill={C.blue} letterSpacing="4">LIFE / AI / JOURNEY</text></>}

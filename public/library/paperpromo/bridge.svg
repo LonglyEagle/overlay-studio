@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080" role="img" aria-label="通用流程连接示意"><title>通用流程连接示意</title>
+      <rect width="1440" height="1080" fill="#f4f5f8"/><rect x="150" y="390" width="1140" height="300" rx="150" fill="#e1e4f5"/>
+      <circle cx="330" cy="540" r="105" fill="#6d5dfc"/><circle cx="720" cy="540" r="105" fill="#27c2a3"/><circle cx="1110" cy="540" r="105" fill="#557ce8"/>
+      <path d="M470 540 H580 M860 540 H970" stroke="#8b91a7" stroke-width="20" stroke-linecap="round"/>
+    </svg>

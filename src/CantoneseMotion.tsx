@@ -47,13 +47,13 @@ export function CantoneseMotion({effect,text,time:t,duration}:{effect:CantoneseE
    {comparison&&<>
     {heading(kind==='outro'?'YOUR PICK / 睇完再揀':'A / B TEST · 同一个剪辑任务',kind==='outro'?'你觉得边条剪得好？':'两条片，同屏比较',kind==='outro'?'两种模型，各自完成同一个任务':t>=9.267?'答案揭晓 · 再睇标准操作':'先睇效果，答案随后揭晓')}
     {[40,560].map((x,i)=><g key={x} opacity={p(.15)}><rect x={x-5} y="695" width="490" height="280" rx="8" fill="none" stroke={i?P.purple:P.blue} strokeWidth="4"/><rect x={x} y="1010" width="480" height="112" rx="8" fill={i?P.purple:P.lime}/>
-     {tx(x+240,1081,kind==='outro'||t>=(i?9.267:7.1)?(i?val(2,'千问小模型'):val(1,'Claude · Opus')):(i?'B / 右边':'A / 左边'),i?40:39,P.ink,'middle')}
+     {tx(x+240,1081,kind==='outro'||t>=(i?9.267:7.1)?(i?val(2,'方案 B'):val(1,'方案 A')):(i?'B / 右边':'A / 左边'),i?40:39,P.ink,'middle')}
     </g>)}
     {kind==='compare'?<>
      <g opacity={1-p(11.75)}>{tx(540,1290,t>=7.1?'答案揭晓':'你分唔分得出？',62,P.blue,'middle')}{draw('M300 1340q230 115 480-10',1,P.purple,6)}</g>
      <g opacity={p(11.75)}>{['转场','卡点','调色'].map((s,i)=><g key={s} {...show(11.75+i*.65)}><rect x={55+i*325} y="1240" width="290" height="220" rx="9" fill={[P.purple,P.lime,P.pink][i]}/>{tx(200+i*325,1330,s,50,P.ink,'middle')}{draw(`M${95+i*325} 1390h${190*p(12+i*.65)}`,12+i*.65,P.ink,5)}</g>)}</g>
     </>:<g {...show(.5)}><path d="M200 1230H880V1445H500L400 1525V1445H200Z" fill={P.lime}/>{tx(540,1320,'评论区',66,P.ink,'middle')}{tx(540,1400,'话我知',63,P.blue,'middle')}</g>}
-    {footer(kind==='outro'||t>=9.267?'左：Claude（Opus） · 右：千问小模型':'同一任务 · 等面积 · 同步播放')}
+    {footer(kind==='outro'||t>=9.267?'左：方案 A · 右：方案 B':'同一任务 · 等面积 · 同步播放')}
    </>}
 
    {kind==='cost'&&<>
@@ -130,7 +130,7 @@ export function CantoneseMotion({effect,text,time:t,duration}:{effect:CantoneseE
    </>}
 
    {kind==='identity'&&<g transform="translate(0 1230)">
-    {paper(90,0,430,330,P.purple,'十几年','IT 交付',.1,-4)}{paper(570,20,410,330,P.lime,'三年','专注 AI',3.167,4)}
+    {paper(90,0,430,330,P.purple,'长期经验','连续实践',.1,-4)}{paper(570,20,410,330,P.lime,'阶段经验','专项实践',3.167,4)}
    </g>}
 
    {kind==='upstream'&&<>

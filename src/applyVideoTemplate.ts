@@ -4,7 +4,8 @@ import {applyAdaptiveTemplate} from './applyAdaptiveTemplate.ts'
 import {validateCues,type SubtitleCue} from './arrangement.ts'
 import {validateLayouts,type LayoutClip,type PresenterSettings,presenterDefault} from './layoutTimeline.ts'
 import {validateAudio,validateCaption} from './trackModel.ts'
-import {templateSelection,videoTemplateMotionKey,videoTemplateFamily,type VideoTemplate} from './videoTemplates.ts'
+import {isSafeLibraryAssetUrl,validateEnterpriseOptions} from './enterpriseMotion.ts'
+import {isPaperPromoV2Layer,teamteacherChapter,templateSelection,videoTemplateMotionKey,videoTemplateFamily,type VideoTemplate} from './videoTemplates.ts'
 import type {TemplateBinding} from './templateBinding.ts'
 type Layer=Record<string,any>
 type Segment={start:number;end:number;cues:SubtitleCue[];title:string;labels:string[];text:string}
@@ -20,13 +21,24 @@ export function templateSegments(cues:SubtitleCue[],duration:number):Segment[]{
 }
 const rules:[RegExp,string[]][]=[[/支付|付款|钱|费用|价格|成本/,['money','cost','value']],[/批准|审批|请示|确认|授权/,['approval','review','roles']],[/云|电脑|软件|连接|浏览器/,['cloud','phone','remote']],[/代码|编程|开发|程序/,['coding','assembly','phone']],[/电话|邮件|联系|消息/,['contact','delivery','comment']],[/流程|步骤|首先|然后|最后|接着/,['workflow','skills','review','assembly']],[/风险|担心|害怕|安全|越界/,['worry','choice','judgement']],[/金字塔|层级|门槛/,['pyramid']],[/对比|相比|比较|区别/,['compare']],[/三[个类种位]|三个|3个/,['trio','three','fan']],[/人|员工|团队|助理|工作/,['worker','proactive','audience']],[/评论|留言|关注|选择|你觉得/,['choice','comment','outro']],[/[？?]|吗|为什么/,['question','choice']]]
 const mode=(l:Layer)=>String(l.script?.value||l.keywordEffect?.replace(/^canton-v2-/,'')||l.sceneId||'')
+export function videoTemplateMode(layer:Layer):string{
+ return teamteacherChapter(layer)||mode(layer)
+}
+const sanitizeEnterprise=(input:unknown)=>{
+ if(!input||typeof input!=='object'||Array.isArray(input))return undefined
+ const options=clone(input as Record<string,unknown>)
+ delete options.sourceCrop
+ if(Array.isArray(options.assets))options.assets=options.assets.filter((asset:Layer)=>asset&&isSafeLibraryAssetUrl(asset.url)).map((asset:Layer)=>clone(asset))
+ validateEnterpriseOptions(options)
+ return options
+}
 function pick(s:Segment,index:number,total:number,candidates:Layer[]):Layer{
- const choose=(keys:string[])=>keys.map(k=>candidates.find(l=>mode(l)===k)).find(Boolean)
+ const choose=(keys:string[])=>keys.map(k=>candidates.find(l=>videoTemplateMode(l)===k)).find(Boolean)
  if(index===0)return choose(['hook','intro'])??candidates[0]
  if(index===total-1&&/评论|留言|关注|选择|你|分享/.test(s.text))return choose(['choice','comment','outro'])??candidates.at(-1)!
  for(const [test,keys]of rules)if(test.test(s.text)){const found=choose(keys);if(found)return found}
  const defaults=['assembly','standards','upstream','judgement']
- const neutral=candidates.filter(l=>defaults.includes(mode(l)))
+ const neutral=candidates.filter(l=>defaults.includes(videoTemplateMode(l)))
  return (neutral.length?neutral:candidates)[index%(neutral.length||candidates.length)]
 }
 export function applyVideoTemplate(record:VideoTemplate,current:Record<string,any>,idFactory=()=>crypto.randomUUID()){
@@ -38,7 +50,7 @@ export function applyVideoTemplate(record:VideoTemplate,current:Record<string,an
  if(!(duration>0&&duration<=3600)||cues.at(-1)!.end>duration+.2)throw Error('字幕时长超出当前视频，请先核对视频与SRT是否为同一版。')
  const family=videoTemplateFamily(ref??{})
  if(!family)return applyAdaptiveTemplate(record,current,idFactory)
- const candidates=(ref.canvasLayers as Layer[]).filter(l=>l.visible!==false&&(family==='canton'?String(l.keywordEffect).startsWith('canton-v2-'):l.script?.treatment===family))
+ const candidates=(ref.canvasLayers as Layer[]).filter(l=>l&&l.visible!==false&&(family==='canton'?String(l.keywordEffect).startsWith('canton-v2-'):family==='paperpromo'?isPaperPromoV2Layer(l):family==='teamteacher'?Boolean(teamteacherChapter(l)):false))
  if(!candidates.length)throw Error('模板缺少可套用的动画。')
  const canvas=clone(ref.canvas),sx=canvas.width/Number(current.canvas?.width||canvas.width),sy=canvas.height/Number(current.canvas?.height||canvas.height),segments=templateSegments(cues,duration)
  if(segments.length>180)throw Error('当前视频段落过多，请分段套用模板。')
@@ -46,19 +58,20 @@ export function applyVideoTemplate(record:VideoTemplate,current:Record<string,an
  const layers=segments.map((segment,index)=>{
   let source=pick(segment,index,segments.length,candidates)
   // A comparison scene with transparent media holes is reserved for a manually checked two-source comparison.
-  if(family==='canton'&&['compare','outro'].includes(mode(source)))source=candidates.find(l=>mode(l)==='assembly')??candidates[0]
+  if(family==='canton'&&['compare','outro'].includes(videoTemplateMode(source)))source=candidates.find(l=>videoTemplateMode(l)==='assembly')??candidates[0]
   const id='template-'+idFactory(),at=Number(source.start)||0,animationDuration=Math.max(.5,Number(source.end)-at||4),cueIds=segment.cues.map(c=>c.id)
   const named=materials.find((m:Layer)=>{const name=String(m.name).replace(/\.[^.]+$/,'').replace(/[_-](官方|透明|logo|标志).*$/i,'').toLowerCase();return m.kind==='logo'&&typeof m.url==='string'&&name.length>=2&&segment.text.toLowerCase().includes(name)})
-  const title=excerpt(segment.title,22),labels=segment.labels.map(s=>excerpt(objectLabel(s),8))
+  const title=excerpt(segment.title,22),labels=segment.labels.map(s=>excerpt(objectLabel(s),8)),enterprise=sanitizeEnterprise(source.script?.enterprise)
   const labelTimes=segment.labels.map(text=>Math.max(0,(segment.cues.find(c=>c.text.includes(text.replace(/…$/,'')))??segment.cues[0]).start-segment.start))
   const binding:TemplateBinding={title,labels,labelTimes,titleTime:Math.max(0,segment.cues[0].start-segment.start),animationDuration,...(named?{assetUrl:named.url}:{})}
   const layer:Layer={id,type:source.type,sceneId:source.sceneId,textStyle:source.textStyle,keywordEffect:source.keywordEffect,text:title,textColor:source.textColor,fontFamily:source.fontFamily,x:source.x??0,y:source.y??0,width:source.width??canvas.width,height:source.height??canvas.height,fontSize:source.fontSize??48,zIndex:60,visible:true,start:segment.start,end:segment.end,origin:'assistant',cueIds,reason:'一键套用「'+record.name+'」：当前字幕分段，沿用原动画动作，文字与素材已替换。',templateBinding:binding}
-  if(['trio','fan'].includes(mode(source))&&!/分别|第一|第二|第三/.test(segment.text)){binding.labels=[];binding.labelTimes=[]}
-  if(source.script)layer.script={title,items:binding.labels,value:source.script.value,note:'',placement:source.script.placement??'bottom',palette:source.script.palette,motion:1,treatment:source.script.treatment,templateBinding:binding}
+  if(['trio','fan'].includes(videoTemplateMode(source))&&!/分别|第一|第二|第三/.test(segment.text)){binding.labels=[];binding.labelTimes=[]}
+  if(source.script)layer.script={title,items:binding.labels,value:source.script.value,note:'',placement:source.script.placement??'bottom',palette:source.script.palette,motion:1,treatment:source.script.treatment,templateBinding:binding,...(enterprise?{enterprise}:{})}
   if(ref.partTransforms?.[source.id])partTransforms[id]=clone(ref.partTransforms[source.id])
   const from=(ref.layouts as LayoutClip[]??[]).find(l=>at>=l.start&&at<l.end)?.settings??ref.presenter??presenterDefault
   let settings:PresenterSettings=clone(from)
   if(family==='canton'&&settings.mode==='full')settings=clone((ref.layouts as LayoutClip[]).find(l=>l.settings.mode==='circle')?.settings??{mode:'circle',x:50,y:30,zoom:1,size:22,aboveEffects:true})
+  delete settings.sourceCrop
   // Never bring the example's close-up crop, footage, media offset or captions into a new clip.
   settings.zoom=Number(current.presenter?.zoom)||1;settings.x=Number(current.presenter?.x)||50;settings.y=Number(current.presenter?.y)||35
   if(settings.mode!=='full')settings.aboveEffects=true
