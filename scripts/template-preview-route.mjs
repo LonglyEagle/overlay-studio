@@ -2,7 +2,8 @@ import {readFile} from 'node:fs/promises'
 import {resolve} from 'node:path'
 import {prepareTemplatePreview} from './prepare-template-preview.mjs'
 
-const directory=resolve(import.meta.dirname,'../video-templates')
+import {paths} from './runtime-paths.mjs'
+const directory=paths.videoTemplates
 
 export async function templatePreviewRoute(req,res,path){
   const match=path.match(/^\/__studio\/export\/template-([a-f0-9-]{36})\/payload$/)

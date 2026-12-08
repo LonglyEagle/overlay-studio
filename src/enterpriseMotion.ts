@@ -3,7 +3,7 @@ export const enterpriseModes = [
  ['hero','开篇论点'],['gallery','素材分层展陈'],['split','双面反差'],
  ['flow','流程分段展开'],['question','收益设问'],['statement','业务结论'],['checklist','逐项核对'],
 ] as const
-export type EnterpriseAsset = {url:string;label:string;start:number;crop?:{x:number;y:number;width:number;height:number}}
+export type EnterpriseAsset = {url:string;label:string;start:number;crop?:{x:number;y:number;width:number;height:number};mediaType?:'image'|'video'}
 /** Public templates may only reference the deterministic, shipped asset library. */
 export const isSafeLibraryAssetUrl=(value:unknown):value is string=>typeof value==='string'&&value.length<=512&&/^\/library\/(?:[a-zA-Z0-9_-]+\/)*(?!\.{1,2}(?:\.|\/|$))[a-zA-Z0-9_-][a-zA-Z0-9._-]*$/.test(value)&&!value.endsWith('.')
 export type EnterpriseOptions = {
@@ -27,6 +27,7 @@ export function validateEnterpriseOptions(input:unknown,duration?:number){
  for(const a of c.assets??[]){
   if(typeof a.url!=='string'||(!isSafeLibraryAssetUrl(a.url)&&!/^\/__studio\/media\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/.test(a.url))||typeof a.label!=='string'||a.label.length>36||!Number.isFinite(a.start)||a.start<0||duration!==undefined&&a.start>=duration)throw Error('企业素材地址、说明或出场时间无效。')
   if(a.crop){const r=a.crop;if(![r.x,r.y,r.width,r.height].every(Number.isFinite)||r.x<0||r.y<0||r.width<=0||r.height<=0||r.x+r.width>1.001||r.y+r.height>1.001)throw Error('企业素材分层裁切无效。')}
+  if(a.mediaType!==undefined&&a.mediaType!=='image'&&a.mediaType!=='video')throw Error('企业素材类型无效。')
  }
  if(c.beats!==undefined&&(!Array.isArray(c.beats)||c.beats.length>6))throw Error('企业重点数量无效。')
  for(const b of c.beats??[]){

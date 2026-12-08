@@ -7,6 +7,7 @@ import {pathToFileURL} from 'node:url'
 import {parseArgs} from 'node:util'
 import {parseSrt,validateCues} from '../src/arrangement.ts'
 import {probeVideo} from './probe-video.mjs'
+import {paths} from './runtime-paths.mjs'
 
 const root=resolve(import.meta.dirname,'..')
 const aspects=['16/9','4/3','1/1','3/4','9/16','4/5']
@@ -36,8 +37,8 @@ export function makeFreshProject({video,cues,subtitleName,duration,width,height,
 }
 
 export async function main(argv=process.argv.slice(2)){
- const {values:v}=parseArgs({args:argv,options:{video:{type:'string'},srt:{type:'string'},title:{type:'string'},captions:{type:'string'},template:{type:'string'},out:{type:'string'},origin:{type:'string',default:'http://127.0.0.1:5173'},ffprobe:{type:'string',default:'ffprobe'},publish:{type:'boolean',default:false},help:{type:'boolean',default:false}},strict:true})
- if(v.help){console.log('用法：node scripts/create-new-video-draft.mjs --video /绝对路径/新视频.mp4 --srt /绝对路径/同版本.srt --title 名称 --captions plain|baked [--template 用户明确指定的模板ID] [--out 新目录] [--publish]\n不带 --publish 只生成快照；带 --publish 注册本次视频并创建全新草稿，不读取旧工程。默认不选整片模板，交接包含当前共用制作规则。');return}
+ const {values:v}=parseArgs({args:argv,options:{video:{type:'string'},srt:{type:'string'},title:{type:'string'},captions:{type:'string'},template:{type:'string'},rules:{type:'string'},out:{type:'string'},origin:{type:'string',default:'http://127.0.0.1:5173'},ffprobe:{type:'string',default:'ffprobe'},publish:{type:'boolean',default:false},help:{type:'boolean',default:false}},strict:true})
+ if(v.help){console.log('用法：node scripts/create-new-video-draft.mjs --video /绝对路径/新视频.mp4 --srt /绝对路径/同版本.srt --title 名称 --captions plain|baked [--template 用户明确指定的模板ID] [--rules 制作规则Markdown] [--out 新目录] [--publish]\n不带 --publish 只生成快照；带 --publish 注册本次视频并创建全新草稿，不读取旧工程。默认不选整片模板，交接包含当前共用制作规则。');return}
  if(!v.video||!v.srt||!['plain','baked'].includes(v.captions))throw Error('必须提供本次 --video、--srt 和已确认的 --captions plain|baked；不自动寻找历史素材')
  if(!/^http:\/\/(127\.0\.0\.1|localhost):\d+$/.test(v.origin))throw Error('仅连接本机工作台')
  const [videoPath,srtPath]=await Promise.all([realpath(v.video),realpath(v.srt)])
@@ -50,14 +51,15 @@ export async function main(argv=process.argv.slice(2)){
  if(parsed.warnings.some(w=>w.includes('跳过')))throw Error(parsed.warnings.join('；'))
  const info=probeVideo(videoPath,v.ffprobe)
  if(v.template&&!/^[a-f0-9-]{36}$/.test(v.template))throw Error('--template 需要用户明确指定的模板ID')
- const template=v.template?JSON.parse(await readFile(resolve(root,'video-templates',`${v.template}.json`),'utf8')):null
- const productionRules=JSON.parse(await readFile(resolve(root,'docs/production-rules.json'),'utf8'))
+ const template=v.template?JSON.parse(await readFile(resolve(paths.videoTemplates,`${v.template}.json`),'utf8')):null
+ const productionRules=v.rules?{format:'markdown',path:await realpath(v.rules),sha256:await digest(v.rules)}:null
+ if(!productionRules)console.error('提示：未提供 --rules，本次交接不包含 Easel 制作策略')
  // Construct only from current inputs. The template referenceProject is never copied.
  const project=makeFreshProject({video:{url:'/__studio/media/00000000-0000-0000-0000-000000000000',name:basename(videoPath)},cues:parsed.cues,subtitleName:basename(srtPath),...info,captionMode:v.captions,template})
  const get=async path=>{const r=await fetch(v.origin+path);const data=await r.json();if(!r.ok)throw Error(data.error||`${path}: ${r.status}`);return data}
  // Acknowledge the existing global delivery marker without importing its content.
  if(v.publish){const incoming=await get('/__studio/arrangement');project.arrangementId=typeof incoming?.id==='string'?incoming.id:''}
- const out=resolve(v.out??resolve(root,'plans',`studio-new-${Date.now()}`))
+ const out=resolve(v.out??resolve(paths.plans,`studio-new-${Date.now()}`))
  await mkdir(out,{recursive:false})
  const manifest={format:'overlay-new-video-inputs',version:1,title:v.title||basename(videoPath,extname(videoPath)),video:{path:videoPath,sha256:videoSha256,bytes:videoStat.size,...info},srt:{path:srtPath,sha256:srtSha256,cues:project.cues.length,warnings:parsed.warnings},captionMode:v.captions,template:template?{id:template.id,name:template.name}:null,additionalAssets:[],status:v.publish?'creating-fresh-draft':'prepared-only',note:'只导入本次视频与字幕；空动效草稿仍需按新文案设计。'}
  await save(out,'input-manifest.json',manifest)

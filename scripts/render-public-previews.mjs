@@ -144,9 +144,9 @@ async function renderOne({plan,runtime,web,fps,staged,mediaRoute,parseByteRange,
 async function main(){
  const root=resolve(argument('--root',scriptRoot))
  const templates=resolve(argument('--templates',resolve(root,'templates')))
- const library=resolve(argument('--library',resolve(root,'release/v0.2.0/media-source/library')))
+ const library=resolve(argument('--library',resolve(root,'release/v0.3.0/media-source/library')))
  const output=resolve(argument('--output',library))
- const reportPath=resolve(argument('--report',resolve(root,'release/v0.2.0-render-report.json')))
+ const reportPath=resolve(argument('--report',resolve(root,'release/v0.3.0-render-report.json')))
  const fps=Number(argument('--fps','10'))
  if(!Number.isInteger(fps)||fps<1||fps>30)throw Error('预览 fps 必须为 1–30 的整数')
  const records=[]
@@ -157,6 +157,9 @@ async function main(){
  const work=await mkdtemp(resolve(dirname(reportPath),'.public-preview-work-'))
  const runtime=resolve(work,'runtime'),web=resolve(work,'web'),staged=resolve(work,'library')
  console.error(`Preview work: ${work}`)
+ // 数据布局补丁已烘入源码：媒体与导出目录必须钉在本次临时 runtime 上，不能落进用户数据目录。
+ process.env.OVERLAY_MEDIA_DIR??=resolve(runtime,'media')
+ process.env.OVERLAY_EXPORT_DIR??=resolve(runtime,'exports')
  try{
   await copyRuntime(root,runtime,library)
   await build({root:runtime,configFile:false,publicDir:false,plugins:[react()],logLevel:'warn',build:{outDir:web,emptyOutDir:true}})
@@ -167,7 +170,7 @@ async function main(){
   const results=[]
   for(const plan of plans)results.push(await renderOne({plan,runtime,web,fps,staged,mediaRoute,parseByteRange,renderFull,validateExport}))
   await mkdir(output,{recursive:true})
-  await cp(resolve(staged,'library'),output,{recursive:true,force:false,errorOnExist:true})
+  await cp(resolve(staged,'library'),output,{recursive:true,force:true})
   const report={format:'overlay-public-demo-render-report',version:1,renderer:'renderFull/browser',fps,projects:results,status:'pass'}
   await writeFile(reportPath,JSON.stringify(report,null,2)+'\n')
   console.log(JSON.stringify({status:'pass',report:reportPath,projects:results.map(({id,duration,frameCount,previewSha256})=>({id,duration,frameCount,previewSha256}))},null,2))

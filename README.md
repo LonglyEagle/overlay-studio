@@ -35,6 +35,6 @@ npm run dev
 
 ## 发布与许可
 
-`v0.2.0` 包含脱敏演示工程、通用动效与媒体资产；私人草稿、私人原始媒体和导出成片仍不进入公开树。模板与媒体分类包随 Release 提供，Easel 安装器应使用固定 tag 或 commit，并核对随 Release 提供的 `source-manifest.json` 与 `SHA256SUMS`。
+`v0.3.0` 在 `v0.2.0` 的脱敏演示工程、通用动效与媒体资产之上，加入通用模板库页面（按条目选择性安装到本机）与企业卡片视频素材支持；私人草稿、私人原始媒体和导出成片仍不进入公开树。模板与媒体分类包随 Release 提供，Easel 安装器应使用固定 tag 或 commit，并核对随 Release 提供的 `source-manifest.json` 与 `SHA256SUMS`。
 
 本项目源码采用 Apache License 2.0，详见 `LICENSE`；第三方组件的许可与使用限制见 `THIRD-PARTY-NOTICES.md`。

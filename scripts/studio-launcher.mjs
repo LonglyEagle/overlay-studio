@@ -7,6 +7,7 @@ import {resolve,dirname,join} from 'node:path'
 import {fileURLToPath} from 'node:url'
 import {once} from 'node:events'
 
+import {paths} from './runtime-paths.mjs'
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..')
 const windows=process.platform==='win32',args=new Set(process.argv.slice(2))
 const [major,minor]=process.versions.node.split('.').map(Number)
@@ -75,7 +76,7 @@ async function start(){
  const url=`http://127.0.0.1:${port}/`
  if(await ready(url)){console.log(`已有工作台在运行：${url}`);if(!args.has('--no-open'))openBrowser(url);return}
  await node(['scripts/template-catalog.mjs'])
- await Promise.all(['drafts','media','exports'].map(name=>mkdir(join(root,name),{recursive:true})))
+ await Promise.all([paths.drafts,paths.plans,paths.media,paths.exports,paths.videoTemplates,paths.pptTemplates].map(name=>mkdir(name,{recursive:true})))
  const child=spawn(process.execPath,['node_modules/vite/bin/vite.js','--host','127.0.0.1','--port',String(port),'--strictPort'],{cwd:root,stdio:'inherit'})
  const completion=once(child,'exit')
  child.once('error',error=>console.error(error.message))

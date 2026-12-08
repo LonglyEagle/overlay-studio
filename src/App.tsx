@@ -4,7 +4,6 @@ import {validateReferencePptPage,type ReferencePptPage} from './referencePptMode
 import {miniInstructorDefault,MiniInstructorControls} from './MiniInstructorCard'
 import {instructorPlaceholder} from './placeholderMedia'
 import {AdaptiveMotionView} from './AdaptiveMotion'
-import productionRules from '../docs/production-rules.json'
 import {isReferencePack} from './referencePackMotion'
 import {isPortraitMotion} from './portraitMotion'
 import {isReference} from './referenceShowcaseMotion'
@@ -1563,7 +1562,6 @@ export default function App({workspaceMode='oral'}:{workspaceMode?:'oral'|'ppt'}
   }, [incoming])
   const exportHandoff = () => downloadJson('overlay-studio-handoff.json', {
     format: 'overlay-studio-handoff', version: 1,
-    productionRules,
     video: { name: videoSource?.name ?? null, duration: videoDuration || null },
     canvas: { width: CANVAS_WIDTH, height: CANVAS_HEIGHT }, subtitleName, cues, layouts:layoutClips,
     selectedVideoTemplate,

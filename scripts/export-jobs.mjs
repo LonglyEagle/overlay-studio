@@ -1,7 +1,8 @@
 import {mkdir,readFile,writeFile,rename,readdir,open,unlink,stat} from 'node:fs/promises'
 import {resolve} from 'node:path'
 import {spawn} from 'node:child_process'
-export const jobRoot=resolve(import.meta.dirname,'../exports/.jobs')
+import {paths} from './runtime-paths.mjs'
+export const jobRoot=resolve(paths.exports,'.jobs')
 const valid=id=>typeof id==='string'&&/^[a-f0-9-]{36}$/.test(id)
 export function jobDirectory(id){if(!valid(id))throw Error('导出任务编号无效');return resolve(jobRoot,id)}
 export async function writeJson(file,value){const temp=file+'.tmp';await writeFile(temp,JSON.stringify(value));await rename(temp,file)}
@@ -21,9 +22,12 @@ export async function launchJob(job,{resume=false}={}){
  await mkdir(jobRoot,{recursive:true})
  // Exclusive launch lock protects double clicks and concurrent tabs, including after Vite restarts.
  const lock=resolve(jobRoot,'launch.lock');let handle
- try{handle=await open(lock,'wx')}catch{
+ try{handle=await open(lock,'wx');await handle.writeFile(String(process.pid))}catch{
+  if(handle){await handle.close().catch(()=>{});await unlink(lock).catch(()=>{})}
+  const pid=Number((await readFile(lock,'utf8').catch(()=>''))?.trim())
+  const ownerAlive=Number.isInteger(pid)&&pid>0&&alive(pid)
   const info=await stat(lock).catch(()=>null)
-  if(info&&Date.now()-info.mtimeMs>30000){await unlink(lock).catch(()=>{});return launchJob(job,{resume})}
+  if(!ownerAlive&&info&&(pid>0||Date.now()-info.mtimeMs>30000)){await unlink(lock).catch(()=>{});return launchJob(job,{resume})}
   throw Error('正在启动另一项导出，请稍后再试。')
  }
  try{

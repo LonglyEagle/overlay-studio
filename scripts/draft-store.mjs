@@ -2,6 +2,7 @@ import {mkdir,readFile,writeFile,rename,readdir} from 'node:fs/promises'
 import {resolve} from 'node:path'
 import {randomUUID} from 'node:crypto'
 
+import {paths} from './runtime-paths.mjs'
 export function createDraftStore(directory){
  let queue=Promise.resolve()
  const valid=id=>{if(!/^[a-f0-9-]{36}$/.test(id))throw Error('草稿编号无效');return id}
@@ -23,7 +24,7 @@ export function createDraftStore(directory){
  }
  return {read,list,save}
 }
-const store=createDraftStore(process.env.OVERLAY_DRAFT_DIR||resolve(import.meta.dirname,'../drafts'))
+const store=createDraftStore(process.env.OVERLAY_DRAFT_DIR||paths.drafts)
 export async function draftRoute(req,res,path){
  if(!path.startsWith('/__studio/drafts'))return false
  const reply=(status,data)=>{res.statusCode=status;res.setHeader('Content-Type','application/json');res.end(JSON.stringify(data))}

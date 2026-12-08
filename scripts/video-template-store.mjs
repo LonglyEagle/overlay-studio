@@ -3,7 +3,8 @@ import {mkdir,readdir,readFile,writeFile} from 'node:fs/promises'
 import {resolve} from 'node:path'
 import {makeVideoRecipe} from '../src/videoTemplates.ts'
 
-const directory=resolve(import.meta.dirname,'../video-templates')
+import {paths} from './runtime-paths.mjs'
+const directory=paths.videoTemplates
 const idPattern=/^[a-f0-9-]{36}$/
 const reply=(res,status,data)=>{res.statusCode=status;res.setHeader('Content-Type','application/json');res.end(JSON.stringify(data))}
 const readBody=async req=>{let size=0,body='';for await(const chunk of req){size+=chunk.length;if(size>20e6)throw Error('模板数据超过 20MB');body+=chunk}return JSON.parse(body)}

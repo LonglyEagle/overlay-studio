@@ -4,7 +4,8 @@ import {resolve} from 'node:path'
 import {randomUUID} from 'node:crypto'
 import {spawn} from 'node:child_process'
 import ffmpegPath from 'ffmpeg-static'
-export const mediaDir=resolve(import.meta.dirname,'../media')
+import {paths} from './runtime-paths.mjs'
+export const mediaDir=paths.media
 const playableJobs=new Map()
 
 export function parseByteRange(header,size){

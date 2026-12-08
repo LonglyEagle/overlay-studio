@@ -11,9 +11,9 @@ import path from 'node:path'
 import { execFileSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 
+import {paths} from './runtime-paths.mjs'
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const CATALOG = path.join(ROOT, 'templates/catalog.json')
-const RULES = path.join(ROOT, 'templates/team-rules.json')
 
 const args = process.argv.slice(2)
 const cmd = args[0]
@@ -44,14 +44,13 @@ function envCheck() {
   add('ffmpeg(工作台内置)', ffOk, ffOk ? ffLocal : '未找到，需先 npm install')
   add('node_modules', fs.existsSync(path.join(ROOT, 'node_modules')), fs.existsSync(path.join(ROOT, 'node_modules')) ? '已安装' : '缺失')
   add('模板目录 templates/', fs.existsSync(path.join(ROOT, 'templates')), 'manifest 事实来源')
-  add('团队规则 team-rules.json', fs.existsSync(RULES), fs.existsSync(RULES) ? '存在' : '缺失')
   try {
     execFileSync(process.execPath, [path.join(ROOT, 'scripts/template-catalog.mjs'), '--check'], { cwd: ROOT, stdio: 'pipe' })
     add('统一目录 catalog.json', true, '存在且与模板状态一致')
   } catch (e) {
     add('统一目录 catalog.json', false, String(e.stderr || e.message || '过期或缺失').trim().slice(0, 120))
   }
-  add('导出目录 exports/', fs.existsSync(path.join(ROOT, 'exports')), fs.existsSync(path.join(ROOT, 'exports')) ? '存在' : '缺失')
+  add('用户数据目录 data/', fs.existsSync(paths.drafts) && fs.existsSync(paths.media) && fs.existsSync(paths.exports), paths.drafts)
   const bad = checks.filter(c => !c.ok)
   return { overall: bad.length ? 'incomplete' : 'ok', missingCount: bad.length, checks }
 }
@@ -61,11 +60,11 @@ function listTemplates() {
   if (error) return { error }
   let list = catalog.templates
   if (flags.category) list = list.filter(t => t.category === flags.category)
-  if (flags.json) return { catalog: { generatedAt: catalog.generatedAt, notes: catalog.notes, templates: list, teamRules: RULES } }
+  if (flags.json) return { catalog: { generatedAt: catalog.generatedAt, notes: catalog.notes, templates: list, teamRules: null } }
   return {
     generatedAt: catalog.generatedAt,
     notes: catalog.notes,
-    teamRules: RULES,
+    teamRules: null,
     templates: list.map(t => ({
       id: t.id, version: t.version, name: t.name, category: t.category,
       readyForNewFilm: t.production.readyForNewFilm, pendingUserReview: t.production.pendingUserReview,
@@ -141,7 +140,7 @@ switch (cmd) {
   case 'list-templates': result = listTemplates(); break
   case 'read-spec': result = readSpec(positional[0]); break
   case 'open-project': result = openProject(positional[0]); break
-  case 'rules': result = JSON.parse(fs.readFileSync(path.join(ROOT, 'docs/production-rules.json'), 'utf8')); break
+  case 'rules': result = { source: 'easel-skill', note: '制作规则由 Easel 技能提供；CLI 建草稿可用 --rules 显式传入' }; break
   default:
     result = { error: '未知命令。可用：env-check / list-templates / read-spec <id> / open-project <path> / rules（全部只读，不产生付费任务）' }
 }

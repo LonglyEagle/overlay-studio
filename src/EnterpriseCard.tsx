@@ -1,3 +1,4 @@
+import {useEffect,useRef} from 'react'
 import type {CSSProperties, ReactNode} from 'react'
 import type {ScriptContent, ScriptTemplate} from './arrangement'
 import {enterpriseEase as ease, enterpriseProgress as progress, type EnterpriseAsset} from './enterpriseMotion'
@@ -10,14 +11,34 @@ const appearance=(time:number,start:number,index=0):CSSProperties=>{
  return {opacity:p,transform:`translate(${(1-p)*(index%2?24:-24)}px,${(1-p)*26}px) scale(${.94+.06*p})`}
 }
 
+const VIDEO_ASSET_URL=/\.(?:mp4|mov|m4v|webm)(?:[?#].*)?$/i
+/** A declared media type wins; library asset paths carry their extension, studio media must declare it. */
+const isVideoAsset=(asset:EnterpriseAsset)=>asset.mediaType==='video'||(asset.mediaType!=='image'&&VIDEO_ASSET_URL.test(asset.url))
+
+/** Video assets follow the same seekable clock as the presenter clip, so preview and export agree. */
+function AssetVideo({asset,time,className,style}:{asset:EnterpriseAsset;time:number;className?:string;style?:CSSProperties}){
+ const ref=useRef<HTMLVideoElement>(null)
+ useEffect(()=>{
+  const video=ref.current
+  if(!video)return
+  const main=document.querySelector<HTMLVideoElement>('.presenter-window video')
+  const at=Math.min(time,Math.max(0,(video.duration||60)-.04))
+  if(Math.abs(video.currentTime-at)>.23)video.currentTime=at
+  if(main&&!main.paused)void video.play().catch(()=>{});else video.pause()
+ },[time,asset.url])
+ return <video ref={ref} className={className} style={style} src={asset.url} muted playsInline preload="auto" data-render-time={Math.max(0,time)}/>
+}
+
 /** Original transparent PNGs stay intact: the crop is a deterministic viewport, not a rewritten bitmap. */
-function AssetImage({asset}:{asset:EnterpriseAsset}){
+function AssetImage({asset,time}:{asset:EnterpriseAsset;time:number}){
  const c=asset.crop
- if(!c)return <img className="enterprise-image" src={asset.url} alt="" draggable={false}/>
+ const style=c?{left:`${-c.x/c.width*100}%`,top:`${-c.y/c.height*100}%`,width:`${100/c.width}%`,height:`${100/c.height}%`}:undefined
+ const media=isVideoAsset(asset)
+  ?<AssetVideo asset={asset} time={time} className={c?undefined:'enterprise-image'} style={style}/>
+  :<img className={c?undefined:'enterprise-image'} src={asset.url} alt="" draggable={false} style={style}/>
+ if(!c)return media
  const ratio=4/3*c.width/c.height
- return <div className="enterprise-crop" style={{'--crop-aspect':ratio} as CSSProperties}>
-  <img src={asset.url} alt="" draggable={false} style={{left:`${-c.x/c.width*100}%`,top:`${-c.y/c.height*100}%`,width:`${100/c.width}%`,height:`${100/c.height}%`}}/>
- </div>
+ return <div className="enterprise-crop" style={{'--crop-aspect':ratio} as CSSProperties}>{media}</div>
 }
 
 function Check({draw,warning=false}:{draw:number;warning?:boolean}){
@@ -61,7 +82,7 @@ export function EnterpriseCard({scene,content,elapsed,duration,native}:Props){
       if(t<asset.start)return null
       const reveal=ease(t,asset.start,.38)
       return <figure key={`${index}-${asset.url}`} className={`enterprise-asset enterprise-asset--${index+1}`} style={appearance(t,asset.start,index)} data-enterprise-asset={index} data-enterprise-start={asset.start} {...part(`asset-${index}`,`插画 ${index+1}`)}>
-       <div className="enterprise-art"><AssetImage asset={asset}/></div>
+       <div className="enterprise-art"><AssetImage asset={asset} time={Math.max(0,t-asset.start)}/></div>
        {asset.label&&<figcaption style={{opacity:ease(t,asset.start+.12,.25)}}><i style={{transform:`scaleX(${reveal})`}}/>{asset.label}</figcaption>}
        {mode==='gallery'&&<span className="enterprise-pin" aria-hidden="true" style={{opacity:ease(t,asset.start+.15,.2)}}/>}
       </figure>

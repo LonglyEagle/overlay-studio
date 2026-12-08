@@ -25,6 +25,7 @@ import {validateLayouts} from '../src/layoutTimeline.ts'
 import {mediaRoute,getMedia} from './local-media.mjs'
 import {draftRoute} from './draft-store.mjs'
 import {videoTemplateRoute} from './video-template-store.mjs'
+import {libraryRoute} from './library-route.mjs'
 import {renderFull} from './render-full.mjs'
 import {validateAudio,validateCaption} from '../src/trackModel.ts'
 import {transcriptionRoute} from './transcription-server.mjs'
@@ -33,11 +34,12 @@ import {keywordExportCheck} from '../src/keywordTriggers.ts'
 import {readJob,listJobs,launchJob,cancelJob} from './export-jobs.mjs'
 
 const root = resolve(import.meta.dirname, '..')
-const outputDir = resolve(root, 'exports')
+const outputDir = paths.exports
 const encoder = resolve(root, 'node_modules/.cache/overlay-alpha-encoder')
 const jobs = new Map()
 let active = null
 let arrangement = null
+import {paths} from './runtime-paths.mjs'
 const localMediaUrl = /^\/__studio\/media\/[a-f0-9-]{36}$/
 const imageDataUrl = /^data:image\/(png|jpeg|webp|gif);base64,/
 const safeFileName = (value,ext='mov') => {
@@ -219,6 +221,7 @@ export function exportServer() {
       if(await reviewRoute(req,res,path,origin))return
       if(await draftRoute(req,res,path))return
       if(await videoTemplateRoute(req,res,path))return
+      if(await libraryRoute(req,res,path))return
       if(await transcriptionRoute(req,res,path))return
       if(await mediaRoute(req,res,path))return
       if(path==='/__studio/export-jobs'&&req.method==='GET')return reply(200,(await listJobs()).map(({id,status,frame,total,error,bytes,fileName,file,createdAt,kind,deliveredAt,completedFile})=>({id,status,frame,total,error,bytes,fileName,createdAt,kind,deliveredAt,completedFile,path:status==='done'?file:undefined})))
