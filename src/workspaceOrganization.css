@@ -31,3 +31,7 @@ body:has(.ppt-workspace-shell){min-width:0;overflow:hidden}
 .overlay-library-gallery .library-detail-actions{display:flex;gap:8px;margin-top:12px}
 .overlay-library-gallery details{font-size:12px;line-height:1.7;color:#b9bed1;margin-top:10px}
 .overlay-library-gallery details ul{padding-left:18px}
+.template-film-video{display:block;width:100%;height:100%;object-fit:contain;background:#101019}
+.template-mode-switch{display:inline-flex;gap:3px;padding:3px;border:1px solid #45445a;background:#171724;border-radius:9px}
+.template-mode-switch button{border:0;border-radius:6px;padding:6px 13px;background:transparent;color:#a9adc1;cursor:pointer;font-size:12px;font-weight:650}
+.template-mode-switch button[aria-pressed=true]{background:#6558ed;color:#fff}

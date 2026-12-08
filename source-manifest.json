@@ -1,7 +1,7 @@
 {
   "format": "overlay-studio-source",
   "version": 1,
-  "tag": "v0.3.0",
+  "tag": "v0.3.1",
   "compatiblePatchSets": [
     "easel-overlay-2026-12-08-v4"
   ],
@@ -153,7 +153,7 @@
       "bytes": 155966
     },
     "package.json": {
-      "sha256": "b73e17108650ff6ad9a2cd1de5cf8fd12df9c5b3102cd5f3bfad6bdb5284862d",
+      "sha256": "5c9a60a41b1f3a07c469d2b27c47d5e498c2d12db977a44112cd531cfd1c5c74",
       "bytes": 1027
     },
     "public/library/adaptive-motion.js": {
@@ -1001,8 +1001,8 @@
       "bytes": 4781
     },
     "src/LibraryGallery.tsx": {
-      "sha256": "bb4cf0a7a5b63afda807df701e7aa978360e9bd8a7694457d58303f0c2e0f88a",
-      "bytes": 8626
+      "sha256": "2f2dc4417c888f3da284a218620be688c242bd4cbac5ce40255c40dee8370639",
+      "bytes": 9529
     },
     "src/MatchedJourneyEvidence.tsx": {
       "sha256": "448e42a9926e734da29c846711df77e16e1a49edfdd0bdff146ca123b39d71df",
@@ -1077,8 +1077,8 @@
       "bytes": 6527
     },
     "src/PptTemplateGallery.tsx": {
-      "sha256": "0fcf49b2ee7b93e324000ab17cf1dcd83a025c094883c735004cc446ea238e9d",
-      "bytes": 5175
+      "sha256": "26a613b6512513cf2eaa8c82c978acb40d090e5a5b2d63bbbe078d8eaee91f4f",
+      "bytes": 5943
     },
     "src/PptWorkspace.tsx": {
       "sha256": "56115fe4a72c9790e07ccc6d3255b9abd0cd4e21b4a33dff30f1d17a9ab41b69",
@@ -1201,8 +1201,8 @@
       "bytes": 14843
     },
     "src/TemplatePlayback.tsx": {
-      "sha256": "646014cfc4300a6a0fd518e0419eaed56c90d67fbf1aac9b0a5e043fca13660e",
-      "bytes": 5844
+      "sha256": "33d63f5c085dde9460aa606aee92caed68acf479eeaf8908250904d3b8b0a8ca",
+      "bytes": 8031
     },
     "src/TimedPresenter.tsx": {
       "sha256": "0612828f32d093df7afe2d1b20076fab9ff0493283638c6af85e2be8abc13e87",
@@ -1465,8 +1465,8 @@
       "bytes": 7114
     },
     "src/templatePreview.ts": {
-      "sha256": "0ae77f4fbc29af7fa86ab8ff483e2c51e0c29b0f7550720cf3941d156c3ce700",
-      "bytes": 2947
+      "sha256": "600d84f24fd30eac7444c20abd623f630c1b61bc7ecc98704e6183057edab297",
+      "bytes": 4047
     },
     "src/templates/ReviewInstanceControls.tsx": {
       "sha256": "99b9f2218302632606cd157aca7195b3b1d49821ddadef4349607d59e838e3ee",
@@ -1577,8 +1577,8 @@
       "bytes": 10673
     },
     "src/videoTemplates.ts": {
-      "sha256": "3eb84499575dcf16b0bfcec558c70fd262ff5cafe6e0eaadd34ecc83c6d309e7",
-      "bytes": 13419
+      "sha256": "e56c0db7f3eeea1093118f00c0fe2c2e92579ccd1e6135e043bbbd6093df08fa",
+      "bytes": 13455
     },
     "src/vite-env.d.ts": {
       "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
@@ -1597,8 +1597,8 @@
       "bytes": 334
     },
     "src/workspaceOrganization.css": {
-      "sha256": "b0c80af190efb447f12a8511da49da2aeb71520efd5417279577adea5c1a4b04",
-      "bytes": 15915
+      "sha256": "94da007dede4e91598d958beb67a0ea14fb0825c3114f4c83f10bf3d61902ced",
+      "bytes": 16373
     },
     "templates/ppt-templates/emerald-tutorial-v1.json": {
       "sha256": "3af1316900f2337b0bcf34ebbaad7f54b57fe096fbca86096fb615ab9748a942",
@@ -1643,6 +1643,10 @@
     "tests/template-apply.test.mjs": {
       "sha256": "ca1922922520dbfd6bc184191bc36f792c2e7efb71db6fdea3b943ca843a3821",
       "bytes": 17213
+    },
+    "tests/template-preview.test.mjs": {
+      "sha256": "ccc8040bc024c765c842759419a22472215281babdaa5449d9a77be0d2416234",
+      "bytes": 1931
     },
     "tests/video-template-families.test.mjs": {
       "sha256": "25ac3fe0b3c6a4c11627d822e883387afc43a66b4e21ed2aecb9e9e09439ad24",

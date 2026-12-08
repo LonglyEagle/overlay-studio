@@ -1,4 +1,5 @@
 import {useCallback,useEffect,useState} from 'react'
+import {isVideoUrl} from './templatePreview'
 
 type LibraryEntry={slug:string;version:string;kind?:'video-template'|'ppt-reference';name:string;description:string;tags:string[];videoType:string|null;duration:number|null;mediaBytes:number;mediaCount?:number;externalMedia?:number;installed:boolean;installedVersion:string|null;templateConflict?:boolean;coverUrl:string|null;previewUrl:string|null;broken:string|null}
 type LibraryScene={key:string;name:string;action:string;previewUrl:string;posterUrl:string}
@@ -8,17 +9,20 @@ const formatBytes=(value:number)=>{if(!value)return '—';const units=['B','KB',
 async function request<T>(path:string,body?:unknown):Promise<T>{const response=await fetch(`/__studio/library${path}`,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:undefined),data=await response.json().catch(()=>({}));if(!response.ok)throw Error(data.error||'通用模板库操作失败');return data as T}
 
 export function LibraryGallery({onInstalled}:{onInstalled?:()=>void}){
- const [entries,setEntries]=useState<LibraryEntry[]>([]),[available,setAvailable]=useState(true),[error,setError]=useState(''),[status,setStatus]=useState(''),[busy,setBusy]=useState(''),[detail,setDetail]=useState<LibraryDetail|null>(null),[detailSlug,setDetailSlug]=useState<{slug:string;version:string}|null>(null),[scene,setScene]=useState(0),[replace,setReplace]=useState(false)
+ const [entries,setEntries]=useState<LibraryEntry[]>([]),[available,setAvailable]=useState(true),[error,setError]=useState(''),[status,setStatus]=useState(''),[busy,setBusy]=useState(''),[detail,setDetail]=useState<LibraryDetail|null>(null),[detailSlug,setDetailSlug]=useState<{slug:string;version:string}|null>(null),[scene,setScene]=useState(0),[filmMode,setFilmMode]=useState(true),[replace,setReplace]=useState(false)
  const refresh=useCallback(async()=>{const data=await request<{available:boolean;entries:LibraryEntry[]}>('');setAvailable(data.available);setEntries(data.entries);return data.entries},[])
  useEffect(()=>{void refresh().catch(e=>setError((e as Error).message))},[refresh])
- const open=async(entry:LibraryEntry)=>{setError('');setScene(0);setReplace(false);setDetailSlug({slug:entry.slug,version:entry.version});try{setDetail(await request<LibraryDetail>(`/entry?slug=${encodeURIComponent(entry.slug)}&version=${encodeURIComponent(entry.version)}`))}catch(e){setDetail(null);setError((e as Error).message)}}
+ const open=async(entry:LibraryEntry)=>{setError('');setScene(0);setFilmMode(true);setReplace(false);setDetailSlug({slug:entry.slug,version:entry.version});try{setDetail(await request<LibraryDetail>(`/entry?slug=${encodeURIComponent(entry.slug)}&version=${encodeURIComponent(entry.version)}`))}catch(e){setDetail(null);setError((e as Error).message)}}
  const run=async(key:string,action:()=>Promise<string>)=>{setBusy(key);setError('');setStatus('');try{const message=await action();setStatus(message);await refresh();onInstalled?.()}catch(e){setError((e as Error).message)}finally{setBusy('')}}
  const install=(entry:LibraryEntry,replaceTemplate=false)=>run(`${entry.slug}@${entry.version}`,async()=>{const result=await request<{media:number}>('/install',{slug:entry.slug,version:entry.version,replaceTemplate});return `已安装「${entry.name}」：模板 1 份、素材 ${result.media} 个，可在口播动效或 PPT 动效里直接使用。`})
  const remove=(entry:LibraryEntry)=>run(entry.slug,async()=>{const result=await request<{template:boolean;media:string[]}>('/remove',{slug:entry.slug});return `已移除「${entry.name}」：模板${result.template?'已删除':'保留（内容已改动）'}，素材 ${result.media.length} 个已删除。`})
  const current=detailSlug?entries.find(item=>item.slug===detailSlug.slug&&item.version===detailSlug.version):null
  const scenes=detail?.record.scenes??[]
  const activeScene=scenes[scene]
- const videoSrc=activeScene?.previewUrl??detail?.record.previewUrl??current?.previewUrl??null
+ const filmUrl=[detail?.record.previewUrl,current?.previewUrl].find(isVideoUrl)??null
+ const playlist=!filmUrl&&scenes.length>1
+ const videoSrc=[filmMode?(filmUrl??activeScene?.previewUrl):(activeScene?.previewUrl??filmUrl),current?.previewUrl].find(isVideoUrl)??null
+ const posterSrc=filmMode&&filmUrl?(detail?.record.coverUrl??current?.coverUrl??undefined):(activeScene?.posterUrl??detail?.record.coverUrl??current?.coverUrl??undefined)
  return <div className="overlay-library-gallery">
   <p className="gallery-intro">先看示例视频，再决定是否安装到本机。安装只写本机数据目录，可随时移除；未安装的模板不会占用本机空间。</p>
   {status&&<p className="video-template-status" role="status">{status}</p>}
@@ -46,8 +50,9 @@ export function LibraryGallery({onInstalled}:{onInstalled?:()=>void}){
   {available&&!entries.length&&<p>库里还没有条目。</p>}
   {detailSlug&&<div className="video-template-modal template-preview-modal" onClick={()=>{setDetail(null);setDetailSlug(null)}}><section role="dialog" aria-modal="true" aria-label={`通用模板预览 ${current?.name??''}`} onClick={e=>e.stopPropagation()}>
    <header><div><h2>{current?.name??detailSlug.slug}</h2><small>{current?`${kindLabel(current)} · ${current.version} · 素材 ${formatBytes(current.mediaBytes)}`:''}</small></div><button type="button" aria-label="关闭通用模板预览" onClick={()=>{setDetail(null);setDetailSlug(null)}}>关闭</button></header>
-   {videoSrc?<video key={videoSrc} src={videoSrc} poster={activeScene?.posterUrl??detail?.record.coverUrl??current?.coverUrl??undefined} controls preload="metadata" style={{display:'block',width:'100%',maxHeight:'52vh',background:'#101019',borderRadius:12}}/>:<p>这个条目没有示例视频。</p>}
-   {scenes.length>1&&<label className="library-scene-select">动画段落 <select value={scene} onChange={e=>setScene(Number(e.target.value))}>{scenes.map((item,index)=><option key={item.key??index} value={index}>{index+1}. {item.name}</option>)}</select></label>}
+   {videoSrc?<video key={videoSrc} src={videoSrc} poster={posterSrc} controls autoPlay={filmMode} muted={filmMode} playsInline preload="metadata" onEnded={filmMode&&playlist?()=>setScene(i=>Math.min(i+1,scenes.length-1)):undefined} style={{display:'block',width:'100%',maxHeight:'52vh',background:'#101019',borderRadius:12}}/>:<p>这个条目没有示例视频。</p>}
+   {(Boolean(filmUrl)||scenes.length>1)&&<div className="template-mode-switch" role="group" aria-label="预览方式"><button type="button" aria-pressed={filmMode} onClick={()=>setFilmMode(true)}>整片</button><button type="button" aria-pressed={!filmMode} onClick={()=>setFilmMode(false)}>单个动效</button></div>}
+   {scenes.length>1&&<label className="library-scene-select">{filmMode&&playlist?`整片 · 段落 ${scene+1}/${scenes.length}`:'动画段落'} <select value={scene} onChange={e=>setScene(Number(e.target.value))}>{scenes.map((item,index)=><option key={item.key??index} value={index}>{index+1}. {item.name}</option>)}</select></label>}
    {activeScene?.action&&<p>{activeScene.action}</p>}
    <p>{detail?.record.description??current?.description}</p>
    {detail?.record.limitations&&<small>{detail.record.limitations}</small>}

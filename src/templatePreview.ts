@@ -1,5 +1,23 @@
 import type {VideoTemplate} from './videoTemplates'
 export type TemplateSample={start:number;end:number;label:string}
+const VIDEO_SUFFIX=/\.(mp4|webm|mov)$/i
+const decodePart=(value:string)=>{try{return decodeURIComponent(value)}catch{return value}}
+export const isVideoUrl=(url:unknown):url is string=>{
+ if(typeof url!=='string'||!url)return false
+ const [path,query='']=url.split(/[?#]/)
+ if(VIDEO_SUFFIX.test(path))return true
+ return query.split('&').some(part=>VIDEO_SUFFIX.test(decodePart(part.slice(part.indexOf('=')+1))))
+}
+export function templateDuration(record:VideoTemplate):number{
+ const project=(record.referenceProject??{}) as {duration?:unknown;canvasLayers?:unknown}
+ const declared=typeof project.duration==='number'&&Number.isFinite(project.duration)?project.duration:0
+ let latest=0
+ for(const layer of (Array.isArray(project.canvasLayers)?project.canvasLayers:[]) as {end?:unknown;story?:{scenes?:{end?:unknown}[]}}[]){
+  if(typeof layer?.end==='number'&&Number.isFinite(layer.end))latest=Math.max(latest,layer.end)
+  for(const scene of layer?.story?.scenes??[])if(typeof scene?.end==='number'&&Number.isFinite(scene.end))latest=Math.max(latest,scene.end)
+ }
+ return Math.max(declared,latest)
+}
 export function templateSamples(record:VideoTemplate):TemplateSample[]{
  const layers=(record.referenceProject.canvasLayers??[]) as {visible?:boolean;type?:string;mediaType?:string;assetName?:string;sceneId?:string;textStyle?:string;start?:number;end?:number;keywordEffect?:string;script?:{treatment?:string;value?:string;title?:string;enterprise?:{chapter?:string}};reason?:string}[]
  const candidates=layers.flatMap(l=>{
