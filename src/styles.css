@@ -1296,3 +1296,443 @@ html.export-mode,html.export-mode body,html.export-mode #root { background:trans
 .export-caption-only .layout-fill-backdrop,
 .export-caption-only .paper-promo-presenter-backdrop {display:none!important}
 .export-caption-only .presenter-window {background:transparent!important}
+
+/* ===== 工作台界面整理 =====
+   统一深色紫蓝的层级、间距、字号与按钮样式；只改外观，不改结构与行为。 */
+.app-shell {
+  --wb-bg: #0b0b14;
+  --wb-panel: #0f0f1a;
+  --wb-card: #161626;
+  --wb-card-2: #1b1b2c;
+  --wb-control: #1f1f33;
+  --wb-control-hover: #292945;
+  --wb-border: #26263c;
+  --wb-border-strong: #3a3a5e;
+  --wb-text: #eceefb;
+  --wb-text-2: #a7adc7;
+  --wb-text-3: #7b82a0;
+  --wb-accent: #6366f1;
+  --wb-accent-hover: #7376f5;
+  --wb-warn: #f97316;
+  --wb-font: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--wb-bg);
+}
+
+/* ---- 顶栏：品牌 / 模式 / 历史 / 导出 / 工具，右侧成组 ---- */
+.app-shell .topbar { background: #0c0c16; border-bottom: 1px solid var(--wb-border); }
+.app-shell .brand { gap: 10px; font-size: 15px; color: var(--wb-text); flex-shrink: 0; }
+.app-shell .brand-mark i { background: linear-gradient(180deg, #9b9dff, #6366f1); border-radius: 1px; }
+.app-shell .workspace-mode-switch { padding: 3px; border-radius: 10px; background: #15152a; border: 1px solid var(--wb-border); }
+.app-shell .workspace-mode-switch button { padding: 7px 15px; border-radius: 7px; font-size: 12.5px; color: var(--wb-text-2); }
+.app-shell .workspace-mode-switch button:hover { color: var(--wb-text); }
+.app-shell .workspace-mode-switch button[aria-pressed=true] { background: var(--wb-accent); box-shadow: none; }
+.app-shell .edit-history-actions { margin-left: auto; margin-right: 2px; gap: 4px; }
+.app-shell .edit-history-actions button {
+  height: 34px; padding: 0 11px; border-radius: 8px; font-size: 12px;
+  background: transparent; border: 1px solid var(--wb-border); color: #c9cee6;
+}
+.app-shell .edit-history-actions button:hover:not(:disabled) { background: var(--wb-control); border-color: var(--wb-border-strong); color: #fff; }
+.app-shell .edit-history-actions button:disabled { opacity: .38; color: #8b91ad; background: transparent; }
+.app-shell .export-button {
+  height: 34px; padding: 0 13px; border-radius: 8px; gap: 6px;
+  font: 650 12.5px/1 var(--wb-font); letter-spacing: 0;
+  background: transparent; border: 1px solid #4a4ad2; color: #cdd0ff; cursor: pointer;
+}
+.app-shell .export-button:hover { background: rgba(99, 102, 241, .16); }
+.app-shell .export-button + .export-button { background: var(--wb-accent); border-color: var(--wb-accent); color: #fff; }
+.app-shell .export-button + .export-button:hover { background: var(--wb-accent-hover); }
+.app-shell .health-entry {
+  height: 34px; padding: 0 12px; border-radius: 8px; font-size: 12.5px;
+  background: transparent; border: 1px solid var(--wb-border); color: #c9cee6;
+}
+.app-shell .health-entry:hover { background: var(--wb-control); border-color: var(--wb-border-strong); }
+.app-shell .template-library-entry {
+  height: 34px; min-height: 34px; padding: 0 13px; border-radius: 8px;
+  font-size: 12.5px; font-weight: 650;
+  background: rgba(99, 102, 241, .14); border: 1px solid #4545a8; color: #dcdeff;
+}
+.app-shell .template-library-entry:hover { background: rgba(99, 102, 241, .26); }
+
+/* ---- 三栏骨架 ---- */
+.app-shell .library-panel, .app-shell .settings-panel { background: var(--wb-panel); }
+.app-shell .panel-heading { height: auto; padding: 0 4px 10px; font-size: 13px; color: var(--wb-text); }
+.app-shell .panel-heading small { color: var(--wb-text-3); font-size: 9.5px; letter-spacing: .1em; padding-top: 2px; }
+
+/* ---- 左：动效库 ---- */
+.app-shell .scene-library-search {
+  margin: 0 0 10px; width: 100%; padding: 9px 11px;
+  font-size: 12.5px; color: var(--wb-text);
+  background: #181827; border: 1px solid var(--wb-border); border-radius: 9px;
+}
+.app-shell .scene-library-search::placeholder { color: #6a7190; }
+.app-shell .scene-library-search:focus { outline: none; border-color: var(--wb-accent); box-shadow: 0 0 0 3px rgba(99, 102, 241, .18); }
+.app-shell .scene-library-tabs { gap: 5px; margin: 0 0 10px; }
+.app-shell .scene-library-tabs button {
+  padding: 5px 9px; border-radius: 7px; font-size: 11.5px;
+  border: 1px solid var(--wb-border); background: #181827; color: var(--wb-text-2);
+}
+.app-shell .scene-library-tabs button:hover { color: #fff; border-color: var(--wb-border-strong); }
+.app-shell .scene-library-tabs button[aria-pressed=true] { background: var(--wb-accent); border-color: var(--wb-accent); color: #fff; }
+.app-shell .scene-library-preview {
+  margin: 0 0 10px; padding: 7px 10px; border-radius: 8px; font-size: 11.5px;
+  background: rgba(99, 102, 241, .14); border: 1px solid #4545a8; color: #dcdeff;
+}
+
+.app-shell .scene-item:hover { background: #181827; }
+.app-shell .scene-item.is-active { background: #1d1d31; border-color: var(--wb-border-strong); }
+.app-shell .scene-item.is-active::before { left: 0; height: 58%; border-radius: 0 2px 2px 0; background: var(--wb-accent); }
+.app-shell .thumb { border-radius: 7px; border-color: var(--wb-border); }
+.app-shell .scene-copy { gap: 1px; }
+.app-shell .scene-copy small { font-size: 9.5px; color: var(--wb-text-3); }
+.app-shell .scene-copy b { font-size: 12.5px; color: var(--wb-text); overflow: hidden; text-overflow: ellipsis; }
+.app-shell .scene-copy em { font-size: 10.5px; color: #8f96b3; overflow: hidden; text-overflow: ellipsis; }
+.app-shell .scene-arrow { color: #8f96b3; }
+.app-shell .scene-item:hover .scene-arrow, .app-shell .scene-item.is-active .scene-arrow { color: #c7c9ff; }
+.app-shell .library-note { border-top-color: var(--wb-border); padding-top: 12px; }
+.app-shell .library-note span { color: var(--wb-text-3); font-size: 9px; }
+.app-shell .library-note b { color: #c9cee6; font-size: 10.5px; }
+.app-shell .library-note p { color: var(--wb-text-3); font-size: 11px; line-height: 1.55; }
+
+/* ---- 中：预览区上方的状态条统一成同一种卡片 ---- */
+.app-shell .preview-panel { background: radial-gradient(ellipse at 50% 38%, #15152b 0%, #0e0e19 62%, #0b0b13 100%); }
+.app-shell .draft-panel {
+  margin-bottom: 8px; padding: 8px 12px; border-radius: 10px; font-size: 12px;
+  background: var(--wb-card); border: 1px solid var(--wb-border);
+}
+.app-shell .draft-panel > div:first-child { gap: 8px; }
+.app-shell .draft-panel b { font-weight: 650; }
+.app-shell .draft-panel button, .app-shell .draft-panel input {
+  background: var(--wb-control); border: 1px solid #34344f; border-radius: 7px;
+  padding: 5px 10px; font-size: 12px; color: #dfe2f5;
+}
+.app-shell .draft-panel button:hover:not(:disabled) { border-color: var(--wb-accent); color: #fff; }
+.app-shell .video-template-library { margin: 0 0 8px; border-radius: 10px; background: var(--wb-card); border-color: var(--wb-border); }
+.app-shell .video-template-bar { padding: 8px 12px; }
+.app-shell .video-template-bar span { font-size: 11.5px; color: var(--wb-text-2); }
+.app-shell .video-template-library button {
+  padding: 6px 11px; border-radius: 7px; font-size: 12px;
+  background: var(--wb-control); border: 1px solid #34344f; color: #e4e6f7;
+}
+.app-shell .video-template-library button:hover:not(:disabled) { border-color: var(--wb-accent); }
+.app-shell .video-template-library button[aria-pressed=true] { background: var(--wb-accent); border-color: var(--wb-accent); }
+.app-shell .smart-result { margin: 0 0 8px; border-radius: 10px; background: var(--wb-card); border-color: var(--wb-border); }
+
+.app-shell .presenter-controls {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px;
+  margin: 0 0 8px; padding: 8px 12px; border-radius: 10px;
+  background: var(--wb-card); border: 1px solid var(--wb-border);
+}
+.app-shell .presenter-controls small { margin: 0; font-size: 11.5px; color: var(--wb-text-3); flex: 1 1 240px; }
+.app-shell .presenter-adjust { gap: 12px 16px; flex: 1 1 100%; }
+.app-shell .presenter-adjust > label { min-width: 120px; }
+
+.app-shell .aspect-picker { gap: 4px; }
+.app-shell .aspect-picker > span { font-size: 11px; color: var(--wb-text-3); margin-right: 2px; }
+.app-shell .aspect-picker button, .app-shell .canvas-tool-toggle {
+  padding: 5px 9px; border-radius: 7px; border: 1px solid var(--wb-border);
+  background: var(--wb-card-2); color: #c3c8e0; font: 500 11.5px/1.2 var(--wb-font);
+}
+.app-shell .aspect-picker button:hover, .app-shell .canvas-tool-toggle:hover { border-color: var(--wb-border-strong); color: #fff; }
+.app-shell .aspect-picker button.is-active, .app-shell .canvas-tool-toggle.is-active {
+  background: var(--wb-accent); border-color: var(--wb-accent); color: #fff;
+}
+
+.app-shell .preview-topline { margin-bottom: 10px; font-size: 10px; color: var(--wb-text-3); }
+.app-shell .preview-topline b { color: #c9cee6; }
+.app-shell .workbench-tip { font-size: 10px; color: var(--wb-text-3); }
+.app-shell .canvas-tools { gap: 8px 14px; margin-top: 10px; }
+.app-shell .layout-region-legend { gap: 10px; margin: 0; font-size: 11.5px; color: var(--wb-text-2); }
+.app-shell .layout-region-legend button { background: var(--wb-card-2); border: 1px solid var(--wb-border); border-radius: 7px; padding: 5px 9px; font-size: 11.5px; color: #c3c8e0; }
+.app-shell .layout-region-legend button:hover { border-color: var(--wb-border-strong); color: #fff; }
+.app-shell .layout-region-legend small { color: var(--wb-text-3); }
+.app-shell .canvas-edit-status { font-size: 11.5px; color: var(--wb-text-3); }
+.app-shell .preview-footer { border-top-color: var(--wb-border); color: var(--wb-text-3); font-size: 10px; }
+
+/* ---- 右：参数面板 ---- */
+.app-shell .settings-panel .panel-heading { height: 52px; padding: 15px 16px 0; border-bottom-color: var(--wb-border); }
+.app-shell .settings-panel .panel-heading button { font-size: 9.5px; color: var(--wb-text-3); }
+.app-shell .settings-scroll { padding: 0 16px 20px; }
+.app-shell .settings-section { padding: 16px 0 14px; gap: 11px; border-bottom-color: var(--wb-border); }
+.app-shell .section-title { font-size: 10.5px; letter-spacing: .12em; color: #c9cee6; }
+.app-shell .section-title span { color: var(--wb-accent); width: 24px; }
+.app-shell .editor-hint, .app-shell .media-note { font: 400 11.5px/1.55 var(--wb-font); letter-spacing: 0; color: var(--wb-text-3); }
+.app-shell .editor-action {
+  padding: 10px 12px; border-radius: 9px; text-align: center;
+  font: 650 12.5px/1.25 var(--wb-font); background: var(--wb-control); color: var(--wb-text);
+}
+.app-shell .editor-action:hover { background: var(--wb-control-hover); }
+.app-shell .editor-action--primary { background: var(--wb-accent); }
+.app-shell .editor-action--primary:hover { background: var(--wb-accent-hover); }
+.app-shell .editor-action--asr { background: #2a2a45; }
+.app-shell .editor-action--asr:hover { background: #34345a; }
+.app-shell .editor-action--add-effect { background: var(--wb-warn); }
+.app-shell .editor-action--add-effect:hover { background: #ff8430; }
+.app-shell .editor-action--danger { background: rgba(249, 115, 22, .14); color: #fb923c; }
+.app-shell .editor-action--danger:hover { background: rgba(249, 115, 22, .22); }
+.app-shell .editor-action--ghost-danger { background: transparent; border: 1px solid var(--wb-border); color: var(--wb-text-2); }
+.app-shell .editor-action--ghost-danger:hover { border-color: rgba(249, 115, 22, .5); color: #fb923c; background: rgba(249, 115, 22, .08); }
+.app-shell .editor-action:disabled { opacity: .38; }
+
+.app-shell .video-import { padding: 10px 11px; border-radius: 10px; background: var(--wb-card-2); border: 1px dashed var(--wb-border-strong); }
+.app-shell .video-import:hover { background: #22223a; border-color: var(--wb-accent); }
+.app-shell .video-import span { font-size: 12.5px; }
+.app-shell .video-import small { font-size: 10.5px; color: var(--wb-text-3); }
+.app-shell .video-status > span { font-size: 11px; color: var(--wb-text-2); }
+.app-shell .video-status button { font-size: 11.5px; }
+
+.app-shell .control-field > span, .app-shell .range-field > span, .app-shell .toggle-row {
+  font: 500 11.5px/1.3 var(--wb-font); letter-spacing: 0; color: var(--wb-text-2);
+}
+.app-shell .range-field em { color: var(--wb-text); }
+.app-shell .range-field input { height: 3px; background: var(--wb-border-strong); }
+.app-shell .range-field input::-webkit-slider-thumb { width: 11px; height: 11px; background: #fff; border: 0; outline: 0; box-shadow: 0 0 0 3px rgba(99, 102, 241, .35); }
+.app-shell .control-field input, .app-shell .control-field select, .app-shell .control-field textarea {
+  height: 34px; padding: 0 10px; border-radius: 8px; border: 1px solid var(--wb-border);
+  background: #181827; color: var(--wb-text); font: 500 12.5px/1.3 var(--wb-font); letter-spacing: 0;
+}
+.app-shell .control-field textarea { height: auto; padding: 9px 10px; line-height: 1.5; }
+.app-shell .control-field input:focus, .app-shell .control-field select:focus, .app-shell .control-field textarea:focus {
+  outline: none; border-color: var(--wb-accent); box-shadow: 0 0 0 3px rgba(99, 102, 241, .18);
+}
+.app-shell .editor-position .control-field input { font-size: 12px; padding: 0 9px; }
+
+.app-shell .arrange-warning, .app-shell .arrange-status { padding: 9px 10px; border-radius: 9px; font-size: 11.5px; line-height: 1.55; background: var(--wb-card-2); }
+.app-shell .arrange-warning { color: #fb923c; }
+.app-shell .auto-pipeline { gap: 6px; }
+.app-shell .auto-pipeline span { padding: 8px 4px; border-radius: 8px; font-size: 10.5px; background: var(--wb-card-2); color: #6f7694; }
+.app-shell .auto-pipeline span.is-done { background: rgba(99, 102, 241, .2); color: #fff; }
+.app-shell .pause-suggestions { padding: 9px 10px; border-radius: 9px; background: var(--wb-card-2); font-size: 11px; }
+.app-shell .pause-suggestions small { font-size: 10.5px; color: var(--wb-text-3); }
+
+.app-shell .editor-selected { padding: 9px 10px; border-radius: 9px; background: var(--wb-card-2); }
+.app-shell .editor-selected span { font-size: 9.5px; color: var(--wb-text-3); }
+.app-shell .editor-selected b { font-size: 12px; }
+.app-shell .editor-empty-selection { padding: 12px; border-radius: 9px; background: var(--wb-card-2); }
+.app-shell .editor-empty-selection b { font-size: 12px; }
+.app-shell .editor-empty-selection span { font-size: 11px; color: var(--wb-text-3); }
+.app-shell .layer-stack-heading { font-size: 10.5px; color: var(--wb-text-3); padding-bottom: 6px; }
+.app-shell .layer-stack-row { border-radius: 8px; background: #1a1a2b; }
+.app-shell .layer-stack-row.is-active { background: #24243c; box-shadow: inset 2px 0 var(--wb-accent); }
+.app-shell .layer-stack-row > button:first-child { padding: 7px 8px; }
+.app-shell .layer-stack-row > button:first-child i { flex-basis: 18px; height: 18px; font-size: 9px; background: #34344f; }
+.app-shell .layer-stack-row > button:first-child span { font-size: 11.5px; color: #d5d9ee; }
+.app-shell .layer-actions button, .app-shell .text-style-picker button, .app-shell .duration-buttons button {
+  padding: 8px; border-radius: 8px; font: 650 11.5px/1.2 var(--wb-font); background: var(--wb-control); color: #c3c8e0;
+}
+.app-shell .layer-actions button:hover, .app-shell .text-style-picker button:hover, .app-shell .duration-buttons button:hover { background: var(--wb-accent); color: #fff; }
+.app-shell .text-style-picker button.is-active { background: var(--wb-accent); color: #fff; }
+.app-shell .material-search { padding: 9px 10px; border-radius: 8px; font-size: 12px; background: #181827; border: 1px solid var(--wb-border); }
+.app-shell .material-suggestions > span { font-size: 10.5px; color: var(--wb-text-3); }
+.app-shell .material-suggestions a { padding: 4px 8px; font-size: 10.5px; }
+.app-shell .material-grid { gap: 6px; }
+.app-shell .material-grid article { padding: 7px; border-radius: 9px; background: #1a1a2b; }
+.app-shell .material-grid b { font-size: 11.5px; }
+.app-shell .material-grid small { font-size: 10px; color: var(--wb-text-3); }
+.app-shell .material-grid button { padding: 6px 8px; border-radius: 6px; font-size: 11px; }
+.app-shell .source-transcript { font-size: 11.5px; line-height: 1.65; color: var(--wb-text-2); }
+.app-shell .style-row { min-height: 26px; font-size: 10.5px; color: var(--wb-text-3); }
+.app-shell .style-row b { color: #c9cee6; }
+.app-shell .toggle { width: 32px; height: 18px; }
+.app-shell .toggle i { width: 12px; height: 12px; }
+.app-shell .toggle.is-on { background: var(--wb-accent); border-color: var(--wb-accent); }
+.app-shell .toggle.is-on i { transform: translateX(14px); background: #fff; }
+
+/* ---- 滚动条与列表可滚动（原先左栏列表被裁掉且滚不动）---- */
+/* 上游的 scrollbar-width/scrollbar-color 会让 Chrome 忽略下面的 -webkit 规则并退回自动隐藏的覆盖式滚动条 */
+.app-shell .settings-scroll, .app-shell .scene-list, .app-shell .material-grid { scrollbar-width: auto; scrollbar-color: auto; }
+.app-shell .settings-scroll::-webkit-scrollbar,
+.app-shell .preview-panel::-webkit-scrollbar,
+.app-shell .scene-list::-webkit-scrollbar,
+.app-shell .material-grid::-webkit-scrollbar { width: 10px; height: 10px; }
+.app-shell .settings-scroll::-webkit-scrollbar-thumb,
+.app-shell .preview-panel::-webkit-scrollbar-thumb,
+.app-shell .scene-list::-webkit-scrollbar-thumb,
+.app-shell .material-grid::-webkit-scrollbar-thumb { background: #4d4d78; border-radius: 99px; border: 2px solid transparent; background-clip: content-box; }
+.app-shell .settings-scroll::-webkit-scrollbar-thumb:hover,
+.app-shell .preview-panel::-webkit-scrollbar-thumb:hover,
+.app-shell .scene-list::-webkit-scrollbar-thumb:hover { background: #6c6ca6; background-clip: content-box; }
+.app-shell .settings-scroll::-webkit-scrollbar-track,
+.app-shell .preview-panel::-webkit-scrollbar-track,
+.app-shell .scene-list::-webkit-scrollbar-track,
+.app-shell .material-grid::-webkit-scrollbar-track { background: rgba(255, 255, 255, .03); }
+
+/* ---- 导入区：标题不折行，格式说明靠右 ---- */
+.app-shell .video-import { grid-template-columns: auto minmax(0, 1fr); }
+.app-shell .video-import span { white-space: nowrap; }
+.app-shell .video-import small { text-align: right; }
+
+/* ---- 中：时间轴类卡片统一成同一种容器 ---- */
+.app-shell .layout-timeline,
+.app-shell .studio-timeline {
+  margin: 10px 0 0; padding: 12px 14px; border-radius: 12px;
+  background: var(--wb-card); border: 1px solid var(--wb-border); color: var(--wb-text);
+}
+.app-shell .layout-timeline header, .app-shell .studio-timeline header { gap: 12px; align-items: center; }
+.app-shell .layout-timeline p, .app-shell .studio-timeline p { font-size: 11.5px; line-height: 1.6; color: var(--wb-text-3); }
+.app-shell .layout-timeline button,
+.app-shell .studio-timeline button,
+.app-shell .studio-timeline select,
+.app-shell .studio-timeline input {
+  background: var(--wb-control); border: 1px solid #34344f; border-radius: 7px;
+  padding: 6px 10px; font-size: 12px; color: #e4e6f7;
+}
+.app-shell .layout-timeline button:hover,
+.app-shell .studio-timeline button:hover { border-color: var(--wb-accent); color: #fff; }
+.app-shell .layout-track { background: #121220; border-radius: 7px; }
+.app-shell .layout-track > div { background: #2c2c4d; border-color: var(--wb-accent); }
+.app-shell .studio-track-name { background: var(--wb-card); font-size: 11.5px; color: var(--wb-text-2); }
+.app-shell .studio-track-lane, .app-shell .studio-track-ruler { background: #121220; }
+.app-shell .studio-track-row { border-bottom-color: rgba(255, 255, 255, .06); }
+.app-shell .studio-clip { background: #3a3a6e; border-color: var(--wb-accent); border-radius: 6px; }
+.app-shell .track-material .studio-clip, .app-shell .track-sfx .studio-clip { background: #5b3528; border-color: var(--wb-warn); }
+.app-shell .track-music .studio-clip { background: #403a70; }
+.app-shell .studio-track-empty { color: var(--wb-text-3); font-size: 11px; }
+.app-shell .audio-library.compact-audio-library { background: var(--wb-card); border-color: var(--wb-border); border-radius: 12px; margin: 10px 0 0; }
+.app-shell .compact-audio-library > summary { padding: 11px 14px; font-size: 12.5px; color: var(--wb-text); }
+.app-shell .compact-audio-library > summary small { color: var(--wb-text-3); font-size: 11px; }
+.app-shell .preview-panel > .settings-section { border-bottom: 0; padding: 14px 0 0; }
+.app-shell .preview-panel > .settings-section .section-title { color: #c9cee6; }
+
+/* 片段内部的按钮保持透明（上一条通用规则会把片段内容盖掉） */
+.app-shell .studio-timeline .studio-clip button { background: transparent; border: 0; padding: 0; border-radius: 0; }
+.app-shell .studio-timeline .studio-clip button:hover { background: transparent; }
+.app-shell .studio-timeline .studio-clip-body { font-size: 11px; color: #e6e8f8; }
+.app-shell .studio-timeline .studio-clip-edge { background: rgba(255, 255, 255, .22) !important; }
+.app-shell .studio-timeline .studio-track-name button { padding: 3px 7px; font-size: 10.5px; border-radius: 6px; }
+.app-shell .studio-timeline .studio-track-name button:hover { background: var(--wb-control-hover); }
+.app-shell .studio-timeline .track-upload { font-size: 10.5px; }
+
+.app-shell .workspace > * { min-width: 0; }
+
+/* 中栏是 flex 纵向容器：带 overflow 的子项（质量检查、音效库等 details）最小高度为 0，
+   会被 flex 压缩导致内容被裁、容器滚动高度不增长，滚动条滚不到底。 */
+.app-shell .preview-panel > * { flex-shrink: 0; }
+
+/* 质量检查面板里的按钮上游没有样式，会退回浏览器默认的浅灰底 + 继承的浅色字（白底白字） */
+.app-shell .preview-panel > details.settings-section:not(.audio-library) button {
+  background: var(--wb-control); border: 1px solid #34344f; border-radius: 8px;
+  padding: 8px 12px; font: 650 12px/1.25 var(--wb-font); color: #e4e6f7; cursor: pointer;
+}
+.app-shell .preview-panel > details.settings-section:not(.audio-library) button:hover:not(:disabled) {
+  background: var(--wb-control-hover); border-color: var(--wb-accent); color: #fff;
+}
+.app-shell .preview-panel > details.settings-section:not(.audio-library) button:disabled { opacity: .5; cursor: not-allowed; }
+
+/* ---- 骨架尺寸只在宽屏生效；窄屏沿用上游的单列堆叠布局 ---- */
+@media (min-width: 1120px) {
+  .app-shell .topbar { height: 60px; padding: 0 18px; gap: 10px; justify-content: flex-start; }
+  .app-shell .workspace {
+    grid-template-columns: clamp(236px, 19vw, 282px) minmax(0, 1fr) clamp(300px, 23vw, 348px);
+    height: calc(100vh - 60px);
+  }
+  .app-shell .library-panel { border-right: 1px solid var(--wb-border); padding: 16px 12px 14px; }
+  .app-shell .settings-panel { border-left: 1px solid var(--wb-border); }
+  .app-shell .preview-panel { padding: 14px clamp(16px, 2.2vw, 30px) 14px; }
+  .app-shell .scene-list { gap: 3px; margin-top: 0; flex: 1 1 auto; min-height: 0; overflow-y: auto; padding-right: 2px; }
+  .app-shell .scene-item { border-radius: 10px; padding: 8px; grid-template-columns: 66px minmax(0, 1fr) 14px; gap: 10px; }
+}
+
+/* ===== 中间展示区重排（播放条吸底 / 顶部状态条合并 / 模板库进顶栏 / 实验台收进更多）===== */
+.app-shell .topbar { position: relative; z-index: 30; }
+.app-shell .template-library-entry { font-family: var(--wb-font); cursor: pointer; }
+
+.app-shell .more-menu { position: relative; flex-shrink: 0; }
+.app-shell .more-menu-trigger {
+  height: 34px; width: 34px; border-radius: 8px; cursor: pointer;
+  border: 1px solid var(--wb-border); background: transparent; color: var(--wb-text-2);
+  font: 600 15px/1 var(--wb-font);
+}
+.app-shell .more-menu-trigger:hover { background: var(--wb-control); border-color: var(--wb-border-strong); color: #fff; }
+.app-shell .more-menu-list {
+  position: absolute; top: calc(100% + 6px); right: 0; z-index: 40;
+  min-width: 232px; padding: 6px; border-radius: 10px;
+  background: #17172a; border: 1px solid var(--wb-border-strong); box-shadow: 0 14px 32px rgba(0, 0, 0, .55);
+}
+.app-shell .more-menu-list a { display: grid; gap: 2px; padding: 8px 10px; border-radius: 7px; text-decoration: none; color: var(--wb-text); font-size: 12.5px; }
+.app-shell .more-menu-list a:hover { background: var(--wb-control); }
+.app-shell .more-menu-list small { color: var(--wb-text-3); font-size: 11px; }
+
+/* 顶部：草稿状态 + 画布信息合成一行 */
+.app-shell .status-bar { display: flex; align-items: flex-start; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+.app-shell .status-bar > .draft-panel { flex: 1 1 380px; min-width: 0; margin-bottom: 0; }
+.app-shell .status-meta {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  margin-left: auto; padding: 9px 12px; border-radius: 10px;
+  background: var(--wb-card); border: 1px solid var(--wb-border);
+  font: 500 10.5px/1.3 'DM Mono', ui-monospace, monospace; letter-spacing: .04em; color: var(--wb-text-3);
+}
+.app-shell .status-template {
+  padding: 3px 7px; border-radius: 6px;
+  background: rgba(99, 102, 241, .14); border: 1px solid #4545a8; color: #dcdeff;
+  font: 500 11px/1.3 var(--wb-font); letter-spacing: 0;
+}
+.app-shell .status-meta .live-dot { display: inline-block; width: 5px; height: 5px; margin: 0 0 1px 6px; border-radius: 50%; background: #6ee7a8; }
+
+/* 模板库横幅去掉后，组件只剩状态文字和弹窗 */
+.app-shell .video-template-library { margin: 0 !important; padding: 0; background: none; border: 0; }
+.app-shell .video-template-status, .app-shell .video-template-error {
+  margin: 0 0 8px; padding: 8px 12px; border-radius: 10px; font-size: 12px; line-height: 1.55;
+}
+.app-shell .video-template-status { background: rgba(99, 102, 241, .12); border: 1px solid #4545a8; color: #dcdeff; }
+.app-shell .video-template-error { background: rgba(249, 115, 22, .12); border: 1px solid rgba(249, 115, 22, .4); color: #fb923c; }
+
+/* 画面布局：人物布局参数 + 时间轨道合成一张卡 */
+.app-shell .layout-card {
+  display: flex; flex-direction: column; gap: 12px;
+  margin: 10px 0 0; padding: 12px 14px; border-radius: 12px;
+  background: var(--wb-card); border: 1px solid var(--wb-border);
+}
+.app-shell .layout-card > .presenter-controls { margin: 0; padding: 0; background: none; border: 0; border-radius: 0; }
+.app-shell .layout-card > .layout-timeline { margin: 0; padding: 12px 0 0; background: none; border: 0; border-top: 1px solid var(--wb-border); border-radius: 0; }
+
+/* 播放条吸底：滚到哪都能点 */
+.app-shell .preview-panel > .transport {
+  position: sticky; bottom: 0; z-index: 6;
+  max-width: none; width: auto; height: auto; margin: 12px 0 0; padding: 9px 12px;
+  grid-template-columns: auto minmax(90px, 1fr) auto; gap: 12px;
+  background: rgba(20, 20, 34, .94); backdrop-filter: blur(8px);
+  border: 1px solid var(--wb-border-strong); border-radius: 12px;
+  box-shadow: 0 -8px 20px rgba(0, 0, 0, .38);
+}
+.app-shell .transport .round-button { height: 32px; width: 32px; background: var(--wb-accent); border-color: var(--wb-accent); color: #fff; }
+.app-shell .transport .round-button:hover { background: var(--wb-accent-hover); }
+.app-shell .transport .icon-button { color: var(--wb-text-2); }
+.app-shell .transport .icon-button:hover { background: var(--wb-control); color: #fff; }
+.app-shell .transport .timecode, .app-shell .transport .duration-label { font-size: 11px; color: var(--wb-text-2); }
+.app-shell .transport .playhead-slider { accent-color: var(--wb-accent); }
+
+/* ===== 右侧参数面板整理 ===== */
+.app-shell .settings-panel .panel-heading button { font-size: 11.5px; color: var(--wb-text-2); }
+
+/* 同一屏会出现多个 02（素材库 / 图层编辑 / 当前场景），序号本身没有信息量，换成强调色竖条 */
+.app-shell .settings-scroll .section-title span {
+  display: inline-block; width: 3px; height: 12px; padding: 0; margin-right: 9px;
+  border-radius: 2px; background: var(--wb-accent);
+  font-size: 0; color: transparent; overflow: hidden; vertical-align: -1px;
+}
+
+/* 导入类按钮是 <label>：在非 grid 父级里保持 inline，宽度和高度都不生效，会压住后面的输入框 */
+.app-shell .project-import { display: block; }
+.app-shell .project-actions .project-import { display: grid; place-items: center; }
+
+/* 素材库标题：默认三角和序号挤在一起，改成标题行右侧的箭头 */
+.app-shell .material-library-fold > summary {
+  display: flex !important; align-items: center; gap: 8px;
+  list-style: none; cursor: pointer; padding: 0;
+}
+.app-shell .material-library-fold > summary::-webkit-details-marker { display: none; }
+.app-shell .material-library-fold > summary::after {
+  content: '▾'; margin-left: auto; color: var(--wb-text-3); font-size: 11px; transition: transform .15s ease;
+}
+.app-shell .material-library-fold[open] > summary::after { transform: rotate(180deg); }
+
+/* 字幕编排：次要操作并成两列，主操作保持整行 */
+.app-shell .arrangement-section { grid-template-columns: 1fr 1fr; }
+.app-shell .arrangement-section > * { grid-column: 1 / -1; }
+.app-shell .arrangement-section > .editor-action:not(.editor-action--primary) { grid-column: auto; }
+
+/* 橙色「添加当前动效」比主按钮还抢眼，降成描边次要样式 */
+.app-shell .editor-action--add-effect {
+  background: rgba(249, 115, 22, .14); color: #fb923c; border: 1px solid rgba(249, 115, 22, .45);
+}
+.app-shell .editor-action--add-effect:hover { background: rgba(249, 115, 22, .24); }

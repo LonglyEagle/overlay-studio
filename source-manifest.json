@@ -1,7 +1,7 @@
 {
   "format": "overlay-studio-source",
   "version": 1,
-  "tag": "v0.3.1",
+  "tag": "v0.3.2",
   "compatiblePatchSets": [
     "easel-overlay-2026-12-08-v4"
   ],
@@ -153,7 +153,7 @@
       "bytes": 155966
     },
     "package.json": {
-      "sha256": "5c9a60a41b1f3a07c469d2b27c47d5e498c2d12db977a44112cd531cfd1c5c74",
+      "sha256": "6c864cce9a358c03f9844c55e83091a7cff24dd2b629cc6b014a239730e17461",
       "bytes": 1027
     },
     "public/library/adaptive-motion.js": {
@@ -897,8 +897,8 @@
       "bytes": 10091
     },
     "src/App.tsx": {
-      "sha256": "f3e86f6c1b3074dd33b4e49f1a07ade5f5eede67cdc31cfa0d6ce07f392ac854",
-      "bytes": 221661
+      "sha256": "5d5a83cd9e3008a61074a4d643eb3dac1773ac1097cf41e38e01806c3667a1db",
+      "bytes": 222767
     },
     "src/AudioLibrary.tsx": {
       "sha256": "e6f6fba36b4260ce98b3832afc2445964b3ccdf920c726f5e2e12bad98a3506d",
@@ -1229,8 +1229,8 @@
       "bytes": 17632
     },
     "src/VideoTemplateLibrary.tsx": {
-      "sha256": "d9513c989f299d0e9b2d5344d68b31a22bf5524878d551b0022b07ca731414e3",
-      "bytes": 12002
+      "sha256": "1b606daffabf77a3d9c89c46b0ab3d7b7078e385cf637f101a6a79ec3a92aa95",
+      "bytes": 11876
     },
     "src/WorkbenchHealth.tsx": {
       "sha256": "b080e6d40b8147b101aa204169ae9afeabc6d990611c525b1238aedd98549379",
@@ -1449,8 +1449,8 @@
       "bytes": 1005
     },
     "src/styles.css": {
-      "sha256": "d83a3b6ad8a124f3502c81051df05fe8bf3c253386be2219d0c0805ee791b926",
-      "bytes": 254818
+      "sha256": "4e8d79d4f4e693ecf317a29eaf4fc7b76a7ad818e770bbf425b7487e5b0c89fa",
+      "bytes": 283982
     },
     "src/teamCollaboration24.css": {
       "sha256": "fd95a494c8a3144c7af8e168b03242d23d8e1be9b506ab5b5b9db1e2e77975f1",
