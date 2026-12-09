@@ -124,7 +124,7 @@ test('canton application keeps only canton-v2 candidates',()=>{
  assert.ok(result.project.layouts.every(layout=>!Object.hasOwn(layout.settings,'sourceCrop')))
 })
 
-const loadTemplate=async relative=>JSON.parse(await readFile(new URL(`../templates/${relative}`,import.meta.url),'utf8'))
+const loadTemplate=async relative=>JSON.parse(await readFile(new URL(`./fixtures/templates/${relative}`,import.meta.url),'utf8'))
 const videoTemplates=[
  ['video-templates/28999d71-fc9a-4b1d-8cea-65d10cd13009.json','teamteacher'],
  ['video-templates/c90e9d81-5e51-42ca-89b0-40c0e1a37ebe.json','paperpromo'],

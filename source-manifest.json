@@ -1,7 +1,7 @@
 {
   "format": "overlay-studio-source",
   "version": 1,
-  "tag": "v0.3.3",
+  "tag": "v0.3.4",
   "compatiblePatchSets": [
     "easel-overlay-2026-12-08-v4"
   ],
@@ -153,7 +153,7 @@
       "bytes": 155966
     },
     "package.json": {
-      "sha256": "808ac6f8e4b2d5be557147777b70b5a5aa14018a36e6cf43269f9d04624a724d",
+      "sha256": "dc242f64b24a3f7ee1c970bdb623106f2c1164db9f0882898c0fc6828bca7d4a",
       "bytes": 1027
     },
     "public/library/adaptive-motion.js": {
@@ -781,8 +781,8 @@
       "bytes": 1092
     },
     "scripts/ppt-demo-project.mjs": {
-      "sha256": "0ebef989dca4cb5c64cf8d2010456a4e195bcad27448bbb0e9ece16e1fad9e47",
-      "bytes": 9225
+      "sha256": "004449b7d47c72a31008fc7c47a4a07cc3ff99fd0c13ed3845f676b5f41c15fe",
+      "bytes": 9201
     },
     "scripts/ppt-workspace.mjs": {
       "sha256": "9a314b14766676eb36e6dfd41812d60fcfc52187dcfc22f2919ca3107359b614",
@@ -805,8 +805,8 @@
       "bytes": 11347
     },
     "scripts/render-public-previews.mjs": {
-      "sha256": "48c5c3e0d977fbc0925a77b4358ca9e712b4798a6b3e62c460ba014574686378",
-      "bytes": 13105
+      "sha256": "b1fea5ce40b83ef9c2aa22da5c1cea9947a882ecc9ca5dfae7f4adc09b163e33",
+      "bytes": 13235
     },
     "scripts/render-studio-project.mjs": {
       "sha256": "a097bf2fe173e781e69f1e656bd209bd1024e1236e4c8fac75601797d118aa92",
@@ -897,8 +897,8 @@
       "bytes": 10091
     },
     "src/App.tsx": {
-      "sha256": "5d5a83cd9e3008a61074a4d643eb3dac1773ac1097cf41e38e01806c3667a1db",
-      "bytes": 222767
+      "sha256": "e05864c8f0037c85d8e4a159a74326dfe635b3debbe549aca09ffa87d50d2b2b",
+      "bytes": 222977
     },
     "src/AudioLibrary.tsx": {
       "sha256": "e6f6fba36b4260ce98b3832afc2445964b3ccdf920c726f5e2e12bad98a3506d",
@@ -1449,8 +1449,8 @@
       "bytes": 1005
     },
     "src/styles.css": {
-      "sha256": "6402b226b6b531dc11f323d78a8370685d414a1b676c4e8c543209fdef5612d4",
-      "bytes": 284790
+      "sha256": "766a5d6b67b5f82d87dbadfd3f384b0884f84ce5ededab03f95eff53c7025920",
+      "bytes": 290933
     },
     "src/teamCollaboration24.css": {
       "sha256": "fd95a494c8a3144c7af8e168b03242d23d8e1be9b506ab5b5b9db1e2e77975f1",
@@ -1600,30 +1600,6 @@
       "sha256": "94da007dede4e91598d958beb67a0ea14fb0825c3114f4c83f10bf3d61902ced",
       "bytes": 16373
     },
-    "templates/ppt-templates/emerald-tutorial-v1.json": {
-      "sha256": "3af1316900f2337b0bcf34ebbaad7f54b57fe096fbca86096fb615ab9748a942",
-      "bytes": 20631
-    },
-    "templates/ppt-templates/mint-story-v1.json": {
-      "sha256": "827a6014dce1a7e8773889390dc862f649a4b4b282f3ac52989ed92abca3dc8c",
-      "bytes": 22739
-    },
-    "templates/ppt-templates/paper-workflow-v1.json": {
-      "sha256": "a72949cce70f5db2fcd5becb316815ae2d9b608f29842ebc1b2175061650c483",
-      "bytes": 41381
-    },
-    "templates/video-templates/28999d71-fc9a-4b1d-8cea-65d10cd13009.json": {
-      "sha256": "bcf21a0aadde76e4a75f10f122570ebae0638b36ca16ad6732ed245223630f67",
-      "bytes": 29286
-    },
-    "templates/video-templates/c90e9d81-5e51-42ca-89b0-40c0e1a37ebe.json": {
-      "sha256": "94dc4edafbb8b63540982ae0856a0f967e2a058f7bd0af31b5171e7817ab100f",
-      "bytes": 75587
-    },
-    "templates/video-templates/ea6dd260-ac10-46b9-a600-764ad2dedca6.json": {
-      "sha256": "b2cae5fa166c5cd2aa27bbaa09bb9eaec9374a63bade59af56194841a4b9c0bb",
-      "bytes": 38815
-    },
     "tests/canton-privacy.test.mjs": {
       "sha256": "d2282dd4ac252b3f8783104ea7d2208a2a61db75a46ba9b3e571e55e797ed330",
       "bytes": 1393
@@ -1632,17 +1608,41 @@
       "sha256": "177404ff8bb38819b47dc13e5e2414e1c8351a3c436c8dca327fc7a9b59dda3b",
       "bytes": 2424
     },
+    "tests/fixtures/templates/ppt-templates/emerald-tutorial-v1.json": {
+      "sha256": "3af1316900f2337b0bcf34ebbaad7f54b57fe096fbca86096fb615ab9748a942",
+      "bytes": 20631
+    },
+    "tests/fixtures/templates/ppt-templates/mint-story-v1.json": {
+      "sha256": "827a6014dce1a7e8773889390dc862f649a4b4b282f3ac52989ed92abca3dc8c",
+      "bytes": 22739
+    },
+    "tests/fixtures/templates/ppt-templates/paper-workflow-v1.json": {
+      "sha256": "a72949cce70f5db2fcd5becb316815ae2d9b608f29842ebc1b2175061650c483",
+      "bytes": 41381
+    },
+    "tests/fixtures/templates/video-templates/28999d71-fc9a-4b1d-8cea-65d10cd13009.json": {
+      "sha256": "bcf21a0aadde76e4a75f10f122570ebae0638b36ca16ad6732ed245223630f67",
+      "bytes": 29286
+    },
+    "tests/fixtures/templates/video-templates/c90e9d81-5e51-42ca-89b0-40c0e1a37ebe.json": {
+      "sha256": "94dc4edafbb8b63540982ae0856a0f967e2a058f7bd0af31b5171e7817ab100f",
+      "bytes": 75587
+    },
+    "tests/fixtures/templates/video-templates/ea6dd260-ac10-46b9-a600-764ad2dedca6.json": {
+      "sha256": "b2cae5fa166c5cd2aa27bbaa09bb9eaec9374a63bade59af56194841a4b9c0bb",
+      "bytes": 38815
+    },
     "tests/public-demo-render.test.mjs": {
-      "sha256": "f1abae8a587520d8b5220c9ec548abbe4a700ce09bb75c0af096f5d3aa55f4f0",
-      "bytes": 1696
+      "sha256": "ea0a6249f768cf1b3aaa9bafb84c4ff233f4a43700dc2f38110ee08d26bf5a83",
+      "bytes": 2291
     },
     "tests/public-source-build-inputs.test.mjs": {
       "sha256": "40a378367cc7537b085c665a3d5d5e0c5a7122b738ee8c4c27beff84c26a4809",
       "bytes": 3476
     },
     "tests/template-apply.test.mjs": {
-      "sha256": "ca1922922520dbfd6bc184191bc36f792c2e7efb71db6fdea3b943ca843a3821",
-      "bytes": 17213
+      "sha256": "9c290f3f86066c6db73e983281f8c4ce3321c5c15b3366c5d5a7eadf6a90bef9",
+      "bytes": 17221
     },
     "tests/template-preview.test.mjs": {
       "sha256": "ccc8040bc024c765c842759419a22472215281babdaa5449d9a77be0d2416234",

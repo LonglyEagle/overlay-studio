@@ -143,7 +143,9 @@ async function renderOne({plan,runtime,web,fps,staged,mediaRoute,parseByteRange,
 
 async function main(){
  const root=resolve(argument('--root',scriptRoot))
- const templates=resolve(argument('--templates',resolve(root,'templates')))
+ const templatesArg=argument('templates','')
+ if(!templatesArg)throw Error('模板已改由通用模板库分发，请用 --templates 指向含模板 JSON 的目录')
+ const templates=resolve(templatesArg)
  const library=resolve(argument('--library',resolve(root,'release/v0.3.0/media-source/library')))
  const output=resolve(argument('--output',library))
  const reportPath=resolve(argument('--report',resolve(root,'release/v0.3.0-render-report.json')))

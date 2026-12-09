@@ -1,9 +1,7 @@
 import {readFile,writeFile} from 'node:fs/promises'
-import {dirname,resolve} from 'node:path'
+import {resolve} from 'node:path'
 import {fileURLToPath} from 'node:url'
 import {referencePptIds,validateReferencePptPage} from '../src/referencePptModel.ts'
-
-const root=resolve(dirname(fileURLToPath(import.meta.url)),'..')
 
 export const pptDemoModes={
  'paper-workflow-v1':['counter','compare','grid','flow','chapter','input','storyboard','tracks','chapter','voice','controls','chapter','slots','preview','render','chapter','captions','hub','replace','loop','outro'],
@@ -111,7 +109,8 @@ export function buildPptDemoProject(record){
  }
 }
 
-export async function writePptDemoProjects(templateRoot=resolve(root,'templates/ppt-templates')){
+export async function writePptDemoProjects(templateRoot){
+ if(!templateRoot)throw Error('模板已改由通用模板库分发，请用 --templates 指向含 PPT 模板 JSON 的目录')
  const written=[]
  for(const id of Object.keys(pptDemoModes)){
   const path=resolve(templateRoot,`${id}.json`),record=JSON.parse(await readFile(path,'utf8'))
@@ -124,7 +123,7 @@ export async function writePptDemoProjects(templateRoot=resolve(root,'templates/
 
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)){
  const index=process.argv.indexOf('--templates')
- const templateRoot=index<0?resolve(root,'templates/ppt-templates'):resolve(process.argv[index+1])
+ const templateRoot=index<0?'':resolve(process.argv[index+1])
  const written=await writePptDemoProjects(templateRoot)
  console.log(`Updated ${written.length} PPT demo projects`)
 }
