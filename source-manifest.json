@@ -1,7 +1,7 @@
 {
   "format": "overlay-studio-source",
   "version": 1,
-  "tag": "v0.3.2",
+  "tag": "v0.3.3",
   "compatiblePatchSets": [
     "easel-overlay-2026-12-08-v4"
   ],
@@ -153,7 +153,7 @@
       "bytes": 155966
     },
     "package.json": {
-      "sha256": "6c864cce9a358c03f9844c55e83091a7cff24dd2b629cc6b014a239730e17461",
+      "sha256": "808ac6f8e4b2d5be557147777b70b5a5aa14018a36e6cf43269f9d04624a724d",
       "bytes": 1027
     },
     "public/library/adaptive-motion.js": {
@@ -761,8 +761,8 @@
       "bytes": 4465
     },
     "scripts/library-route.mjs": {
-      "sha256": "efc3f7d162832fb328832869001b1a643cb4790f77475a3c88df02c6fc6a43bc",
-      "bytes": 15723
+      "sha256": "1892ed251856fb59dd6de4bd6beded96509345b50030c06957fddb801d07239a",
+      "bytes": 24025
     },
     "scripts/local-media.mjs": {
       "sha256": "8cdca588c6acb7d2da13c917eb302775daf67c4f2dc6c2166e2e1c314aea2114",
@@ -1001,8 +1001,8 @@
       "bytes": 4781
     },
     "src/LibraryGallery.tsx": {
-      "sha256": "2f2dc4417c888f3da284a218620be688c242bd4cbac5ce40255c40dee8370639",
-      "bytes": 9529
+      "sha256": "64f5aaa10ce2936e8b980de7853e94664c433a16bc92897be5c38b7e56cfcedd",
+      "bytes": 10555
     },
     "src/MatchedJourneyEvidence.tsx": {
       "sha256": "448e42a9926e734da29c846711df77e16e1a49edfdd0bdff146ca123b39d71df",
@@ -1449,8 +1449,8 @@
       "bytes": 1005
     },
     "src/styles.css": {
-      "sha256": "4e8d79d4f4e693ecf317a29eaf4fc7b76a7ad818e770bbf425b7487e5b0c89fa",
-      "bytes": 283982
+      "sha256": "6402b226b6b531dc11f323d78a8370685d414a1b676c4e8c543209fdef5612d4",
+      "bytes": 284790
     },
     "src/teamCollaboration24.css": {
       "sha256": "fd95a494c8a3144c7af8e168b03242d23d8e1be9b506ab5b5b9db1e2e77975f1",
